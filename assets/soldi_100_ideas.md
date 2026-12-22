@@ -1,7 +1,7 @@
 # SOLDI — Island Krk's Virtual Reward Coin
 ## The 100 Real-World Best Ideas Already in Action Globally
 
-> **Prepared for:** Darijo Vasilić (Mayor, Grad Krk), Igor Hrast (Head of Economics Department, Grad Krk), Krk & Croatian Tourism/Sports Investors, Local Merchants, and Institutional Partners.  
+> **Prepared for:** Grad Krk (Mayor’s Office and Department of Economy), Krk & Croatian Tourism/Sports Investors, Local Merchants, and Institutional Partners.  
 > **Anchor Hub:** Bella Lunta Krk — *"The New Haludovo for Sport, Rec & Kids Year-Round"*  
 > **Architecture:** Frictionless, closed/semi-open island reward & loyalty coin (1:1 Euro-pegged point/voucher structure, zero crypto regulatory friction, QR/NFC/Apple & Google Wallet ready).
 
