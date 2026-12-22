@@ -149,7 +149,7 @@
       '<div class="bla-tabs"><button type="button" class="bla-tab bla-tab-chat" aria-selected="true"></button><button type="button" class="bla-tab bla-tab-apply" aria-selected="false"></button></div></div>' +
       '<div class="bla-body"><div class="bla-chat"><div class="bla-msgs" aria-live="polite"></div><div class="bla-chips"></div>' +
       '<div class="bla-input"><button type="button" class="bla-ibtn bla-voice" title="Live voice">🎙</button><input type="text" autocomplete="off"><button type="button" class="bla-ibtn bla-mic" title="Speak">🎤</button><button type="button" class="bla-ibtn send bla-send" title="Send">➤</button></div>' +
-      '<div class="bla-status"></div></div>' +
+      '<div class="bla-status"></div><a class="bla-call-line" href="#" hidden></a></div>' +
       '<div class="bla-apply"><h3 class="bla-a-title"></h3><p class="bla-a-sub"></p>' +
       '<form novalidate><input class="bla-hp" type="text" name="website" tabindex="-1" autocomplete="off">' +
       '<div class="bla-mode"><button type="button" data-mode="apply" aria-pressed="true"></button><button type="button" data-mode="callback" aria-pressed="false"></button></div>' +
@@ -234,7 +234,15 @@
     panel.querySelector(".bla-voice").title = rtc ? s.voiceEnd : s.voiceStart;
     document.querySelectorAll("[data-bella-ai-open]").forEach(function(c){ if (!c.dataset.blaFixed) c.innerHTML = "♥ " + esc(s.cta); });
     var ph = panel.querySelector(".bla-phone");
-    if (CFG.croatiaPhone) { ph.hidden = false; ph.href = "tel:" + CFG.croatiaPhone.replace(/\s/g,""); ph.textContent = "☎ " + CFG.croatiaPhone; } else ph.hidden = true;
+    var cl = panel.querySelector(".bla-call-line");
+    if (CFG.croatiaPhone) {
+      var tel = "tel:" + CFG.croatiaPhone.replace(/[^\d+]/g, "");
+      var hr = lang === "hr" || lang === "bs";
+      var label = hr ? "Nazovite " + CFG.croatiaPhone + " — 24/7 višejezični concierge za investitore i goste"
+                     : "Call " + CFG.croatiaPhone + " — 24/7 Multilingual Investor & Guest Concierge";
+      ph.hidden = false; ph.href = tel; ph.textContent = "☎ " + label;
+      if (cl) { cl.hidden = false; cl.href = tel; cl.innerHTML = "☎ <b>" + esc(CFG.croatiaPhone) + "</b><small>" + esc(hr ? "24/7 višejezični concierge za investitore i goste" : "24/7 Multilingual Investor & Guest Concierge") + "</small>"; }
+    } else { ph.hidden = true; if (cl) cl.hidden = true; }
   }
 
   /* ---------- chat ---------- */
