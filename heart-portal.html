@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>“I love Krk ‘Lunta’” Heart Photo Portal — Bella Lunta Krk</title>
+  <meta name="description" content="Upload two photos — your social media profile and you inside the Lunta Heart — and get featured on all Bella Lunta Cafe Bar social channels.">
+  <meta property="og:title" content="“I love Krk ‘Lunta’” Heart Photo Portal — Bella Lunta Krk">
+  <meta property="og:description" content="Upload two photos — your social media profile and you inside the Lunta Heart — and get featured on all Bella Lunta Cafe Bar social channels.">
+  <meta property="og:image" content="assets/renders/01-lunta-masterplan.png">
+  <meta name="theme-color" content="#0b3b4a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+<style id="bl-upgrades">
+.real-heart{position:relative;border-radius:var(--radius,22px);overflow:hidden;box-shadow:var(--shadow,0 20px 60px rgba(0,0,0,.25));background:#0b2a33}
+.real-heart video{display:block;width:100%;height:auto;aspect-ratio:832/464;object-fit:cover}
+.real-heart .rh-badge{position:absolute;left:16px;top:16px;background:rgba(255,255,255,.92);color:#0b4f5c;font-weight:700;font-size:.85rem;padding:7px 14px;border-radius:999px}
+.real-heart-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,4vw,56px);align-items:center}
+.lunta-map iframe{display:block;width:100%;height:460px;border:0;border-radius:var(--radius,22px);box-shadow:var(--shadow,0 20px 60px rgba(0,0,0,.2))}
+.lunta-map-meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;margin-top:22px}
+.lunta-map-meta .coords{font-weight:600;color:var(--sea,#0b4f5c)}
+.pitch-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+@media(max-width:860px){.real-heart-grid{grid-template-columns:1fr}.lunta-map iframe{height:360px}}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Bella Lunta Krk home"><img src="assets/img/favicon.svg" alt=""><span>Bella Lunta<small>Krk · Lunta</small></span></a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#activities" data-i18n="nav.activities">Activities</a></li>
+        <li><a href="index.html#gallery" data-i18n="nav.gallery">Visions</a></li>
+        <li><a href="soldi.html" data-i18n="nav.soldi">Soldi</a></li>
+        <li><a href="investors.html" data-i18n="nav.investors">Investors</a></li>
+        <li><a href="heart-portal.html" class="cta active" data-i18n="nav.heart">Heart Photo Portal</a></li>
+        <li><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="hr" aria-pressed="false">HR</button></div></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-hero" style="min-height:52svh">
+    <div class="hero-bg" style="background-image:image-set(url('assets/renders/05-lunta-heart-photo-spot.webp') type('image/webp'), url('assets/renders/05-lunta-heart-photo-spot.png') type('image/png'))" role="img" aria-label="The Lunta Heart photo spot"></div>
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold-l)">♥ Heart Photo Portal</span>
+      <h1>I love Krk “Lunta”</h1>
+      <p>Two photos. One post. Get featured across all Bella Lunta Cafe Bar social media — we follow you and tag you.</p>
+    </div>
+  </section>
+
+
+  <section id="real-heart" style="background:#fff;padding-bottom:0">
+    <div class="wrap real-heart-grid">
+      <div>
+        <div class="real-heart reveal">
+          <video autoplay muted loop playsinline preload="metadata" poster="assets/lunta-heart-real-poster.jpg" aria-label="The real Lunta stone heart overlooking the sea, Krk">
+            <source src="assets/lunta-heart-real.mp4" type="video/mp4">
+          </video>
+          <span class="rh-badge">♥ The real Lunta Stone Heart</span>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">Real · Lunta, Krk</span>
+        <h2>This is the real Lunta Stone Heart</h2>
+        <p class="lead">The stone heart above the sea at Lunta, Krk. Step inside it, share your social media, and we'll post your “I love Krk ‘Lunta’” moment everywhere.</p>
+        <a class="btn btn-gold" href="#portal">Upload your 2 photos ♥</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="portal" id="portal">
+    <div class="wrap steps">
+      <div>
+        <form id="heart-form" novalidate>
+          <div class="step" id="step1">
+            <div class="step-head"><span class="step-num">1</span><div><h3>Photo 1 — your social media</h3><small style="color:var(--muted)">Screenshot of your profile, your QR code, or a handle card</small></div></div>
+            <div class="drop" id="drop1" data-target="photo1">
+              <input type="file" id="photo1" name="photo1" accept="image/*" aria-label="Upload photo 1: your social media profile">
+              <div class="ph"><span class="big">📱</span><b>Tap to upload or take a photo</b><br><small>Instagram, Facebook, TikTok, X, LinkedIn…</small></div>
+            </div>
+            <div class="drop-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-camera="photo1">📷 Use camera</button>
+              <button type="button" class="btn btn-outline btn-sm" data-clear="photo1">Remove</button>
+            </div>
+            <div class="handle-row">
+              <div class="field"><label for="platform">Platform</label>
+                <select id="platform" name="platform"><option value="instagram">Instagram</option><option value="facebook">Facebook</option><option value="tiktok">TikTok</option><option value="x">X</option><option value="threads">Threads</option><option value="linkedin">LinkedIn</option><option value="youtube">YouTube</option><option value="other">Other</option></select></div>
+              <div class="field"><label for="handle">Your handle (optional, helps us tag you)</label><input id="handle" name="handle" type="text" placeholder="@yourname" autocomplete="off" autocapitalize="off"></div>
+            </div>
+          </div>
+
+          <div class="step" id="step2">
+            <div class="step-head"><span class="step-num">2</span><div><h3>Photo 2 — you inside the Lunta Heart</h3><small style="color:var(--muted)">Stand inside the “I ♥ Krk · Lunta” heart and smile</small></div></div>
+            <div class="drop" id="drop2" data-target="photo2">
+              <input type="file" id="photo2" name="photo2" accept="image/*" aria-label="Upload photo 2: you inside the heart">
+              <div class="ph"><span class="big">♥</span><b>Tap to upload or take a photo</b><br><small>You, your family or friends inside the heart</small></div>
+            </div>
+            <div class="drop-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-camera="photo2">📷 Use camera</button>
+              <button type="button" class="btn btn-outline btn-sm" data-clear="photo2">Remove</button>
+            </div>
+          </div>
+
+          <div class="step" id="step3">
+            <div class="step-head"><span class="step-num">3</span><div><h3>Review &amp; send</h3><small style="color:var(--muted)">Check the preview, add a note, and submit</small></div></div>
+            <div class="field" style="margin-bottom:14px"><label for="note">Your message (optional)</label><input id="note" name="note" maxlength="140" placeholder="e.g. Sunset dive day with friends!"></div>
+            <label class="check consent-box"><input type="checkbox" id="consent" name="consent" required> <span>I agree that Bella Lunta Cafe Bar may publish these photos with “I love Krk ‘Lunta’”, follow my social media account and tag me. People in the photo agree too.</span></label>
+            <label class="check" style="margin-top:8px"><input type="checkbox" id="adult" name="guardian"> <span>If children are in the photo, I am their parent or guardian and consent for them.</span></label>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+              <button type="submit" class="btn btn-gold" id="submit-btn" disabled>♥ Send to Bella Lunta</button>
+              <button type="button" class="btn btn-outline" id="download-btn" disabled>Download preview image</button>
+            </div>
+            <div class="queue-status" id="queue-status" role="status"></div>
+          </div>
+        </form>
+      </div>
+
+      <aside class="sticky">
+        <div class="phone">
+          <div class="post">
+            <div class="post-top"><img src="assets/img/favicon.svg" alt=""><div><b>bellaluntacafebar</b><small>Lunta · Krk Island, Croatia</small></div><span style="margin-left:auto">•••</span></div>
+            <canvas class="post-canvas" id="post-canvas" width="1080" height="1350" aria-label="Preview of the branded I love Krk Lunta post"></canvas>
+            <div class="post-actions"><span>♥</span><span>💬</span><span>✈️</span><span style="margin-left:auto">🔖</span></div>
+            <div class="post-cap" id="post-caption"></div>
+          </div>
+        </div>
+        <p style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:12px">Live preview · 4:5 feed format. Stories (9:16) are generated by the poster.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:30px"><span class="eyebrow">How it works</span><h2>From the heart to all our channels</h2></div>
+      <div class="how">
+        <div><b>1</b><h3>Share your profile</h3><p>Upload a screenshot, QR code or handle card of your social media.</p></div>
+        <div><b>2</b><h3>Pose in the heart</h3><p>Take a photo inside the “I ♥ Krk · Lunta” heart by the sea.</p></div>
+        <div><b>3</b><h3>We post you</h3><p>The Bella Lunta poster publishes “I love Krk ‘Lunta’” with your photo on every Bella Lunta channel.</p></div>
+        <div><b>4</b><h3>Follow &amp; tag</h3><p>We follow the account you shared, tag you, and add local Krk hashtags.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img src="assets/img/favicon.svg" alt="">Bella Lunta Krk</div>
+          <p data-i18n="foot.about">Lunta Sports, Diving &amp; Activity Hub, Town of Krk, Krk Island, Croatia.</p>
+          <div class="socials" aria-label="Bella Lunta Cafe Bar social media">
+            <a href="https://www.instagram.com/bellaluntacafebar/" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/bellaluntacafebar" rel="noopener">Facebook</a>
+            <a href="https://www.tiktok.com/@bellaluntacafebar" rel="noopener">TikTok</a>
+          </div>
+        </div>
+        <div><h4 data-i18n="foot.explore">Explore</h4><a href="index.html#activities" data-i18n="nav.activities">Activities</a><a href="index.html#gallery" data-i18n="nav.gallery">Visions</a><a href="heart-portal.html" data-i18n="nav.heart">Heart Photo Portal</a></div>
+        <div><h4 data-i18n="foot.project">Project</h4><a href="soldi.html" data-i18n="nav.soldi">Soldi</a><a href="investors.html" data-i18n="nav.investors">Investors</a><a href="investors.html#grad-krk">Grad Krk</a></div>
+        <div><h4 data-i18n="foot.contact">Contact</h4><a href="mailto:bellalunta@gmail.com">bellalunta@gmail.com</a><a href="https://bellaluntakrk.com">bellaluntakrk.com</a><span>Lunta, 51500 Krk, Croatia</span></div>
+      </div>
+      <div class="copyright"><span>© 2026 Bella Lunta Krk · I love Krk “Lunta” ♥</span><span class="concept-note" data-i18n="foot.concept">Visualisations are concepts and do not depict built conditions.</span></div>
+    </div>
+  </footer>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/heart-portal.js"></script>
+</body>
+</html>

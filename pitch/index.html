@@ -1,0 +1,2786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Lunta Krk &amp; Soldi — Island Krk Year-Round Investor Pitch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0B1F3A;
+      --navy-mid: #122D52;
+      --navy-soft: #1B3B66;
+      --stone: #F7F4EE;
+      --stone-deep: #ECE5D8;
+      --gold: #C89B3C;
+      --gold-light: #E5C16B;
+      --gold-pale: #FBF4E4;
+      --teal: #157A76;
+      --teal-light: #E3F3F2;
+      --ink: #16202E;
+      --muted: #526071;
+      --border: #DDD4C3;
+      --white: #FFFFFF;
+      --slide-w: 1280px;
+      --slide-h: 720px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #071324;
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+
+    /* Presentation Stage */
+    #stage {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 35%, #122B4E 0%, #071324 100%);
+      overflow: hidden;
+    }
+
+    #deck-scaler {
+      width: var(--slide-w);
+      height: var(--slide-h);
+      position: relative;
+      transform-origin: center center;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: var(--slide-w);
+      height: var(--slide-h);
+      padding: 44px 54px 48px 54px;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .slide.active {
+      display: flex;
+    }
+
+    /* Themes */
+    .slide-navy {
+      background: linear-gradient(135deg, #08182E 0%, #0F2849 58%, #14365C 100%);
+      color: var(--white);
+    }
+    .slide-light {
+      background: var(--stone);
+      color: var(--ink);
+    }
+    .slide-divider {
+      background: linear-gradient(125deg, #091B33 0%, #102C50 65%, #17416B 100%);
+      color: var(--white);
+      justify-content: center;
+    }
+
+    /* Decorative Adriatic Accent Bars */
+    .slide-light::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 55%, var(--teal) 100%);
+    }
+    .slide-navy::before, .slide-divider::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 50%, var(--teal) 100%);
+    }
+
+    /* Typography */
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+    .eyebrow-pill {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--navy);
+      background: var(--gold-pale);
+      border: 1px solid #E3C987;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .slide-navy .eyebrow-pill, .slide-divider .eyebrow-pill {
+      background: rgba(200, 155, 60, 0.16);
+      color: var(--gold-light);
+      border-color: rgba(229, 193, 107, 0.45);
+    }
+
+    h1 {
+      font-size: 54px;
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    h2 {
+      font-size: 34px;
+      line-height: 1.15;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .slide-navy h2, .slide-divider h2 {
+      color: var(--white);
+    }
+    .h2-compact {
+      font-size: 25px;
+      line-height: 1.15;
+      color: var(--navy);
+    }
+    .gold-range {
+      color: var(--gold);
+      font-family: 'Inter', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      margin-left: 6px;
+    }
+    .subtitle {
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .slide-navy .subtitle, .slide-divider .subtitle {
+      color: rgba(255,255,255,0.82);
+    }
+
+    /* Footer */
+    .slide-footer {
+      position: absolute;
+      bottom: 14px;
+      left: 54px;
+      right: 54px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      border-top: 1px solid rgba(11, 31, 58, 0.12);
+      padding-top: 8px;
+    }
+    .slide-navy .slide-footer, .slide-divider .slide-footer {
+      color: rgba(255,255,255,0.58);
+      border-top-color: rgba(255,255,255,0.14);
+    }
+
+    /* Layout Helpers */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .grid-60-40 { display: grid; grid-template-columns: 1.45fr 1fr; gap: 24px; }
+    .grid-40-60 { display: grid; grid-template-columns: 1fr 1.45fr; gap: 24px; }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      box-shadow: 0 4px 16px rgba(11, 31, 58, 0.04);
+    }
+    .card-navy {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .card-gold {
+      background: linear-gradient(135deg, #FFFDF8 0%, #FBF3E0 100%);
+      border: 1px solid #E2C580;
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .card-teal {
+      background: linear-gradient(135deg, #F6FCFB 0%, #E5F4F3 100%);
+      border: 1px solid #9CD3CF;
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .kpi-val {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--navy);
+    }
+    .slide-navy .kpi-val { color: var(--gold-light); }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal);
+      margin-top: 6px;
+    }
+    .slide-navy .kpi-label { color: #7EE0DA; }
+    .kpi-sub {
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+    .slide-navy .kpi-sub { color: rgba(255,255,255,0.75); }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .bullet-list li {
+      font-size: 13.5px;
+      line-height: 1.45;
+      padding-left: 18px;
+      position: relative;
+    }
+    .bullet-list li::before {
+      content: "◆";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      font-size: 9px;
+      color: var(--gold);
+    }
+
+    /* Cover Specific */
+    .cover-wrap {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 36px;
+      align-items: center;
+      height: 100%;
+      padding-bottom: 18px;
+    }
+    .cover-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+    .cover-chip {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      color: rgba(255,255,255,0.92);
+    }
+    .cover-panel {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(229,193,107,0.35);
+      border-radius: 16px;
+      padding: 26px;
+      backdrop-filter: blur(6px);
+    }
+    .coin-emblem {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #F4D88B 0%, #C89B3C 58%, #8F681E 100%);
+      border: 3px solid #FCE8B2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #0B1F3A;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 800;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.35);
+      margin-bottom: 16px;
+    }
+
+    /* Tables */
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      background: var(--white);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    table.data-table th {
+      background: var(--navy);
+      color: var(--white);
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    table.data-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #EAE3D5;
+      vertical-align: top;
+      line-height: 1.38;
+    }
+    table.data-table tr:last-child td { border-bottom: none; }
+    table.data-table tr:nth-child(even) td { background: #FAF8F3; }
+
+    /* 100 Ideas Matrix (Slides 14–23) */
+    .slide-header-compact {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .header-sub {
+      max-width: 390px;
+      text-align: right;
+      font-size: 12px;
+      line-height: 1.35;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .ideas-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(5, 1fr);
+      gap: 10px 16px;
+      flex: 1;
+      margin-bottom: 10px;
+    }
+    .idea-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 8px;
+      padding: 8px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+    }
+    .idea-card:nth-child(even) {
+      border-left-color: var(--teal);
+    }
+    .idea-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+    .idea-num {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--navy);
+      background: var(--gold-pale);
+      border: 1px solid #E2C47C;
+      border-radius: 6px;
+      padding: 2px 6px;
+      margin-top: 1px;
+    }
+    .idea-title-wrap {
+      flex: 1;
+      min-width: 0;
+    }
+    .idea-title {
+      font-size: 12.8px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .idea-prec {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--teal);
+      margin-top: 1px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .idea-desc {
+      font-size: 11.4px;
+      line-height: 1.32;
+      color: #374352;
+      padding-left: 36px;
+    }
+
+    /* Pillar cards */
+    .pillar-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .pillar-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .pillar-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .pillar-body {
+      font-size: 12px;
+      line-height: 1.42;
+      color: var(--muted);
+    }
+
+    /* Roadmap */
+    .phase-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      border-top: 4px solid var(--navy);
+    }
+    .phase-card.gold-top { border-top-color: var(--gold); }
+    .phase-card.teal-top { border-top-color: var(--teal); }
+
+    /* Floating Navigation HUD (Screen Only) */
+    #hud {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(11, 31, 58, 0.9);
+      border: 1px solid rgba(229, 193, 107, 0.35);
+      padding: 7px 14px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 12px;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 28px rgba(0,0,0,0.4);
+    }
+    #hud button {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    #hud button:hover { background: rgba(200, 155, 60, 0.38); }
+    #hud .hud-gold {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold-light);
+    }
+    #hud .hud-gold:hover { background: var(--gold-light); }
+    #progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      background: var(--gold);
+      transition: width 0.25s ease;
+      z-index: 120;
+    }
+
+    /* Overview Grid Modal */
+    #overview-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 19, 36, 0.95);
+      z-index: 200;
+      display: none;
+      flex-direction: column;
+      padding: 28px 40px;
+      overflow-y: auto;
+      color: #fff;
+    }
+    #overview-modal.open { display: flex; }
+    .ov-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .ov-item {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .ov-item:hover, .ov-item.current {
+      border-color: var(--gold);
+      background: rgba(200, 155, 60, 0.16);
+    }
+
+    /* Print / PDF Export Mode */
+    @page {
+      size: 13.3333in 7.5in;
+      margin: 0;
+    }
+    @media print {
+      html, body {
+        background: #fff !important;
+        overflow: visible !important;
+        width: auto !important;
+        height: auto !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      #hud, #progress-bar, #overview-modal { display: none !important; }
+      #stage {
+        position: static !important;
+        display: block !important;
+        background: none !important;
+        overflow: visible !important;
+      }
+      #deck-scaler {
+        width: 1280px !important;
+        height: auto !important;
+        transform: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        overflow: visible !important;
+      }
+      .slide {
+        position: relative !important;
+        display: flex !important;
+        width: 1280px !important;
+        height: 720px !important;
+        page-break-after: always !important;
+        break-after: page !important;
+      }
+      .slide:last-child {
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div id="stage">
+    <div id="deck-scaler">
+
+      <!-- SLIDE 1: COVER -->
+      <section class="slide slide-navy active" data-title="Cover: Bella Lunta Krk &amp; Soldi">
+        <div class="cover-wrap">
+          <div>
+            <span class="eyebrow-pill">ISLAND KRK · STRATEGIC INVESTMENT &amp; CIVIC PARTNERSHIP PITCH · 2027</span>
+            <h1 style="margin-top:10px;">Bella Lunta Krk<br><span style="color:var(--gold-light);">&amp; SOLDI</span></h1>
+            <p class="subtitle" style="font-size:19px; color:#F2ECE0; margin-top:16px; max-width:650px;">
+              <strong>Part 1:</strong> "The New Haludovo for Sport, Rec &amp; Kids Year-Round" — a 12-month active lifestyle anchor in Lunta, Krk.<br>
+              <strong>Part 2:</strong> <em>Soldi</em> — Island Krk's frictionless virtual reward coin uniting tourists, locals, and merchants with 100 proven global mechanisms.
+            </p>
+            <div class="cover-badge-row">
+              <span class="cover-chip">Lunta Diving &amp; Water Sports</span>
+              <span class="cover-chip">Year-Round Kids &amp; Sports Hub</span>
+              <span class="cover-chip">Bella Lunta Cafe Bar</span>
+              <span class="cover-chip">"I love Krk 'Lunta'" Heart Portal</span>
+              <span class="cover-chip">100 Global Soldi Mechanisms</span>
+            </div>
+          </div>
+          <div class="cover-panel">
+            <div class="coin-emblem">
+              <span style="font-size:24px; line-height:1;">S</span>
+              <span style="font-size:10px; letter-spacing:0.14em; font-family:Inter,sans-serif;">SOLDI</span>
+            </div>
+            <div style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold-light); font-weight:700;">Prepared Exclusively For</div>
+            <div style="font-size:18px; font-weight:700; margin-top:8px; line-height:1.35;">
+              Darijo Vasilić, Mayor of Grad Krk<br>
+              Igor Hrast, Head of Economics, Grad Krk
+            </div>
+            <div style="font-size:13.5px; color:rgba(255,255,255,0.78); margin-top:8px; line-height:1.45;">
+              Krk &amp; Croatian Tourism, Hospitality &amp; Sports Investors · Local Merchants · Institutional &amp; EU Funding Partners
+            </div>
+            <div style="margin-top:18px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.16); display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div>
+                <div style="font-size:22px; font-weight:800; color:var(--gold-light);">12 Months</div>
+                <div style="font-size:11px; color:rgba(255,255,255,0.7);">Seasonality Solution</div>
+              </div>
+              <div>
+                <div style="font-size:22px; font-weight:800; color:#7EE0DA;">100 Ideas</div>
+                <div style="font-size:11px; color:rgba(255,255,255,0.7);">Proven Global Coin Utility</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>BELLA LUNTA KRK &amp; SOLDI · CONFIDENTIAL INVESTOR &amp; MUNICIPAL PRESENTATION</span>
+          <span>Slide 1 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: EXECUTIVE SUMMARY -->
+      <section class="slide slide-light" data-title="Executive Summary: The Twin Engine">
+        <div>
+          <span class="eyebrow-pill">EXECUTIVE SUMMARY</span>
+          <h2>One Island. Two Reinforcing Engines of 12-Month Growth.</h2>
+          <p class="subtitle">Combining a flagship physical sports &amp; family destination in Lunta with an island-wide circular reward economy.</p>
+        </div>
+        <div class="grid-2" style="margin-top:14px;">
+          <div class="card" style="border-top:5px solid var(--navy);">
+            <div style="font-size:11px; font-weight:800; letter-spacing:0.1em; color:var(--teal); text-transform:uppercase;">ENGINE 01 · PHYSICAL DESTINATION ANCHOR</div>
+            <h3 style="font-size:24px; color:var(--navy); margin-top:6px;">Bella Lunta Krk</h3>
+            <p style="font-size:13.5px; color:var(--muted); margin-top:6px; line-height:1.45;">
+              Reclaiming the iconic Adriatic ambition of Haludovo—reimagined for 2027+ as a sustainable, year-round hub for diving, water sports, all-weather kids play, multi-sport courts, wellness, and Mediterranean hospitality.
+            </p>
+            <ul class="bullet-list" style="margin-top:12px;">
+              <li><strong>5 integrated revenue pillars</strong> driving daily footfall in summer AND winter.</li>
+              <li><strong>Viral "I love Krk 'Lunta'" Heart Portal</strong> turning visitors into global organic media.</li>
+              <li><strong>PPP &amp; EU Grant Ready</strong> — aligned with Grad Krk's proven ITP &amp; MINTS sports funding.</li>
+            </ul>
+          </div>
+          <div class="card-gold" style="border-top:5px solid var(--gold);">
+            <div style="font-size:11px; font-weight:800; letter-spacing:0.1em; color:#9A711D; text-transform:uppercase;">ENGINE 02 · DIGITAL CIRCULAR ECONOMY</div>
+            <h3 style="font-size:24px; color:var(--navy); margin-top:6px;">SOLDI — Island Krk Reward Coin</h3>
+            <p style="font-size:13.5px; color:#4A3E28; margin-top:6px; line-height:1.45;">
+              Named after Krk's Venetian/Adriatic currency heritage (<em>soldi</em>): a zero-friction, Euro-pegged virtual reward coin (closed/semi-open loyalty system—zero crypto regulatory friction) connecting tourists, locals, and SMEs.
+            </p>
+            <ul class="bullet-list" style="margin-top:12px;">
+              <li><strong>100 proven global mechanisms</strong> (CopenPay, Sardex, Sarubobo, South Tyrol, Chiemgauer).</li>
+              <li><strong>Up to 3x off-season earn multipliers</strong> actively shifting demand into Oct–May.</li>
+              <li><strong>2.4x–3.2x local Euro velocity</strong> keeping tourist &amp; resident spend inside Island Krk.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid-4" style="margin-top:14px;">
+          <div class="card" style="padding:14px 16px;">
+            <div class="kpi-val" style="font-size:30px;">1.43M</div>
+            <div class="kpi-label">Grad Krk Overnights (2025)</div>
+            <div class="kpi-sub">Record +4.9% YoY; 5–6M island-wide (~6% of Croatia).</div>
+          </div>
+          <div class="card" style="padding:14px 16px;">
+            <div class="kpi-val" style="font-size:30px; color:var(--teal);">+58%</div>
+            <div class="kpi-label">April Shoulder Surge</div>
+            <div class="kpi-sub">Dec +32.7%, Jun +31% — proving latent year-round demand.</div>
+          </div>
+          <div class="card" style="padding:14px 16px;">
+            <div class="kpi-val" style="font-size:30px; color:var(--gold);">52.7%</div>
+            <div class="kpi-label">Jul–Aug Bottleneck</div>
+            <div class="kpi-sub">Over half of all overnights crammed into 62 peak days.</div>
+          </div>
+          <div class="card" style="padding:14px 16px;">
+            <div class="kpi-val" style="font-size:30px;">75%</div>
+            <div class="kpi-label">EU/State Co-Funding Precedent</div>
+            <div class="kpi-sub">Grad Krk won €1.02M in May 2026 for sports infrastructure.</div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+          <span>Slide 2 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: THE KRK PARADOX (DATA & SVG CHART) -->
+      <section class="slide slide-light" data-title="The Krk Paradox: 2025–2026 Market Data">
+        <div>
+          <span class="eyebrow-pill">MARKET REALITY · OFFICIAL GRAD KRK DATA (2025–2026)</span>
+          <h2>The Krk Paradox: Record Volume, Extreme Seasonality &amp; Softening Spend</h2>
+          <p class="subtitle">Grad Krk achieved its best decade on record in 2025 (262,381 arrivals, 1,434,890 overnights), yet Mayor Vasilić flagged quieter street spending due to price sensitivity—exact proof that Krk needs year-round reasons to visit AND higher local spend velocity.</p>
+        </div>
+        <div class="grid-60-40" style="margin-top:12px; flex:1; align-items:stretch;">
+          <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="font-size:14px; color:var(--navy);">Grad Krk Monthly Share vs. YoY Growth Opportunity</strong>
+              <span style="font-size:11px; color:var(--teal); font-weight:700;">Source: TZ Grada Krka / Grad Krk (Jan 2026)</span>
+            </div>
+            <!-- SVG Seasonality Chart -->
+            <svg viewBox="0 0 640 270" width="100%" height="255" style="margin-top:6px;">
+              <!-- Gridlines -->
+              <line x1="45" y1="225" x2="620" y2="225" stroke="#D5CCB9" stroke-width="1.5"/>
+              <line x1="45" y1="175" x2="620" y2="175" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <line x1="45" y1="125" x2="620" y2="125" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <line x1="45" y1="75" x2="620" y2="75" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <line x1="45" y1="25" x2="620" y2="25" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <!-- Y Labels -->
+              <text x="38" y="229" text-anchor="end" font-size="10" fill="#64748B">0%</text>
+              <text x="38" y="179" text-anchor="end" font-size="10" fill="#64748B">8%</text>
+              <text x="38" y="129" text-anchor="end" font-size="10" fill="#64748B">16%</text>
+              <text x="38" y="79" text-anchor="end" font-size="10" fill="#64748B">24%</text>
+              <text x="38" y="29" text-anchor="end" font-size="10" fill="#64748B">32%</text>
+
+              <!-- Target Off-Season Opportunity Band -->
+              <rect x="48" y="155" width="190" height="70" fill="rgba(21,122,118,0.09)" rx="6"/>
+              <rect x="488" y="155" width="130" height="70" fill="rgba(21,122,118,0.09)" rx="6"/>
+              <text x="143" y="148" text-anchor="middle" font-size="10" font-weight="700" fill="#157A76">2x–3x SOLDI TARGET ZONE</text>
+              <text x="553" y="148" text-anchor="middle" font-size="10" font-weight="700" fill="#157A76">3x WINTER ZONE</text>
+
+              <!-- Bars (Jan-Dec estimated % share anchored on official Jul 25.3%, Aug 27.4%, Dec ~0.7%) -->
+              <!-- Jan -->
+              <rect x="58" y="221" width="32" height="4" rx="3" fill="#157A76"/>
+              <text x="74" y="242" text-anchor="middle" font-size="10.5" fill="#334155">Jan</text>
+              <!-- Feb -->
+              <rect x="105" y="220" width="32" height="5" rx="3" fill="#157A76"/>
+              <text x="121" y="242" text-anchor="middle" font-size="10.5" fill="#334155">Feb</text>
+              <!-- Mar -->
+              <rect x="152" y="213" width="32" height="12" rx="3" fill="#157A76"/>
+              <text x="168" y="242" text-anchor="middle" font-size="10.5" fill="#334155">Mar</text>
+              <!-- Apr (+58%) -->
+              <rect x="199" y="196" width="32" height="29" rx="3" fill="#C89B3C"/>
+              <text x="215" y="190" text-anchor="middle" font-size="10" font-weight="800" fill="#9A711D">+58%</text>
+              <text x="215" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F3A">Apr</text>
+              <!-- May -->
+              <rect x="246" y="176" width="32" height="49" rx="3" fill="#1B3B66"/>
+              <text x="262" y="242" text-anchor="middle" font-size="10.5" fill="#334155">May</text>
+              <!-- Jun (+31%) -->
+              <rect x="293" y="128" width="32" height="97" rx="3" fill="#C89B3C"/>
+              <text x="309" y="122" text-anchor="middle" font-size="10" font-weight="800" fill="#9A711D">+31%</text>
+              <text x="309" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F3A">Jun</text>
+              <!-- Jul (25.3%) -->
+              <rect x="340" y="67" width="32" height="158" rx="3" fill="#0B1F3A"/>
+              <text x="356" y="61" text-anchor="middle" font-size="10" font-weight="800" fill="#0B1F3A">25.3%</text>
+              <text x="356" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F3A">Jul</text>
+              <!-- Aug (27.4%) -->
+              <rect x="387" y="54" width="32" height="171" rx="3" fill="#0B1F3A"/>
+              <text x="403" y="48" text-anchor="middle" font-size="10" font-weight="800" fill="#0B1F3A">27.4%</text>
+              <text x="403" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F3A">Aug</text>
+              <!-- Sep (+14.5%) -->
+              <rect x="434" y="143" width="32" height="82" rx="3" fill="#C89B3C"/>
+              <text x="450" y="137" text-anchor="middle" font-size="10" font-weight="800" fill="#9A711D">+14.5%</text>
+              <text x="450" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F3A">Sep</text>
+              <!-- Oct -->
+              <rect x="481" y="205" width="32" height="20" rx="3" fill="#157A76"/>
+              <text x="497" y="242" text-anchor="middle" font-size="10.5" fill="#334155">Oct</text>
+              <!-- Nov -->
+              <rect x="528" y="220" width="32" height="5" rx="3" fill="#157A76"/>
+              <text x="544" y="242" text-anchor="middle" font-size="10.5" fill="#334155">Nov</text>
+              <!-- Dec (+32.7%) -->
+              <rect x="575" y="216" width="32" height="9" rx="3" fill="#C89B3C"/>
+              <text x="591" y="208" text-anchor="middle" font-size="10" font-weight="800" fill="#9A711D">+32.7%</text>
+              <text x="591" y="242" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0B1F3A">Dec</text>
+            </svg>
+            <div style="font-size:11.5px; color:var(--muted); border-top:1px solid #EAE3D5; padding-top:8px;">
+              <strong>Key Insight:</strong> Jul–Aug alone generate <strong>52.7%</strong> of annual overnights, straining beaches &amp; roads—while 8 months (Oct–May) run at under-capacity despite explosive YoY growth whenever outdoor/Advent programming exists.
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="card">
+              <strong style="font-size:13.5px; color:var(--navy);">Accommodation Mix (Ready for Soldi)</strong>
+              <div style="margin-top:10px; display:flex; flex-direction:column; gap:8px;">
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>Campsites (640,368 nights)</span><span>44.6%</span></div>
+                  <div style="height:8px; background:#EAE3D5; border-radius:4px; margin-top:3px;"><div style="width:44.6%; height:100%; background:var(--navy); border-radius:4px;"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>Private Apartments &amp; Villas (554,427)</span><span>38.6%</span></div>
+                  <div style="height:8px; background:#EAE3D5; border-radius:4px; margin-top:3px;"><div style="width:38.6%; height:100%; background:var(--gold); border-radius:4px;"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;"><span>Hotels &amp; Other (+12.3% arrivals)</span><span>16.8%</span></div>
+                  <div style="height:8px; background:#EAE3D5; border-radius:4px; margin-top:3px;"><div style="width:16.8%; height:100%; background:var(--teal); border-radius:4px;"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="card-teal" style="flex:1;">
+              <strong style="font-size:13.5px; color:var(--navy);">Core Drive-In Source Markets (2025)</strong>
+              <ul class="bullet-list" style="margin-top:8px;">
+                <li><strong>Germany:</strong> 548,264 overnights (+6.0%) — loves cycling, diving, eco-rewards.</li>
+                <li><strong>Austria:</strong> 170,761 overnights (+10.8%) — trained on Alpine Guest Passes.</li>
+                <li><strong>Slovenia:</strong> 121,807 overnights (+7.5%) — 2-hour drive for weekend sports.</li>
+                <li><strong>Domestic Croatia:</strong> 62,992 overnights (+15.7%) — fastest-growing off-season market.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+          <span>Slide 3 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: PART 1 DIVIDER -->
+      <section class="slide slide-divider" data-title="Part 1: Bella Lunta Krk">
+        <div style="max-width:900px;">
+          <span class="eyebrow-pill">PART 1 OF 3 · PHYSICAL DESTINATION ANCHOR</span>
+          <h1 style="font-size:56px; margin-top:14px;">Bella Lunta Krk</h1>
+          <h2 style="font-size:30px; color:var(--gold-light); font-weight:600; margin-top:10px; font-style:italic;">
+            "The New Haludovo for Sport, Rec &amp; Kids Year-Round"
+          </h2>
+          <p class="subtitle" style="font-size:18px; margin-top:20px; max-width:760px;">
+            Reviving Island Krk's boldest destination spirit—replacing seasonal passivity with an iconic, sustainable, 365-day waterfront sports, diving, family activity, and social hub in the Lunta zone of Krk.
+          </p>
+        </div>
+        <div class="slide-footer">
+          <span>PART 1 · BELLA LUNTA KRK</span>
+          <span>Slide 4 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: REVIVING THE HALUDOVO SPIRIT -->
+      <section class="slide slide-light" data-title="Reviving the Haludovo Spirit for 2027–2035">
+        <div>
+          <span class="eyebrow-pill">THE VISION · EVOLUTION OF AN ADRIATIC ICON</span>
+          <h2>From 1970s Haludovo Glamour to 2027's Year-Round Active Family Icon</h2>
+          <p class="subtitle">In 1972, architect Boris Magaš put Island Krk on the global map with Haludovo's audacious vision. Half a century later, luxury is no longer passive sunbeds—it is active health, family play, pristine nature, and community.</p>
+        </div>
+        <div class="grid-2" style="margin-top:16px; flex:1;">
+          <div class="card" style="background:#F3EFE6;">
+            <div style="font-size:11px; font-weight:800; color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">THE LEGACY MODEL (1970s–2010s)</div>
+            <h3 style="font-size:22px; color:var(--navy); margin-top:6px;">Sun-and-Sea Seasonality</h3>
+            <ul class="bullet-list" style="margin-top:12px;">
+              <li><strong>90-day operating window:</strong> Facilities shuttered from October to April; skilled staff forced to leave the island every autumn.</li>
+              <li><strong>Weather-dependent:</strong> A single rainy day or Bura wind leaves families with nothing to do.</li>
+              <li><strong>Passive consumption:</strong> Tourists pay high prices for generic beach access, driving the "price-sensitive, quieter street" dynamic noted in 2025.</li>
+              <li><strong>Disconnected local life:</strong> Tourist zones sit empty in winter while local Krk families lack modern all-weather sports &amp; kids spaces.</li>
+            </ul>
+          </div>
+          <div class="card-gold">
+            <div style="font-size:11px; font-weight:800; color:#9A711D; letter-spacing:0.1em; text-transform:uppercase;">THE BELLA LUNTA MODEL (2027–2035)</div>
+            <h3 style="font-size:22px; color:var(--navy); margin-top:6px;">"New Haludovo" — 365-Day Active Hub</h3>
+            <ul class="bullet-list" style="margin-top:12px;">
+              <li><strong>12-month operating calendar:</strong> Summer diving &amp; water sports seamlessly transition into autumn/spring training camps, indoor kids play, padel, and winter wellness.</li>
+              <li><strong>All-weather resilience:</strong> Covered multi-sport &amp; kids zones convert rainy days and winter weekends into peak revenue days.</li>
+              <li><strong>High-margin experiential spend:</strong> Coaching, dive certifications, family passes, events, and Bella Lunta Cafe Bar drive repeat daily visits.</li>
+              <li><strong>Built for Locals + Visitors alike:</strong> Krk youth academies &amp; schools use the hub Oct–May; international families flood it Apr–Oct.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>PART 1 · BELLA LUNTA KRK</span>
+          <span>Slide 5 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: THE FIVE PILLARS OF BELLA LUNTA KRK -->
+      <section class="slide slide-light" data-title="The Five Pillars of Bella Lunta Krk">
+        <div>
+          <span class="eyebrow-pill">MASTERPLAN ARCHITECTURE</span>
+          <h2>The Five Integrated Pillars of Bella Lunta Krk</h2>
+          <p class="subtitle">Designed as a compact, capital-efficient coastal ecosystem where every pillar feeds traffic and Soldi rewards to the others.</p>
+        </div>
+        <div class="grid-5" style="margin-top:16px; flex:1; align-items:stretch;">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <div class="pillar-title">Lunta Diving &amp; Water Sports Center</div>
+            <div class="pillar-body">PADI/SSI dive academy, reef excursions, dry-suit winter diving, sea kayaking, SUP, snorkeling trails, and silent electric watercraft.</div>
+            <div style="margin-top:auto; font-size:11px; font-weight:700; color:var(--teal); padding-top:8px; border-top:1px solid #EFE9DC;">Peak: Apr–Nov + Winter Dry-Suit</div>
+          </div>
+          <div class="pillar-card" style="border-top-color:var(--teal);">
+            <div class="pillar-num" style="color:var(--teal);">02</div>
+            <div class="pillar-title">Year-Round Kids &amp; Family Activity Hub</div>
+            <div class="pillar-body">All-weather indoor/outdoor adventure play, climbing wall, Junior Explorer skill camps, rainy-day sanctuary, birthday zone, and supervised evening Kids Club.</div>
+            <div style="margin-top:auto; font-size:11px; font-weight:700; color:var(--teal); padding-top:8px; border-top:1px solid #EFE9DC;">Peak: 365 Days / Year</div>
+          </div>
+          <div class="pillar-card" style="border-top-color:var(--navy);">
+            <div class="pillar-num" style="color:var(--navy);">03</div>
+            <div class="pillar-title">Outdoor / Indoor Sports &amp; Wellness Park</div>
+            <div class="pillar-body">Padel, pickleball, 3x3 basketball, functional fitness, Camino Krk cycling basecamp, plus recovery sauna, cold-plunge, and sports therapy.</div>
+            <div style="margin-top:auto; font-size:11px; font-weight:700; color:var(--teal); padding-top:8px; border-top:1px solid #EFE9DC;">Peak: 365 Days + Training Camps</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">04</div>
+            <div class="pillar-title">Bella Lunta Cafe Bar &amp; Community Terrace</div>
+            <div class="pillar-body">Mediterranean waterfront cafe, healthy athlete bowls, specialty coffee, sunset cocktails, local Krk wine/olive pairings, and off-season coworking lounge.</div>
+            <div style="margin-top:auto; font-size:11px; font-weight:700; color:var(--teal); padding-top:8px; border-top:1px solid #EFE9DC;">High-Frequency Daily Anchor</div>
+          </div>
+          <div class="pillar-card" style="border-top-color:#C0392B;">
+            <div class="pillar-num" style="color:#C0392B;">05</div>
+            <div class="pillar-title">"I love Krk 'Lunta'" Heart Photo Portal</div>
+            <div class="pillar-body">Iconic coastal sculpture + automated 2-photo social engine: visitor photo inside the Heart + handle card → instant multi-channel posting, tagging &amp; Soldi drop.</div>
+            <div style="margin-top:auto; font-size:11px; font-weight:700; color:#C0392B; padding-top:8px; border-top:1px solid #EFE9DC;">Zero-CAC Global Viral Engine</div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>PART 1 · BELLA LUNTA KRK</span>
+          <span>Slide 6 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: DEEP DIVE — DIVING, WATER SPORTS & 12-MONTH SPORTS PARK -->
+      <section class="slide slide-light" data-title="Deep Dive: Diving, Water Sports &amp; Sports Park">
+        <div>
+          <span class="eyebrow-pill">PILLARS 01 &amp; 03 · ACTIVE TOURISM ENGINE</span>
+          <h2>Lunta Diving, Water Sports &amp; All-Season Sports Park</h2>
+          <p class="subtitle">Turning Island Krk's crystal-clear Kvarner bay and 300+ km of trails into a premier European sports-tourism basecamp.</p>
+        </div>
+        <div class="grid-2" style="margin-top:14px; flex:1;">
+          <div class="card">
+            <h3 style="font-size:21px; color:var(--navy); border-bottom:2px solid var(--gold); padding-bottom:8px;">Lunta Diving &amp; Water Sports Center</h3>
+            <ul class="bullet-list" style="margin-top:12px;">
+              <li><strong>Full-Service Dive Academy:</strong> Discover Scuba, PADI/SSI Open Water to Divemaster, youth "Bubblemaker" programs, and guided reef/wreck tours.</li>
+              <li><strong>Off-Season Dry-Suit Advantage:</strong> Krk's autumn/winter water boasts 25m+ visibility—ideal for German/Austrian dive clubs seeking 4-day shoulder-season trips.</li>
+              <li><strong>Green Fleet Rentals:</strong> Glass-bottom kayaks, SUP boards, wind-foil intros, and silent electric boats that protect Lunta bay's marine tranquility.</li>
+              <li><strong>Eco-Dive Citizenship:</strong> Weekly reef cleanups and marine biodiversity logs directly integrated with Soldi Eco-Bounties (#41, #48).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="font-size:21px; color:var(--navy); border-bottom:2px solid var(--teal); padding-bottom:8px;">Outdoor / Indoor Sports &amp; Wellness Park</h3>
+            <ul class="bullet-list" style="margin-top:12px;">
+              <li><strong>High-Demand Racket &amp; Court Sports:</strong> Covered/semi-covered Padel &amp; Pickleball courts (Europe's fastest-growing sports) + 3x3 basketball and beach volleyball.</li>
+              <li><strong>Camino Krk &amp; Cycling Basecamp:</strong> E-bike charging, bike wash/repair station, locker showers, and Strava-linked Soldi trail challenges (#3, #6).</li>
+              <li><strong>Training Camp Magnet (Oct–Apr):</strong> Packaged hotel + court + recovery deals for visiting swim, rowing, martial arts, and cycling clubs from DE/AT/SI/HR.</li>
+              <li><strong>Nordic-Adriatic Recovery Zone:</strong> Sea-view sauna, cold plunge, sports massage, and stretching deck—monetizing post-workout relaxation year-round.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card-navy" style="background:var(--navy); color:#fff; margin-top:14px; display:flex; justify-content:space-between; align-items:center; padding:14px 22px;">
+          <div style="font-size:13.5px;"><strong>Synergy with Grad Krk Public Sports Investments:</strong> Complements Grad Krk's EU-funded martial arts &amp; sports hall (€1.39M, 75% grant-funded) with private waterfront recreation &amp; hospitality.</div>
+          <span style="background:var(--gold); color:var(--navy); font-weight:800; font-size:11.5px; padding:6px 12px; border-radius:999px; white-space:nowrap; margin-left:16px;">PUBLIC + PRIVATE FIT</span>
+        </div>
+        <div class="slide-footer">
+          <span>PART 1 · BELLA LUNTA KRK</span>
+          <span>Slide 7 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: DEEP DIVE — KIDS HUB, CAFE BAR & HEART PORTAL -->
+      <section class="slide slide-light" data-title="Deep Dive: Kids Hub, Cafe Bar &amp; Heart Portal">
+        <div>
+          <span class="eyebrow-pill">PILLARS 02, 04 &amp; 05 · FAMILY, HOSPITALITY &amp; VIRAL GROWTH</span>
+          <h2>Year-Round Kids Hub, Bella Lunta Cafe Bar &amp; Viral Heart Portal</h2>
+          <p class="subtitle">Solving Krk's family entertainment gap while building an automated global social-media flywheel.</p>
+        </div>
+        <div class="grid-3" style="margin-top:14px; flex:1;">
+          <div class="card">
+            <div style="font-size:11px; font-weight:800; color:var(--teal); letter-spacing:0.08em;">PILLAR 02 · FAMILY ANCHOR</div>
+            <h3 style="font-size:20px; color:var(--navy); margin-top:4px;">Kids &amp; Youth Activity Hub</h3>
+            <ul class="bullet-list" style="margin-top:10px;">
+              <li><strong>Rain-Proof Sanctuary:</strong> Indoor bouldering, obstacle courses, and creative STEM workshops.</li>
+              <li><strong>Junior Soldi Economy:</strong> Kids earn badges &amp; Junior Soldi for sports, swimming, and eco-quests.</li>
+              <li><strong>Evening Kids Club:</strong> Supervised play unlocks parents' dining nights at local konobe.</li>
+              <li><strong>Local School Partner:</strong> Winter PE classes, birthday parties, and weekend youth leagues.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div style="font-size:11px; font-weight:800; color:var(--gold); letter-spacing:0.08em;">PILLAR 04 · DAILY CASHFLOW</div>
+            <h3 style="font-size:20px; color:var(--navy); margin-top:4px;">Bella Lunta Cafe Bar</h3>
+            <ul class="bullet-list" style="margin-top:10px;">
+              <li><strong>All-Day Coastal Terrace:</strong> Sunrise espresso for swimmers, protein bowls for athletes, golden-hour cocktails for families.</li>
+              <li><strong>Soldi Flagship Mint:</strong> 10% instant Soldi cashback on every order drives rapid wallet adoption.</li>
+              <li><strong>Winter Coworking Lounge:</strong> High-speed fiber + sea view attracts remote workers Nov–Mar.</li>
+              <li><strong>Local Krk Showcase:</strong> Vrbnik Žlahtina, island olive oils, craft cheeses, and acoustic nights.</li>
+            </ul>
+          </div>
+          <div class="card-gold" style="border-color:#D99B52;">
+            <div style="font-size:11px; font-weight:800; color:#B03A2E; letter-spacing:0.08em;">PILLAR 05 · ZERO-CAC VIRAL ENGINE</div>
+            <h3 style="font-size:20px; color:var(--navy); margin-top:4px;">"I love Krk 'Lunta'" Heart Portal</h3>
+            <ul class="bullet-list" style="margin-top:10px;">
+              <li><strong>Simple 2-Photo Flow:</strong> (1) Visitor photo framed inside the iconic coastal Heart + (2) Visitor's social media handle card.</li>
+              <li><strong>Automated AI Publishing:</strong> Publishes to all Bella Lunta channels with <em>"I love Krk 'Lunta'"</em>, auto-follows the guest, and tags them + local Krk hashtags.</li>
+              <li><strong>Instant 50 Soldi Drop:</strong> Verified post credits Soldi immediately for a drink or activity.</li>
+              <li><strong>Owned Winter Audience:</strong> Converts summer tourists into reachable followers for off-season offers.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>PART 1 · BELLA LUNTA KRK</span>
+          <span>Slide 8 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: INVESTOR & GRAD KRK VALUE PROPOSITION -->
+      <section class="slide slide-light" data-title="Grad Krk &amp; Investor Value Proposition">
+        <div>
+          <span class="eyebrow-pill">COMMERCIAL &amp; CIVIC ALIGNMENT</span>
+          <h2>Win-Win Structure: Grad Krk, Investors &amp; EU Co-Funding</h2>
+          <p class="subtitle">Engineered as a transparent Public-Private Partnership (PPP) / concession model that delivers municipal strategic goals while generating resilient 12-month investor returns.</p>
+        </div>
+        <div class="grid-2" style="margin-top:14px;">
+          <div class="card" style="border-left:5px solid var(--navy);">
+            <h3 style="font-size:20px; color:var(--navy);">Value for Grad Krk &amp; Community</h3>
+            <ul class="bullet-list" style="margin-top:10px;">
+              <li><strong>Delivers Tourism Strategy Goals:</strong> Extends season beyond 90 summer days toward 12-month active tourism without adding congested apartment beds.</li>
+              <li><strong>Year-Round Local Employment:</strong> Replaces purely seasonal staffing with permanent full-time jobs for Krk coaches, dive instructors, and hospitality pros.</li>
+              <li><strong>Youth &amp; Civic Infrastructure:</strong> Subsidized local school &amp; youth sports hours + community green mobility &amp; recycling gains.</li>
+              <li><strong>Real-Time Destination Intelligence:</strong> Anonymized Soldi analytics give Grad Krk &amp; TZ Grada Krk live data on visitor flow, spending, and off-season demand.</li>
+            </ul>
+          </div>
+          <div class="card" style="border-left:5px solid var(--gold);">
+            <h3 style="font-size:20px; color:var(--navy);">Value for Anchor &amp; Co-Investors</h3>
+            <ul class="bullet-list" style="margin-top:10px;">
+              <li><strong>Diversified 5-Stream Revenue:</strong> Diving/water sports, court/wellness memberships, kids hub/camps, F&amp;B terrace, and Soldi merchant/sponsor network fees.</li>
+              <li><strong>EU &amp; National Grant Leverage:</strong> Strong alignment with EU Integrated Territorial Program (ITP 2021–2027), NPOO Green/Digital Tourism Transition, and MINTS sports grants.</li>
+              <li><strong>Capital-Efficient Modular Rollout:</strong> Phase 1 (Cafe, Heart Portal, Diving, Outdoor Courts, Soldi Pilot) generates cashflow immediately while Phase 2 scales indoor hub.</li>
+              <li><strong>Defensible Network Moat:</strong> Once 100+ Krk merchants and campsites adopt Soldi, Bella Lunta becomes the permanent behavioral center of Island Krk.</li>
+            </ul>
+          </div>
+        </div>
+        <table class="data-table" style="margin-top:14px;">
+          <thead>
+            <tr>
+              <th>Capital / Partnership Layer</th>
+              <th>Primary Role</th>
+              <th>Key Funding / Return Mechanism</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Grad Krk &amp; TZ Grada Krk</strong></td>
+              <td>Long-term maritime/land concession, zoning alignment, civic Soldi endorsement</td>
+              <td>Concession fees, higher year-round municipal tax base, EU ITP island grants (up to 60–75% on public sports components)</td>
+            </tr>
+            <tr>
+              <td><strong>Anchor &amp; Private Co-Investors</strong></td>
+              <td>SPV equity for Bella Lunta facilities, modular indoor/outdoor buildout &amp; Soldi platform</td>
+              <td>12-month operating EBITDA across 5 pillars + Soldi corporate/sponsor float &amp; VIP Patron ARR</td>
+            </tr>
+            <tr>
+              <td><strong>Local Hospitality &amp; SMEs</strong></td>
+              <td>Zero-capex Soldi merchant &amp; host onboarding (camps, hotels, villas, konobe)</td>
+              <td>+14–22% merchant ticket uplift, 0% OTA direct-booking savings, off-season footfall</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="slide-footer">
+          <span>PART 1 · BELLA LUNTA KRK</span>
+          <span>Slide 9 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 10: PART 2 DIVIDER -->
+      <section class="slide slide-divider" data-title="Part 2: SOLDI — Island Krk Virtual Reward Coin">
+        <div style="max-width:920px;">
+          <span class="eyebrow-pill">PART 2 OF 3 · ISLAND-WIDE DIGITAL LOYALTY &amp; REWARD ECONOMY</span>
+          <h1 style="font-size:58px; margin-top:14px;">SOLDI</h1>
+          <h2 style="font-size:28px; color:var(--gold-light); font-weight:600; margin-top:10px;">
+            Island Krk's Virtual Reward Coin for Tourists, Locals &amp; Merchants
+          </h2>
+          <p class="subtitle" style="font-size:17.5px; margin-top:18px; max-width:780px;">
+            Inspired by Krk's historic Venetian/Adriatic <em>soldi</em> heritage—engineered with zero crypto regulatory friction and powered by <strong>100 of the world's best real-world mechanisms already in action globally</strong>.
+          </p>
+        </div>
+        <div class="slide-footer">
+          <span>PART 2 · SOLDI ISLAND KRK REWARD COIN</span>
+          <span>Slide 10 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 11: WHY SOLDI? HERITAGE MEETS FRICTIONLESS UTILITY -->
+      <section class="slide slide-light" data-title="Why Soldi? Heritage Meets Frictionless Utility">
+        <div>
+          <span class="eyebrow-pill">ARCHITECTURE &amp; REGULATORY SIMPLICITY</span>
+          <h2>Why "Soldi"? Adriatic Heritage With Zero Regulatory Friction</h2>
+          <p class="subtitle">Everyone on Krk and across the Adriatic already knows the word <em>soldi</em>—warm, memorable, historic, and instantly understood by locals and European visitors alike.</p>
+        </div>
+        <div class="grid-3" style="margin-top:16px;">
+          <div class="card-gold">
+            <div style="font-size:11px; font-weight:800; color:#9A711D; letter-spacing:0.1em;">01 · INSTANT BRAND RESONANCE</div>
+            <h3 style="font-size:20px; color:var(--navy); margin-top:6px;">Venetian-Adriatic Roots</h3>
+            <p style="font-size:13px; color:#4A3E28; margin-top:8px; line-height:1.48;">
+              For centuries, <em>soldi</em> circulated across Krk and Kvarner ports. Reviving the name as Island Krk's modern digital reward coin gives tourists an authentic cultural story ("spend Soldi like an islander") rather than a generic corporate point scheme.
+            </p>
+          </div>
+          <div class="card">
+            <div style="font-size:11px; font-weight:800; color:var(--teal); letter-spacing:0.1em;">02 · ZERO CRYPTO FRICTION</div>
+            <h3 style="font-size:20px; color:var(--navy); margin-top:6px;">Closed / Semi-Open Loyalty Coin</h3>
+            <p style="font-size:13px; color:var(--muted); margin-top:8px; line-height:1.48;">
+              <strong>Not a speculative cryptocurrency.</strong> Operates legally as a closed/limited-network loyalty credit &amp; multi-purpose voucher (pegged 100 Soldi = €1.00 utility value) under standard EU/Croatian commercial loyalty &amp; PSD2 limited-network exemptions. No volatility, no wallet seed phrases, no MiCA hurdles.
+            </p>
+          </div>
+          <div class="card">
+            <div style="font-size:11px; font-weight:800; color:var(--navy); letter-spacing:0.1em;">03 · 10-SECOND ONBOARDING</div>
+            <h3 style="font-size:20px; color:var(--navy); margin-top:6px;">QR, NFC &amp; Mobile Wallet</h3>
+            <p style="font-size:13px; color:var(--muted); margin-top:8px; line-height:1.48;">
+              Works via lightweight web-app + Apple Wallet / Google Wallet pass + campsite NFC wristbands. Tourists scan a QR code at eVisitor check-in, Bella Lunta Cafe, or the Heart Portal—earning and spending Soldi in under 10 seconds with standard merchant POS or smartphone scan.
+            </p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px; background:var(--navy); color:#fff; padding:16px 22px;">
+          <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:16px; text-align:center;">
+            <div>
+              <div style="font-size:22px; font-weight:800; color:var(--gold-light);">100 Soldi = €1</div>
+              <div style="font-size:11.5px; color:rgba(255,255,255,0.75); margin-top:3px;">Intuitive Fixed Peg (Zero Volatility)</div>
+            </div>
+            <div>
+              <div style="font-size:22px; font-weight:800; color:#7EE0DA;">0% Crypto Risk</div>
+              <div style="font-size:11.5px; color:rgba(255,255,255,0.75); margin-top:3px;">EU Limited-Network Loyalty Structure</div>
+            </div>
+            <div>
+              <div style="font-size:22px; font-weight:800; color:var(--gold-light);">1x / 2x / 3x</div>
+              <div style="font-size:11.5px; color:rgba(255,255,255,0.75); margin-top:3px;">Dynamic Seasonal Earn Multipliers</div>
+            </div>
+            <div>
+              <div style="font-size:22px; font-weight:800; color:#7EE0DA;">100% Local Lock-In</div>
+              <div style="font-size:11.5px; color:rgba(255,255,255,0.75); margin-top:3px;">Redeemable Only on Island Krk</div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>PART 2 · SOLDI ISLAND KRK REWARD COIN</span>
+          <span>Slide 11 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 12: HOW SOLDI WORKS (CLOSED-LOOP FLYWHEEL SVG) -->
+      <section class="slide slide-light" data-title="How Soldi Works: Island Circular Flywheel">
+        <div>
+          <span class="eyebrow-pill">TOKENOMICS &amp; CIRCULAR MECHANICS</span>
+          <h2>The Soldi Closed-Loop Flywheel: Earn, Multiply, Burn, Re-Circulate</h2>
+          <p class="subtitle">Every euro spent or positive action taken on Krk generates local purchasing power that cannot leak off the island.</p>
+        </div>
+        <div class="grid-60-40" style="margin-top:12px; flex:1; align-items:center;">
+          <div class="card" style="padding:14px; display:flex; align-items:center; justify-content:center; height:100%;">
+            <svg viewBox="0 0 680 390" width="100%" height="365">
+              <defs>
+                <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C89B3C"/>
+                </marker>
+                <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#157A76"/>
+                </marker>
+              </defs>
+              <!-- Outer Orbit Ring -->
+              <circle cx="340" cy="195" r="142" fill="none" stroke="#E5DAC5" stroke-width="3" stroke-dasharray="8,6"/>
+
+              <!-- Center Hub -->
+              <circle cx="340" cy="195" r="68" fill="#0B1F3A" stroke="#C89B3C" stroke-width="4"/>
+              <text x="340" y="185" text-anchor="middle" font-family="Playfair Display, serif" font-size="24" font-weight="700" fill="#E5C16B">SOLDI</text>
+              <text x="340" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">ISLAND KRK</text>
+              <text x="340" y="220" text-anchor="middle" font-size="10" fill="#7EE0DA">2.4x–3.2x VELOCITY</text>
+
+              <!-- Node 1: Top (EARN) -->
+              <rect x="215" y="12" width="250" height="62" rx="10" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="2"/>
+              <text x="340" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0B1F3A">1. EARN (Tourists &amp; Locals)</text>
+              <text x="340" y="51" text-anchor="middle" font-size="10.5" fill="#526071">Diving · Steps · Cleanups · Heart Portal</text>
+              <text x="340" y="65" text-anchor="middle" font-size="10.5" fill="#157A76" font-weight="700">eVisitor Check-In · Off-Season 3x</text>
+
+              <!-- Node 2: Right (SPEND / BURN) -->
+              <rect x="475" y="158" width="195" height="74" rx="10" fill="#FBF4E4" stroke="#C89B3C" stroke-width="2"/>
+              <text x="572" y="180" text-anchor="middle" font-size="12" font-weight="800" fill="#0B1F3A">2. SPEND AT MERCHANTS</text>
+              <text x="572" y="197" text-anchor="middle" font-size="10.5" fill="#4A3E28">Konobe · Bella Lunta Cafe</text>
+              <text x="572" y="212" text-anchor="middle" font-size="10.5" fill="#4A3E28">OPGs · Sports · Bus · Museums</text>
+              <text x="572" y="225" text-anchor="middle" font-size="10" font-weight="700" fill="#9A711D">+14–22% Higher Ticket Size</text>
+
+              <!-- Node 3: Bottom (B2B RE-SPEND) -->
+              <rect x="205" y="314" width="270" height="64" rx="10" fill="#E3F3F2" stroke="#157A76" stroke-width="2"/>
+              <text x="340" y="336" text-anchor="middle" font-size="12" font-weight="800" fill="#0B1F3A">3. LOCAL B2B &amp; RESIDENT RE-SPEND</text>
+              <text x="340" y="353" text-anchor="middle" font-size="10.5" fill="#334155">SMEs pay island suppliers &amp; staff bonuses</text>
+              <text x="340" y="367" text-anchor="middle" font-size="10.5" font-weight="700" fill="#157A76">3% Auto-Donation to Krk Youth &amp; Eco Clubs</text>
+
+              <!-- Node 4: Left (SPONSORS & GRAD KRK) -->
+              <rect x="10" y="158" width="195" height="74" rx="10" fill="#FFFFFF" stroke="#1B3B66" stroke-width="2"/>
+              <text x="107" y="180" text-anchor="middle" font-size="12" font-weight="800" fill="#0B1F3A">4. BACKING &amp; FUNDING</text>
+              <text x="107" y="197" text-anchor="middle" font-size="10.5" fill="#526071">Merchant Cashback Budgets</text>
+              <text x="107" y="212" text-anchor="middle" font-size="10.5" fill="#526071">Hotels/Camps · EU Eco Grants</text>
+              <text x="107" y="225" text-anchor="middle" font-size="10" font-weight="700" fill="#0B1F3A">Brand &amp; Event Sponsors</text>
+
+              <!-- Curved Flow Arrows -->
+              <path d="M 465 55 Q 545 85 560 150" fill="none" stroke="#C89B3C" stroke-width="3" marker-end="url(#arrowGold)"/>
+              <path d="M 560 238 Q 540 315 480 340" fill="none" stroke="#157A76" stroke-width="3" marker-end="url(#arrowTeal)"/>
+              <path d="M 200 340 Q 130 315 112 238" fill="none" stroke="#C89B3C" stroke-width="3" marker-end="url(#arrowGold)"/>
+              <path d="M 112 150 Q 130 85 210 55" fill="none" stroke="#157A76" stroke-width="3" marker-end="url(#arrowTeal)"/>
+            </svg>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <div class="card">
+              <strong style="font-size:13.5px; color:var(--navy);">Self-Funding Economics</strong>
+              <p style="font-size:12.5px; color:var(--muted); margin-top:5px; line-height:1.45;">
+                Merchants fund Soldi only on verified incremental sales (e.g., 5–10% cashback instead of 15–30% OTA fees). Eco/off-season drops are co-funded by sponsors, hotels, and EU green-transition budgets.
+              </p>
+            </div>
+            <div class="card-gold">
+              <strong style="font-size:13.5px; color:var(--navy);">Anti-Hoarding Velocity Design</strong>
+              <p style="font-size:12.5px; color:#4A3E28; margin-top:5px; line-height:1.45;">
+                Following Bavaria's Chiemgauer precedent, promotional bonus Soldi carry a 6-month gentle expiry—nudging rapid spending before departure OR converting into a "Winter Boomerang" credit for a return trip.
+              </p>
+            </div>
+            <div class="card-teal">
+              <strong style="font-size:13.5px; color:var(--navy);">Transparent Clearing &amp; Zero Fraud</strong>
+              <p style="font-size:12.5px; color:#234947; margin-top:5px; line-height:1.45;">
+                Every Soldi minted is auditable in a centralized cloud ledger with automated monthly Euro settlement for merchants who opt to cash out (small 2–3% exit fee encourages B2B re-spend in Soldi instead).
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>PART 2 · SOLDI ISLAND KRK REWARD COIN</span>
+          <span>Slide 12 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 13: GLOBAL PROOF POINTS -->
+      <section class="slide slide-light" data-title="Global Proof Points: Real Systems in Action">
+        <div>
+          <span class="eyebrow-pill">PROVEN GLOBAL BENCHMARKS</span>
+          <h2>Not Theory — Built on Proven Destination &amp; Island Currencies Worldwide</h2>
+          <p class="subtitle">Soldi synthesizes the highest-performing mechanics from six battle-tested global destination and regional reward systems.</p>
+        </div>
+        <table class="data-table" style="margin-top:14px;">
+          <thead>
+            <tr>
+              <th>Global Benchmark</th>
+              <th>Location</th>
+              <th>Model Type</th>
+              <th>Verified Real-World Traction</th>
+              <th>What Soldi Adopts for Island Krk</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>CopenPay</strong></td>
+              <td>Copenhagen, Denmark</td>
+              <td>Action-to-Experience Tourist Currency</td>
+              <td><strong>30,000+ participants</strong>, tripled in 2025 to 100+ partners, <strong>+59% bike rentals</strong>, 1,200+ kg trash collected, 98% recommend</td>
+              <td>Beach/reef cleanups, green-arrival &amp; bike rewards, 4+ night stay bonuses</td>
+            </tr>
+            <tr>
+              <td><strong>Sardex</strong></td>
+              <td>Sardinia, Italy (Island)</td>
+              <td>Island B2B/B2E Mutual Credit</td>
+              <td><strong>3,800+ island SMEs</strong>, 2,300+ employee accounts, <strong>€212M+</strong> cumulative local trade volume</td>
+              <td>Winter B2B SME clearing, employee bonus perks, keeping island cashflow local</td>
+            </tr>
+            <tr>
+              <td><strong>Sarubobo Coin</strong></td>
+              <td>Hida-Takayama, Japan</td>
+              <td>Digital Tourist &amp; Local Coin</td>
+              <td><strong>1,500+ local merchants</strong> (600+ restaurants, 75 hotels), tourist volunteer earning via <em>Hidasuke</em></td>
+              <td>Secret "Soldi-only" konoba menus, QR tap-to-pay, olive-harvest volunteer earn</td>
+            </tr>
+            <tr>
+              <td><strong>South Tyrol Guest Pass</strong></td>
+              <td>South Tyrol, Italy</td>
+              <td>Universal Hospitality Pass</td>
+              <td>Issued automatically at hotel check-in across entire region; drives massive off-season mobility &amp; cultural visits</td>
+              <td>Automatic eVisitor welcome Soldi drop + island bus &amp; heritage entry</td>
+            </tr>
+            <tr>
+              <td><strong>Chiemgauer</strong></td>
+              <td>Bavaria, Germany</td>
+              <td>Regional Circular Currency</td>
+              <td><strong>350+ businesses</strong>, circulates <strong>2.5x faster</strong> than Euros via demurrage, funds local youth/civic clubs (3%)</td>
+              <td>Gentle bonus expiry velocity nudge + automatic 3% Krk youth club donations</td>
+            </tr>
+            <tr>
+              <td><strong>Healthy 365 &amp; KidZania</strong></td>
+              <td>Singapore &amp; Global</td>
+              <td>Active Movement &amp; Youth Economy</td>
+              <td>Millions of verified daily step-challenge participants; KidZos is the gold standard in kids' experiential reward play</td>
+              <td>Step-to-Soldi coastal walks + Junior Soldi skill badges at Bella Lunta Kids Hub</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="card-gold" style="margin-top:14px; padding:12px 18px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:13px; color:var(--navy);"><strong>Next 10 Slides:</strong> The Complete Compendium — <strong>100 Specific, Numbered, Real-World Soldi Mechanisms</strong> organized across 10 Island Krk verticals.</span>
+          <span style="font-size:12px; font-weight:800; color:#9A711D; white-space:nowrap; margin-left:14px;">SLIDES 14 → 23</span>
+        </div>
+        <div class="slide-footer">
+          <span>PART 2 · SOLDI ISLAND KRK REWARD COIN</span>
+          <span>Slide 13 / 25</span>
+        </div>
+      </section>
+
+      
+    <!-- SLIDE 14: Category 1 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 1–10: Sports, Diving &amp; Active Movement Rewards">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 01 OF 10</span>
+          <h2 class="h2-compact">Sports, Diving &amp; Active Movement Rewards <span class="gold-range">(#1–10)</span></h2>
+        </div>
+        <div class="header-sub">Turning steps, dives, paddles, and trail kilometers into spendable Island Krk value.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#01</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Step-to-Soldi Walking &amp; Running Tracker</div>
+                  <div class="idea-prec">Sweatcoin (Global) &amp; Singapore Healthy 365</div>
+                </div>
+              </div>
+              <div class="idea-desc">10,000 daily steps along Krk coastal promenades mint 25 Soldi redeemable for coffee, fruit, or gym passes.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#02</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">PADI / SSI Dive Log Verification Bonus</div>
+                  <div class="idea-prec">PADI Club &amp; Bonaire Marine Park Reef Pass</div>
+                </div>
+              </div>
+              <div class="idea-desc">Every certified dive logged at Lunta Diving Center awards 100 Soldi; completing 5 dives unlocks VIP gear credit.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#03</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Strava Island Segment Kom/Completion Bounty</div>
+                  <div class="idea-prec">Strava Partner Challenges &amp; Mallorca Cycling Pass</div>
+                </div>
+              </div>
+              <div class="idea-desc">Completing verified Krk cycling or trail-running segments on Strava drops instant Soldi into the rider&#x27;s wallet.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#04</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Morning Sunrise Swim &amp; SUP Check-In</div>
+                  <div class="idea-prec">Dubai Fitness Challenge (30x30) &amp; Bondi Swim Clubs</div>
+                </div>
+              </div>
+              <div class="idea-desc">Early-bird QR check-ins (06:30–08:30) for swimming, kayaking, or SUP at Lunta bay earn 2x morning Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#05</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Multi-Sport Court Off-Peak Booking Rebate</div>
+                  <div class="idea-prec">Playtomic Loyalty &amp; Urban Sports Club (EU)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Booking padel, basketball, or pickleball courts during midday or weekday lulls rebates 20% back in Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#06</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Krk Camino Trail Passport Checkpoints</div>
+                  <div class="idea-prec">Camino de Santiago Digital Credential &amp; Japan Stamp Rally</div>
+                </div>
+              </div>
+              <div class="idea-desc">NFC tap points along the 150 km Camino Krk route reward hikers with Soldi at each village stop.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#07</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Dry-Suit &amp; Cold-Water Winter Dive Multiplier</div>
+                  <div class="idea-prec">Iceland Silfra &amp; Norway Arctic Swim Badges</div>
+                </div>
+              </div>
+              <div class="idea-desc">Diving or cold-plunge sessions between November and March pay 3x Soldi plus a &#x27;Winter Adriatic&#x27; badge.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#08</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Wellness Recovery &amp; Sauna Streak Credits</div>
+                  <div class="idea-prec">Vitality Health (UK/SA) &amp; Nordic Thermal Passes</div>
+                </div>
+              </div>
+              <div class="idea-desc">Pairing an active workout with sauna, massage, or ice-bath recovery at Lunta unlocks bonus Soldi streaks.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#09</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Guided Freediving &amp; Underwater Photo Challenges</div>
+                  <div class="idea-prec">GoPro Awards &amp; Okinawa Marine Eco-Tours</div>
+                </div>
+              </div>
+              <div class="idea-desc">Submitting verified underwater reef photos from Lunta bay earns Soldi and feeds Krk&#x27;s marine biodiversity log.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#10</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Fitness Class Referral &amp; Buddy Pass Minting</div>
+                  <div class="idea-prec">ClassPass Referral Credits &amp; Peloton Milestones</div>
+                </div>
+              </div>
+              <div class="idea-desc">Bringing a friend to Lunta yoga, bootcamp, or dive intro credits both participants with 75 Soldi.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 14 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 15: Category 2 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 11–20: Kids, Youth &amp; Family Year-Round Activities">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 02 OF 10</span>
+          <h2 class="h2-compact">Kids, Youth &amp; Family Year-Round Activities <span class="gold-range">(#11–20)</span></h2>
+        </div>
+        <div class="header-sub">Making Bella Lunta the safest, most engaging 12-month kids &amp; family destination on the Adriatic.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#11</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Junior Explorer Skill-Badge Wallet</div>
+                  <div class="idea-prec">KidZania KidZos Currency (Global)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Kids earn &#x27;Junior Soldi&#x27; for completing swimming, climbing, or sailing modules and spend them on ice cream or toys.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#12</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Swim-Safe &amp; Snorkel Mastery Certificates</div>
+                  <div class="idea-prec">Australian Nippers &amp; Swim England Awards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Completing water-safety and junior snorkeling levels awards Soldi redeemable for family boat excursions.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#13</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Rainy-Day Indoor Play Pass Bonus</div>
+                  <div class="idea-prec">Austrian Family Resort Kids Cards (Serfaus-Fiss-Ladis)</div>
+                </div>
+              </div>
+              <div class="idea-desc">When rain hits Krk, checking into Lunta&#x27;s indoor climbing and play zone triggers automatic family Soldi credits.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#14</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">After-School Sports Attendance Stipend</div>
+                  <div class="idea-prec">Iceland Youth Leisure Card (Frístundakortið)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Grad Krk co-funds annual youth Soldi wallets usable exclusively for local sports clubs, martial arts, and diving.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#15</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Family Treasure Hunt Around Krk Old Town &amp; Lunta</div>
+                  <div class="idea-prec">Disney Play Parks &amp; Geocaching City Trails</div>
+                </div>
+              </div>
+              <div class="idea-desc">GPS/QR heritage riddles linking Krk&#x27;s Frankopan Castle to Lunta Bay award Soldi upon completion.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#16</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Junior Marine Biologist Reef-Watch Rewards</div>
+                  <div class="idea-prec">Monterey Bay Aquarium &amp; Great Barrier Reef Junior Rangers</div>
+                </div>
+              </div>
+              <div class="idea-desc">Kids logging Adriatic fish and seagrass sightings during guided snorkel walks earn Eco-Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#17</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Parents&#x27; Date-Night Kids Club Credit</div>
+                  <div class="idea-prec">Club Med Mini Club &amp; Alpine Kinderhotels</div>
+                </div>
+              </div>
+              <div class="idea-desc">Booking supervised evening kids workshops at Lunta awards parents Soldi dining vouchers at partner konobe.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#18</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Youth Coding, Robotics &amp; Drone Summer/Winter Camps</div>
+                  <div class="idea-prec">Estonia ProgeTiger &amp; STEM Camp Badges</div>
+                </div>
+              </div>
+              <div class="idea-desc">Attending weekend STEM and robotics workshops during winter months awards Soldi for gear and books.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#19</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Birthday Party Host Cashback in Soldi</div>
+                  <div class="idea-prec">Decathlon Family Club &amp; Chuck E. Cheese Play Pass</div>
+                </div>
+              </div>
+              <div class="idea-desc">Local families hosting kids&#x27; sports birthdays at Bella Lunta earn 15% back in Soldi toward annual memberships.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#20</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Inter-School Island Sports League Prizes</div>
+                  <div class="idea-prec">UK School Games &amp; Youth Olympic Legacy Vouchers</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk elementary schools compete in seasonal sports festivals winning Soldi grants for school PE equipment.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 15 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 16: Category 3 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 21–30: Off-Season &amp; Shoulder-Season Tourism Boosters">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 03 OF 10</span>
+          <h2 class="h2-compact">Off-Season &amp; Shoulder-Season Tourism Boosters <span class="gold-range">(#21–30)</span></h2>
+        </div>
+        <div class="header-sub">Directly solving Krk&#x27;s 52.7% Jul–Aug concentration by rewarding visits from October through May.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#21</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Dynamic Seasonal Soldi Multiplier (Up to 3x)</div>
+                  <div class="idea-prec">South Tyrol Low-Season Guest Incentives &amp; Austria Winter Cards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Earn 1x Soldi in Jul–Aug, 2x in Apr–May &amp; Sep–Oct, and 3x in Nov–Mar across all participating Krk venues.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#22</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">4+ Night Extended-Stay Welcome Drop</div>
+                  <div class="idea-prec">CopenPay 2025 Extended-Stay Bonus &amp; Malta Free-Night Vouchers</div>
+                </div>
+              </div>
+              <div class="idea-desc">Shoulder-season guests booking 4+ nights receive an automatic 200 Soldi welcome grant upon eVisitor check-in.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#23</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Winter Digital Nomad &amp; Remote-Work Desk Credits</div>
+                  <div class="idea-prec">Madeira Digital Nomad Village &amp; Split Nomad Pass</div>
+                </div>
+              </div>
+              <div class="idea-desc">Remote workers staying on Krk Nov–Mar earn Soldi for coworking days at Bella Lunta Cafe &amp; Sports Hub.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#24</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Olive Harvest &amp; Vrbnik Wine Season Agro-Credits</div>
+                  <div class="idea-prec">Tuscany Agriturismo Passes &amp; Hida-Takayama Hidasuke</div>
+                </div>
+              </div>
+              <div class="idea-desc">Tourists joining October olive harvests or autumn vineyard walks earn Soldi spendable at local OPGs and konobe.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#25</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Advent in Krk Digital Stamp &amp; Market Coin</div>
+                  <div class="idea-prec">Vienna Christmas Market Cashless Cards &amp; Zagreb Advent</div>
+                </div>
+              </div>
+              <div class="idea-desc">Building on Krk&#x27;s +32.7% December boom, Advent visitors earn bonus Soldi at winter stalls and Lunta events.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#26</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Sports Team Pre-Season Training Camp Rebate</div>
+                  <div class="idea-prec">Antalya &amp; Istria Winter Training Camp Subsidies</div>
+                </div>
+              </div>
+              <div class="idea-desc">Cycling, rowing, martial arts, and swim clubs training in Krk Oct–Apr receive per-athlete Soldi meal &amp; facility credits.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#27</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Summer-to-Winter Return Boomerang Voucher</div>
+                  <div class="idea-prec">Swiss Valais Ski-to-Summer &amp; Colorado Resort Passes</div>
+                </div>
+              </div>
+              <div class="idea-desc">10% of every summer tourist&#x27;s Soldi unlocks as a &#x27;Winter Boomerang&#x27; bonus redeemable only Oct–Apr.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#28</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Mid-Week Escape Bonus (Tue–Thu Check-In)</div>
+                  <div class="idea-prec">Las Vegas &amp; European Thermal Spa Mid-Week Rewards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Domestic Croatian and Slovenian visitors checking in Tuesday–Thursday earn 50% extra Soldi on dining and sports.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#29</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Senior Active-Living &amp; Wellness Month Pass</div>
+                  <div class="idea-prec">Spain IMSERSO Active Senior Program &amp; Algarve Winter Stays</div>
+                </div>
+              </div>
+              <div class="idea-desc">55+ European guests staying 14+ days in winter earn Soldi for guided walks, thermal recovery, and cultural tours.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#30</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Stormy-Bura Indoor Hospitality Flash-Drops</div>
+                  <div class="idea-prec">Dynamic Weather-Triggered Retail Rewards (UK/Nordics)</div>
+                </div>
+              </div>
+              <div class="idea-desc">When Bura winds close beaches, the Soldi app pushes instant indoor cafe, wellness, and kids-hub flash vouchers.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 16 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 17: Category 4 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 31–40: Local Cafes, Restaurants, Konobe &amp; Craft Producers">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 04 OF 10</span>
+          <h2 class="h2-compact">Local Cafes, Restaurants, Konobe &amp; Craft Producers <span class="gold-range">(#31–40)</span></h2>
+        </div>
+        <div class="header-sub">Boosting local merchant revenue and preserving authentic Krk culinary heritage.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#31</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Secret &#x27;Soldi-Only&#x27; Authentic Local Menu Items</div>
+                  <div class="idea-prec">Sarubobo Coin Exclusive Menus (Hida-Takayama, Japan)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Konobe offer off-menu Krk specialties (šurlice, lamb, Žlahtina pairings) unlockable exclusively with Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#32</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Bella Lunta Cafe Bar &#x27;First-Cup&#x27; Instant Cashback</div>
+                  <div class="idea-prec">Starbucks Stars &amp; Pret Club Digital Loyalty</div>
+                </div>
+              </div>
+              <div class="idea-desc">Every coffee, smoothie, or sunset cocktail at Bella Lunta returns 10% in Soldi spendable island-wide.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#33</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Krk Olive Oil, Cheese &amp; Honey OPG Direct Trail</div>
+                  <div class="idea-prec">Slow Food Italy &amp; Napa Valley Tasting Passports</div>
+                </div>
+              </div>
+              <div class="idea-desc">Buying directly from certified Krk family farms (OPGs) awards 15% Soldi cashback to promote authentic island craft.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#34</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Early-Dinner Seating (17:00–19:00) Soldi Rebate</div>
+                  <div class="idea-prec">Eatigo (Asia) &amp; TheFork Yums Dynamic Dining</div>
+                </div>
+              </div>
+              <div class="idea-desc">Konobe reward families dining before 19:00 with 15% Soldi rebates, unlocking an extra full table turn per night.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#35</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Zero-Food-Waste &#x27;Surprise Bag&#x27; Late-Evening Drops</div>
+                  <div class="idea-prec">Too Good To Go (Europe)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Bakeries and cafes post surplus evening pastries/meals redeemable for discounted Soldi, cutting island food waste.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#36</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Cross-Merchant &#x27;Dine &amp; Dive&#x27; Bundle Swaps</div>
+                  <div class="idea-prec">Bristol Pound &amp; Brixton Local Merchant Alliances</div>
+                </div>
+              </div>
+              <div class="idea-desc">Spending at a Krk konoba drops a 10% Soldi voucher for Lunta Diving/Sports—and vice versa.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#37</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Vrbnik Žlahtina &amp; Craft Brewery Tasting Stamp Card</div>
+                  <div class="idea-prec">Oregon Ale Trail &amp; Austrian Wine Route Passes</div>
+                </div>
+              </div>
+              <div class="idea-desc">Visiting 3 island wineries or craft producers awards a collector Soldi bonus and a bottle-shipping discount.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#38</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Artisan &amp; Ceramic Workshop Experience Credits</div>
+                  <div class="idea-prec">Kyoto Traditional Craft Experience Coupons</div>
+                </div>
+              </div>
+              <div class="idea-desc">Redeem Soldi for hands-on pottery, olive-wood carving, or traditional Krk cooking classes.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#39</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Digital Tipping &amp; Staff Appreciation Multiplier</div>
+                  <div class="idea-prec">TiPJAR (UK) &amp; Cashless Hospitality Rewards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Guests can tip waitstaff and dive instructors in Soldi with zero card-processing leakage, spendable locally.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#40</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Zero-Commission Direct Merchant Discovery Map</div>
+                  <div class="idea-prec">Sardex Local Directory &amp; Chiemgauer Merchant App</div>
+                </div>
+              </div>
+              <div class="idea-desc">Participating merchants pay 0% OTA/aggregator commissions and get featured placement inside the Soldi Island Map.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 17 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 18: Category 5 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 41–50: Eco, Beach Cleanups, Recycling &amp; Green Mobility">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 05 OF 10</span>
+          <h2 class="h2-compact">Eco, Beach Cleanups, Recycling &amp; Green Mobility <span class="gold-range">(#41–50)</span></h2>
+        </div>
+        <div class="header-sub">Aligning with Krk&#x27;s status as Croatia&#x27;s #1 eco-recycling island (Ponikve Krk) and EU Green Deal goals.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#41</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Beach &amp; Underwater Reef Cleanup Bounties</div>
+                  <div class="idea-prec">CopenPay Harbour Cleanups &amp; Plastic Bank (Global)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Returning a filled beach or underwater dive cleanup bag to Lunta Hub earns 150 Soldi + free drink at Bella Lunta.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#42</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Reverse-Vending Plastic &amp; Can Recycling Credits</div>
+                  <div class="idea-prec">Rome &#x27;+Ricicli +Viaggi&#x27; Metro &amp; Norway Infinitum</div>
+                </div>
+              </div>
+              <div class="idea-desc">Smart recycling kiosks at Lunta and Krk beaches convert bottles/cans directly into Soldi wallet credits.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#43</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Reusable Cup &amp; Water-Refill Station Bonus</div>
+                  <div class="idea-prec">Recup (Germany) &amp; Refill App (UK)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Using a reusable cup at Bella Lunta or refilling at Krk&#x27;s smart water fountains earns 10 Soldi per scan.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#44</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">E-Bike &amp; Bicycle Rental Green-Miles Reward</div>
+                  <div class="idea-prec">CopenPay (+59% Bike Rentals) &amp; Bologna Bella Mossa</div>
+                </div>
+              </div>
+              <div class="idea-desc">Renting a bike or e-bike instead of driving into Krk town earns 50 Soldi per verified green trip.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#45</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">EV Charging &amp; Solar-Powered Hub Perks</div>
+                  <div class="idea-prec">Ionity / EnBW Green Loyalty &amp; Jeju Island EV Credits</div>
+                </div>
+              </div>
+              <div class="idea-desc">Charging an EV at Krk solar chargers drops Soldi coffee vouchers for Bella Lunta while the vehicle charges.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#46</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Public Bus &amp; Arriva Green-Arrival Bonus</div>
+                  <div class="idea-prec">CopenPay Train-Arrival Bonus &amp; Swiss Mobility Pass</div>
+                </div>
+              </div>
+              <div class="idea-desc">Visitors arriving at Krk by bus, ferry, or shared shuttle scan their ticket to claim 100 Green-Arrival Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#47</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Hotel &#x27;Skip-Housekeeping&#x27; Green Soldi Option</div>
+                  <div class="idea-prec">Marriott Make a Green Choice &amp; European Eco-Hotels</div>
+                </div>
+              </div>
+              <div class="idea-desc">Guests opting out of daily towel/linen replacement receive 50 Soldi/night to spend at local Krk merchants.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#48</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Posidonia Seagrass &amp; Mediterranean Tree Planting</div>
+                  <div class="idea-prec">Palau Pledge &amp; Mallorca Posidonia Conservation</div>
+                </div>
+              </div>
+              <div class="idea-desc">Tourists can donate Soldi (matched by sponsors) to fund Krk reef restoration and native olive/oak planting.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#49</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Zero-Waste Campers&#x27; Sorting Certification</div>
+                  <div class="idea-prec">Jeju Island Eco-Mileage &amp; Ponikve Krk Eco-Standards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Campsite guests (44.6% of Krk overnights!) who hit waste-sorting targets unlock camp-store and Lunta Soldi perks.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#50</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Electric Boat &amp; Kayak Marine-Quiet Credits</div>
+                  <div class="idea-prec">Venice Electric Boat Incentives &amp; Lake Bled Eco-Rules</div>
+                </div>
+              </div>
+              <div class="idea-desc">Choosing human-powered kayaks or silent electric boats over motor rentals awards 2x Eco-Soldi.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 18 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 19: Category 6 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 51–60: Municipal, Parking, Ferry, Bus &amp; Cultural Perks">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 06 OF 10</span>
+          <h2 class="h2-compact">Municipal, Parking, Ferry, Bus &amp; Cultural Perks <span class="gold-range">(#51–60)</span></h2>
+        </div>
+        <div class="header-sub">Deep Grad Krk integration bridging civic services, heritage sites, and smart island mobility.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#51</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Park-and-Ride Smart Parking Rebates</div>
+                  <div class="idea-prec">South Tyrol Guest Pass &amp; Vienna Park+Ride Rewards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Parking in peripheral Krk lots instead of the Old Town core awards Soldi for shuttle rides and Lunta Cafe.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#52</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Free/Discounted Island Hopping Bus Integration</div>
+                  <div class="idea-prec">South Tyrol Mobilcard &amp; Schladming-Dachstein Sommercard</div>
+                </div>
+              </div>
+              <div class="idea-desc">Redeem Soldi for intra-island bus passes linking Krk Town, Lunta, Punat, Baška, Vrbnik, and Malinska.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#53</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Frankopan Castle &amp; Krk Heritage Museum Entry</div>
+                  <div class="idea-prec">Dubrovnik Pass &amp; Copenhagen Card</div>
+                </div>
+              </div>
+              <div class="idea-desc">Spend Soldi for fast-track entry to Frankopan Castle, Krk Cathedral treasury, and Glagolitic heritage tours.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#54</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Public Sports Hall &amp; Tennis Court Access Credits</div>
+                  <div class="idea-prec">Grad Krk EU Sports Infrastructure &amp; Nordic Civic Cards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Soldi unlocks community access hours at Krk&#x27;s new EU-funded sports facilities and Lunta outdoor courts.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#55</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Marina &amp; Ferry Passenger Welcome-Ashore Drop</div>
+                  <div class="idea-prec">Valbiska Ferry &amp; Marina Punat Yacht Guest Perks</div>
+                </div>
+              </div>
+              <div class="idea-desc">Yachters berthing at Krk/Punat marinas or arriving via Valbiska ferry receive instant Soldi welcome credits.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#56</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Civic Feedback &amp; Smart-City Survey Micro-Rewards</div>
+                  <div class="idea-prec">Tallinn e-Residency Feedback &amp; Kyoto Citizen Points</div>
+                </div>
+              </div>
+              <div class="idea-desc">Tourists and locals completing 60-second Grad Krk satisfaction or smart-city polls earn 25 Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#57</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Municipal Library, Cinema &amp; Cultural Event Tickets</div>
+                  <div class="idea-prec">French Pass Culture &amp; Italian 18app Youth Culture Credits</div>
+                </div>
+              </div>
+              <div class="idea-desc">Redeem Soldi for Krk Summer Festival concerts, open-air cinema nights, and local theatre performances.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#58</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Off-Peak Municipal Utility &amp; Parking Fee Offset (Locals)</div>
+                  <div class="idea-prec">Bristol Pound Council Tax Payment &amp; HullCoin (UK)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk residents who earn Soldi via civic volunteering can offset municipal parking permits or local fees.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#59</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Glagolitic Script &amp; Island History Audio-Guide Unlock</div>
+                  <div class="idea-prec">Rick Steves / Smartify Museum Audio Passes</div>
+                </div>
+              </div>
+              <div class="idea-desc">Completing self-guided multilingual audio walks (DE/EN/HR/IT/SL) around Krk awards Soldi cafe vouchers.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#60</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Blood Donation &amp; Community First-Aid Civic Bounties</div>
+                  <div class="idea-prec">Japan Municipal Volunteer Points &amp; Red Cross Perks</div>
+                </div>
+              </div>
+              <div class="idea-desc">Locals participating in Krk Red Cross drives, fire-brigade drills, or trail maintenance earn Civic Soldi.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 19 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 20: Category 7 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 61–70: Hotels, Camps, Villas &amp; Airbnb Host Integrations">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 07 OF 10</span>
+          <h2 class="h2-compact">Hotels, Camps, Villas &amp; Airbnb Host Integrations <span class="gold-range">(#61–70)</span></h2>
+        </div>
+        <div class="header-sub">Plug-and-play value for Krk&#x27;s camps (44.6%), private hosts (38.6%), and hotels (+12.3% growth).</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#61</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Automatic eVisitor Check-In Soldi Welcome Pack</div>
+                  <div class="idea-prec">South Tyrol Guest Pass &amp; Austrian Region Cards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Every registered tourist in Grad Krk gets a QR link at check-in pre-loaded with starter Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#62</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Direct-Booking OTA Killer Cashback</div>
+                  <div class="idea-prec">Independent Hotel Direct-Book Loyalty (The Guestbook)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Villas and family apartments offer 5% back in Soldi when guests book direct instead of paying 15–18% OTA fees.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#63</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Campsite &#x27;Active Family&#x27; Wristband Integration</div>
+                  <div class="idea-prec">Valamar / Camping Ježevac &amp; European Holiday Park Bands</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk campsites (640k+ overnights) link NFC wristbands to Soldi for seamless beach, kids-hub, and diving spend.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#64</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Airbnb / Villa Host &#x27;Local Concierge&#x27; Referral Mint</div>
+                  <div class="idea-prec">Hostfully / TouchStay Digital Guidebook Commissions</div>
+                </div>
+              </div>
+              <div class="idea-desc">Private hosts earn Soldi referral rewards whenever their guests book Lunta diving, sports, or partner tours.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#65</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Late-Checkout &amp; Early-Check-In Soldi Redemptions</div>
+                  <div class="idea-prec">Hilton Honors &amp; Marriott Bonvoy Micro-Redemptions</div>
+                </div>
+              </div>
+              <div class="idea-desc">Guests burn accumulated Soldi for 2-hour late checkout, room upgrades, or luggage storage on departure day.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#66</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Repeat-Guest &#x27;Krk Islander&#x27; Annual Tier Status</div>
+                  <div class="idea-prec">Ski Resort Season Pass Loyalty &amp; Airline Tiers</div>
+                </div>
+              </div>
+              <div class="idea-desc">Returning to Krk 2+ years in a row unlocks Silver/Gold Soldi earn rates and priority beach/court reservations.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#67</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Verified 5-Star Review &amp; Guestbook Photo Credits</div>
+                  <div class="idea-prec">TripAdvisor / Booking Verified Post-Stay Incentives</div>
+                </div>
+              </div>
+              <div class="idea-desc">Leaving honest post-stay feedback unlocks Soldi saved in the guest&#x27;s account for their next Island Krk trip.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#68</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Villa Welcome-Basket Local Producer Vouchers</div>
+                  <div class="idea-prec">Luxury Villa Concierge &amp; Tuscan Welcome Credits</div>
+                </div>
+              </div>
+              <div class="idea-desc">Hosts replace generic welcome wine with a branded Soldi card redeemable at local OPGs and Bella Lunta.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#69</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Shoulder-Season &#x27;Work &amp; Play&#x27; Stay Bundles</div>
+                  <div class="idea-prec">Canary Islands &amp; Algarve Long-Stay Packages</div>
+                </div>
+              </div>
+              <div class="idea-desc">Hotels bundle 7-night off-season rooms with 500 Soldi for Lunta sports courts, wellness, and dining.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#70</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Campground Rain-Insurance Soldi Guarantee</div>
+                  <div class="idea-prec">Sensible Weather &amp; Resort Rain-Check Credits</div>
+                </div>
+              </div>
+              <div class="idea-desc">If heavy rain hits during a camper&#x27;s stay, partner camps issue Soldi vouchers for Lunta&#x27;s indoor sports &amp; kids hub.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 20 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 21: Category 8 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 71–80: Viral Social Media &amp; &#x27;I love Krk Lunta&#x27; Heart Portal Rewards">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 08 OF 10</span>
+          <h2 class="h2-compact">Viral Social Media &amp; &#x27;I love Krk Lunta&#x27; Heart Portal Rewards <span class="gold-range">(#71–80)</span></h2>
+        </div>
+        <div class="header-sub">Turning every visitor into a global organic ambassador via our automated 2-photo Heart Portal.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#71</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">&#x27;I love Krk Lunta&#x27; Heart Portal Instant Mint</div>
+                  <div class="idea-prec">I Amsterdam / Bali Swing Viral Photo Economies</div>
+                </div>
+              </div>
+              <div class="idea-desc">Taking the 2-photo Heart Portal snap (in-heart photo + social handle) auto-posts, tags, and drops 50 Soldi instantly.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#72</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Sunset Golden-Hour Reel &amp; TikTok Bounty</div>
+                  <div class="idea-prec">Visit Dubai &amp; Tourism Australia UGC Campaigns</div>
+                </div>
+              </div>
+              <div class="idea-desc">Posting a sunset Reel/TikTok from Bella Lunta Terrace tagged #ILoveKrkLunta unlocks 75 Soldi on verification.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#73</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Monthly &#x27;Most-Loved Heart Photo&#x27; Grand Prize</div>
+                  <div class="idea-prec">GoPro Million Dollar Challenge &amp; National Geographic Contests</div>
+                </div>
+              </div>
+              <div class="idea-desc">Top-engaged monthly Heart Portal post wins 2,500 Soldi + a free weekend stay and dive package on Krk.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#74</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Micro-Influencer &amp; Travel Creator Soldi Press Pass</div>
+                  <div class="idea-prec">Visit Finland &amp; Visit Estonia Creator Passes</div>
+                </div>
+              </div>
+              <div class="idea-desc">Verified creators (5k+ followers) receive a Soldi Explorer Wallet to experience and film 10 Krk sports &amp; food spots.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#75</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Instagram Story Check-In &#x27;Free Espresso&#x27; Trigger</div>
+                  <div class="idea-prec">Viral Cafe Check-In Rewards (London/Tokyo/Melbourne)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Tagging @BellaLuntaKrk in a live Story while at the cafe bar unlocks instant Soldi toward their next drink.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#76</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Friend-Referral Viral QR Coasters</div>
+                  <div class="idea-prec">Dropbox &amp; Uber Two-Sided Referral Loops</div>
+                </div>
+              </div>
+              <div class="idea-desc">Every Heart Portal post includes a personal referral code—when a friend visits Krk and scans it, both earn 100 Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#77</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Live Waterfront Digital Wall &amp; Leaderboard Feature</div>
+                  <div class="idea-prec">Times Square / Shibuya Interactive Fan Walls</div>
+                </div>
+              </div>
+              <div class="idea-desc">Heart Portal photos appear live on Bella Lunta&#x27;s terrace screen, rewarding featured guests with surprise Soldi drops.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#78</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Couples&#x27; Proposal &amp; Anniversary Heart Package</div>
+                  <div class="idea-prec">Santorini &amp; Verona &#x27;Juliet&#x27; Romance Tourism Passes</div>
+                </div>
+              </div>
+              <div class="idea-desc">Couples celebrating milestones at the Lunta Heart receive a commemorative digital keepsake + 200 Soldi dining credit.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#79</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Cross-Platform Follow-Back Community Multiplier</div>
+                  <div class="idea-prec">Web3 &amp; Modern Brand Loyalty Quests (Galxe/Zealy UX)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Our automated follow-back + multi-channel tagging loop builds an owned 100k+ Krk audience we can market winter offers to.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#80</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">User-Generated Island Guidebook Royalties</div>
+                  <div class="idea-prec">Google Local Guides &amp; Komoot Trail Contributors</div>
+                </div>
+              </div>
+              <div class="idea-desc">Visitors who contribute verified hidden-cove tips, trail photos, or family reviews earn ongoing Soldi thank-you bonuses.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 21 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 22: Category 9 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 81–90: Local Resident Perks &amp; Circular Island Economy">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 09 OF 10</span>
+          <h2 class="h2-compact">Local Resident Perks &amp; Circular Island Economy <span class="gold-range">(#81–90)</span></h2>
+        </div>
+        <div class="header-sub">Keeping wealth circulating inside Island Krk&#x27;s 19,000+ residents and local SMEs all 12 months.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#81</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">B2B Island SME Mutual-Credit Clearing</div>
+                  <div class="idea-prec">Sardex (Sardinia — 3,800+ SMEs, €212M+ Volume)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk hotels, plumbers, dive shops, and food suppliers settle local B2B invoices in Soldi, preserving Euro cashflow in winter.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#82</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Winter Local-Resident &#x27;Krk Card&#x27; 2x Purchasing Power</div>
+                  <div class="idea-prec">Chiemgauer (Bavaria) &amp; Berkshire BerkShares (USA)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Registered Krk residents get boosted Soldi match rates from Nov–Mar to support year-round open cafes and shops.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#83</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Employee Bonus &amp; Tax-Efficient Local Perks</div>
+                  <div class="idea-prec">Sardex B2E Payroll &amp; Sodexo/Edenred Meal Vouchers</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk employers issue holiday bonuses or meal perks in Soldi, ensuring 100% of bonus spend stays on Island Krk.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#84</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Gentle Demurrage / Expiry Velocity Nudge</div>
+                  <div class="idea-prec">Chiemgauer (2% Quarterly Circulation Fee) &amp; Wörgl</div>
+                </div>
+              </div>
+              <div class="idea-desc">Promotional bonus Soldi expire after 6 months if unused, ensuring fast local re-spending instead of hoarding.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#85</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">3% Automatic Local Charity &amp; Youth Club Donation</div>
+                  <div class="idea-prec">Chiemgauer 3% Association Funding Model</div>
+                </div>
+              </div>
+              <div class="idea-desc">Every merchant conversion or sponsor top-up routes 3% to the user&#x27;s chosen Krk sports club, fire unit, or animal shelter.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#86</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Krk Farmers&#x27; Market Digital Stall Wallet</div>
+                  <div class="idea-prec">US Double Up Food Bucks &amp; Bristol Pound Markets</div>
+                </div>
+              </div>
+              <div class="idea-desc">Locals buying fresh island produce at Grad Krk markets earn bonus Soldi matched by agricultural promotion funds.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#87</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Senior Neighbor Helper &amp; Skill-Share Timebank</div>
+                  <div class="idea-prec">Japan Fureai Kippu &amp; Swiss Zeitvorsorge (St. Gallen)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Locals helping elderly Krk neighbors with errands or rides earn Civic Soldi spendable at cafes and pharmacies.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#88</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Local Student Tutoring &amp; Summer Internship Credits</div>
+                  <div class="idea-prec">European Youth Guarantee &amp; University Micro-Grants</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk high-school and university students working at Lunta events earn Soldi bonuses alongside regular wages.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#89</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Island-Wide Gift Card for Birthdays &amp; Corporate Gifts</div>
+                  <div class="idea-prec">Town &amp; City Gift Cards (UK/Ireland — 100+ Towns)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Digital/physical Soldi Gift Cards replace Amazon/mall vouchers for Krk holidays, weddings, and corporate gifting.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#90</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Co-Operative Merchant Bulk-Buy Rebate Pool</div>
+                  <div class="idea-prec">Swiss WIR Bank (90+ Years, 60,000+ SMEs)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Local merchants pooling Soldi volume unlock collective discounts on eco-packaging, marketing, and energy audits.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 22 / 25</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 23: Category 10 -->
+    <section class="slide slide-light" data-title="Soldi Ideas 91–100: Gamification, Seasonal Festivals, Leaderboards &amp; VIP Passes">
+      <div class="slide-header-compact">
+        <div class="header-left">
+          <span class="eyebrow-pill">PART 2 · SOLDI 100 GLOBAL IDEAS · CATEGORY 10 OF 10</span>
+          <h2 class="h2-compact">Gamification, Seasonal Festivals, Leaderboards &amp; VIP Passes <span class="gold-range">(#91–100)</span></h2>
+        </div>
+        <div class="header-sub">Sustaining excitement, viral competition, and high-value VIP retention 365 days a year.</div>
+      </div>
+      <div class="ideas-grid">
+        
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#91</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">&#x27;Krk 7-Towns&#x27; Island Explorer Completion Trophy</div>
+                  <div class="idea-prec">Japan Prefecture Stamp Rallies &amp; Swiss Grand Tour</div>
+                </div>
+              </div>
+              <div class="idea-desc">Checking in via Soldi across Krk, Malinska, Punat, Baška, Vrbnik, Dobrinj, and Omišalj unlocks a 500-Soldi crown.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#92</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Cashless Festival &amp; Regatta Wristband Currency</div>
+                  <div class="idea-prec">Tomorrowland Pearls &amp; Ultra / Exit Festival Cashless</div>
+                </div>
+              </div>
+              <div class="idea-desc">Krk Fair (Lovrečeva), Krk Food Fest, and Lunta regattas run on instant tap-to-pay Soldi with zero bar queues.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#93</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Seasonal Sports Leaderboards (Diving, Padel, Steps)</div>
+                  <div class="idea-prec">Strava Clubs &amp; Peloton Live Leaderboards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Live monthly leaderboards at Bella Lunta award top movers and families Soldi prizes and &#x27;Krk Champion&#x27; badges.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#94</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Founder&#x27;s &#x27;Golden Soldi&#x27; VIP Patron Pass</div>
+                  <div class="idea-prec">Soho House / Exclusive Resort Founders&#x27; Clubs</div>
+                </div>
+              </div>
+              <div class="idea-desc">Limited annual VIP pass for investors, yacht owners, and top patrons: priority berths, courts, lounge, and 2x Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#95</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Mystery Treasure Drops &amp; AR Geo-Coins on Lunta Beach</div>
+                  <div class="idea-prec">Pokémon GO Sponsored Stops &amp; Snap AR Drops</div>
+                </div>
+              </div>
+              <div class="idea-desc">Sponsored digital Soldi coins appear on the map during off-peak hours, driving fun family foot traffic to quiet zones.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#96</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Krk Sea-to-Summit Annual Triathlon &amp; Swim-Run</div>
+                  <div class="idea-prec">ÖTILLÖ Swimrun &amp; Istria 100 by UTMB</div>
+                </div>
+              </div>
+              <div class="idea-desc">Signature spring/autumn endurance event centered at Bella Lunta where entry fees include 300 spendable Soldi.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#97</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Collector Digital Heritage Badges (Frankopan Series)</div>
+                  <div class="idea-prec">Starbucks Odyssey &amp; National Parks Passport Stamps</div>
+                </div>
+              </div>
+              <div class="idea-desc">Completing cultural, eco, and dive quests unlocks collectible digital Frankopan crests tied to real-world VIP perks.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#98</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Corporate Retreat &amp; Team-Building Soldi Budgets</div>
+                  <div class="idea-prec">MICE Destination Incentive Cards (Barcelona/Lisbon)</div>
+                </div>
+              </div>
+              <div class="idea-desc">Zagreb, Vienna, and Munich companies load employee Soldi wallets for off-season Krk offsites at Bella Lunta.</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#99</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Cross-Destination Partner Swaps (Alps-to-Adriatic)</div>
+                  <div class="idea-prec">Ikon Pass / Miles &amp; More Coalition Alliances</div>
+                </div>
+              </div>
+              <div class="idea-desc">Partner with Austrian/Slovenian ski resorts so winter ski points convert into summer Krk Soldi (and vice versa).</div>
+            </div>
+            <div class="idea-card">
+              <div class="idea-top">
+                <span class="idea-num">#100</span>
+                <div class="idea-title-wrap">
+                  <div class="idea-title">Annual &#x27;Soldi Island Gala&#x27; &amp; Community Dividend</div>
+                  <div class="idea-prec">REI Co-op Member Dividend &amp; Local Chamber Awards</div>
+                </div>
+              </div>
+              <div class="idea-desc">Year-end celebration honoring Krk&#x27;s top eco-heroes, youth athletes, and merchants with a transparent community dividend.</div>
+            </div>
+      </div>
+      <div class="slide-footer">
+        <span>BELLA LUNTA KRK &amp; SOLDI · ISLAND KRK INVESTOR PITCH</span>
+        <span>Slide 23 / 25</span>
+      </div>
+    </section>
+
+      <!-- SLIDE 24: ECONOMIC IMPACT MODEL & CIRCULAR VELOCITY -->
+      <section class="slide slide-light" data-title="Economic Impact &amp; Circular Economy Velocity">
+        <div>
+          <span class="eyebrow-pill">COMMERCIAL &amp; MACROECONOMIC IMPACT · ISLAND KRK</span>
+          <h2>Projected Impact: Retention, Merchant Uplift &amp; Circular Velocity</h2>
+          <p class="subtitle">Conservative, Base, and Upside 3-year modeling grounded in Grad Krk's 1.43M overnights (5–6M island-wide) and global benchmark uplift ranges.</p>
+        </div>
+        <div class="grid-60-40" style="margin-top:12px; flex:1;">
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Impact Metric (Island Krk)</th>
+                  <th>Year 1 (Pilot)</th>
+                  <th>Year 2 (Scale)</th>
+                  <th>Year 3 (Maturity)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Active Soldi Wallets</strong> (Tourists + Locals)</td>
+                  <td>25,000</td>
+                  <td>75,000</td>
+                  <td>160,000+</td>
+                </tr>
+                <tr>
+                  <td><strong>Participating Krk Merchants &amp; Hosts</strong></td>
+                  <td>60</td>
+                  <td>180</td>
+                  <td>350+</td>
+                </tr>
+                <tr>
+                  <td><strong>Annual Soldi Circulation Volume</strong> (€ equiv.)</td>
+                  <td>€1.2M</td>
+                  <td>€4.8M</td>
+                  <td>€12.5M+</td>
+                </tr>
+                <tr>
+                  <td><strong>Local Circular Multiplier Velocity</strong></td>
+                  <td>1.8x</td>
+                  <td>2.4x</td>
+                  <td>3.0x–3.2x</td>
+                </tr>
+                <tr>
+                  <td><strong>Total Retained Island Economic Impact</strong></td>
+                  <td><strong>€2.2M</strong></td>
+                  <td><strong>€11.5M</strong></td>
+                  <td><strong>€37.5M+</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Incremental Off-Season Overnights</strong> (Oct–May)</td>
+                  <td>+18,000</td>
+                  <td>+55,000</td>
+                  <td>+120,000+</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="grid-3">
+              <div class="card-teal" style="padding:12px 14px;">
+                <div class="kpi-val" style="font-size:28px; color:var(--teal);">+18–25%</div>
+                <div class="kpi-label" style="margin-top:3px;">Tourist Retention</div>
+                <div class="kpi-sub">Longer stays (4+ nights) &amp; Winter Boomerang repeat visits.</div>
+              </div>
+              <div class="card-gold" style="padding:12px 14px;">
+                <div class="kpi-val" style="font-size:28px; color:#9A711D;">+14–22%</div>
+                <div class="kpi-label" style="margin-top:3px; color:#9A711D;">Merchant Uplift</div>
+                <div class="kpi-sub">Higher average ticket + 0% OTA direct-booking savings.</div>
+              </div>
+              <div class="card" style="padding:12px 14px;">
+                <div class="kpi-val" style="font-size:28px; color:var(--navy);">2.8x Avg</div>
+                <div class="kpi-label" style="margin-top:3px;">Local Velocity</div>
+                <div class="kpi-sub">Every €1 in Soldi re-spends 2.4–3.2 times before leaving Krk.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <strong style="font-size:13.5px; color:var(--navy);">Retained Island Krk Economic Impact (€M)</strong>
+            <svg viewBox="0 0 420 265" width="100%" height="245" style="margin-top:6px;">
+              <line x1="48" y1="220" x2="395" y2="220" stroke="#D5CCB9" stroke-width="1.5"/>
+              <line x1="48" y1="170" x2="395" y2="170" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <line x1="48" y1="120" x2="395" y2="120" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <line x1="48" y1="70" x2="395" y2="70" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <line x1="48" y1="25" x2="395" y2="25" stroke="#ECE5D8" stroke-dasharray="4,4"/>
+              <text x="40" y="224" text-anchor="end" font-size="10" fill="#64748B">€0M</text>
+              <text x="40" y="174" text-anchor="end" font-size="10" fill="#64748B">€10M</text>
+              <text x="40" y="124" text-anchor="end" font-size="10" fill="#64748B">€20M</text>
+              <text x="40" y="74" text-anchor="end" font-size="10" fill="#64748B">€30M</text>
+              <text x="40" y="29" text-anchor="end" font-size="10" fill="#64748B">€40M</text>
+
+              <!-- Y1 -->
+              <rect x="82" y="214" width="32" height="6" rx="3" fill="#0B1F3A"/>
+              <rect x="118" y="209" width="32" height="11" rx="3" fill="#C89B3C"/>
+              <text x="116" y="201" text-anchor="middle" font-size="10.5" font-weight="800" fill="#9A711D">€2.2M</text>
+              <text x="116" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F3A">Year 1 (2027)</text>
+
+              <!-- Y2 -->
+              <rect x="192" y="196" width="32" height="24" rx="3" fill="#0B1F3A"/>
+              <rect x="228" y="162" width="32" height="58" rx="3" fill="#C89B3C"/>
+              <text x="226" y="154" text-anchor="middle" font-size="10.5" font-weight="800" fill="#9A711D">€11.5M</text>
+              <text x="226" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F3A">Year 2 (2028)</text>
+
+              <!-- Y3 -->
+              <rect x="302" y="157" width="32" height="63" rx="3" fill="#0B1F3A"/>
+              <rect x="338" y="33" width="32" height="187" rx="3" fill="#C89B3C"/>
+              <text x="336" y="24" text-anchor="middle" font-size="11" font-weight="800" fill="#9A711D">€37.5M</text>
+              <text x="336" y="238" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F3A">Year 3 (2029)</text>
+
+              <!-- Legend -->
+              <rect x="75" y="250" width="12" height="10" rx="2" fill="#0B1F3A"/>
+              <text x="92" y="259" font-size="10" fill="#334155">Direct Soldi Volume</text>
+              <rect x="215" y="250" width="12" height="10" rx="2" fill="#C89B3C"/>
+              <text x="232" y="259" font-size="10" fill="#334155">Multiplied Island GDP Impact</text>
+            </svg>
+            <div style="font-size:11.5px; color:var(--muted); border-top:1px solid #EAE3D5; padding-top:8px;">
+              <strong>Plus Civic Dividend:</strong> 3% community routing generates <strong>€35k–€375k/year</strong> automatically for Krk youth sports, fire brigades, and marine conservation.
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <span>PART 2 · SOLDI ISLAND KRK REWARD COIN</span>
+          <span>Slide 24 / 25</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 25: PART 3 — CALL TO ACTION, PARTNERSHIP TRACKS & ROADMAP -->
+      <section class="slide slide-navy" data-title="Part 3: Call to Action, Partnership Tracks &amp; Roadmap">
+        <div>
+          <span class="eyebrow-pill">PART 3 OF 3 · PARTNERSHIP TRACKS &amp; NEXT STEPS</span>
+          <h2>Let's Build Island Krk's Next 30 Years Together</h2>
+          <p class="subtitle">Four concrete tracks to launch Bella Lunta Krk &amp; Soldi in 2027 — starting with a Grad Krk + Investor Working Session.</p>
+        </div>
+        <div class="grid-4" style="margin-top:14px;">
+          <div class="card-navy" style="border-top:4px solid var(--gold);">
+            <div style="font-size:11px; font-weight:800; color:var(--gold-light); letter-spacing:0.08em;">TRACK 01 · MUNICIPAL</div>
+            <h3 style="font-size:18px; color:#fff; margin-top:5px;">Grad Krk &amp; TZ Grada Krk</h3>
+            <p style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:6px; line-height:1.45;">
+              Concession/PPP alignment for Lunta hub, official endorsement of Soldi eVisitor welcome pass, and joint EU ITP / MINTS grant submission.
+            </p>
+          </div>
+          <div class="card-navy" style="border-top:4px solid #7EE0DA;">
+            <div style="font-size:11px; font-weight:800; color:#7EE0DA; letter-spacing:0.08em;">TRACK 02 · CAPITAL</div>
+            <h3 style="font-size:18px; color:#fff; margin-top:5px;">Anchor &amp; Co-Investors</h3>
+            <p style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:6px; line-height:1.45;">
+              SPV co-investment into Bella Lunta 5-pillar buildout + Soldi platform equity, targeting 12-month cashflow &amp; Founder's Golden Soldi patron tier.
+            </p>
+          </div>
+          <div class="card-navy" style="border-top:4px solid var(--gold);">
+            <div style="font-size:11px; font-weight:800; color:var(--gold-light); letter-spacing:0.08em;">TRACK 03 · ECOSYSTEM</div>
+            <h3 style="font-size:18px; color:#fff; margin-top:5px;">Merchants &amp; Hospitality</h3>
+            <p style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:6px; line-height:1.45;">
+              Founding 60 Krk camps, hotels, villas, konobe, and OPGs join Soldi at 0% setup fee with featured island-map placement &amp; OTA-free direct booking.
+            </p>
+          </div>
+          <div class="card-navy" style="border-top:4px solid #7EE0DA;">
+            <div style="font-size:11px; font-weight:800; color:#7EE0DA; letter-spacing:0.08em;">TRACK 04 · OPERATORS</div>
+            <h3 style="font-size:18px; color:#fff; margin-top:5px;">Sports &amp; Dive Partners</h3>
+            <p style="font-size:12px; color:rgba(255,255,255,0.78); margin-top:6px; line-height:1.45;">
+              PADI/SSI dive masters, padel/tennis academies, youth STEM &amp; martial arts coaches, and wellness operators co-anchoring 365-day programming.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-4" style="margin-top:14px;">
+          <div class="card-navy" style="padding:12px 14px; background:rgba(200,155,60,0.14); border-color:rgba(229,193,107,0.4);">
+            <div style="font-size:11px; font-weight:800; color:var(--gold-light);">PHASE 1 · Q1 2027</div>
+            <div style="font-size:13px; font-weight:700; margin-top:3px;">MOU &amp; Founding 60</div>
+            <div style="font-size:11.5px; color:rgba(255,255,255,0.78); margin-top:3px;">Grad Krk roundtable (Vasilić &amp; Hrast), SPV close, Soldi MVP &amp; Heart Portal install.</div>
+          </div>
+          <div class="card-navy" style="padding:12px 14px;">
+            <div style="font-size:11px; font-weight:800; color:#7EE0DA;">PHASE 2 · SUMMER 2027</div>
+            <div style="font-size:13px; font-weight:700; margin-top:3px;">Bella Lunta Live Launch</div>
+            <div style="font-size:11.5px; color:rgba(255,255,255,0.78); margin-top:3px;">Diving, Cafe Bar, Heart Portal viral campaign &amp; 25k+ Soldi wallets activated.</div>
+          </div>
+          <div class="card-navy" style="padding:12px 14px;">
+            <div style="font-size:11px; font-weight:800; color:var(--gold-light);">PHASE 3 · WINTER 2027/28</div>
+            <div style="font-size:13px; font-weight:700; margin-top:3px;">Year-Round Activation</div>
+            <div style="font-size:11.5px; color:rgba(255,255,255,0.78); margin-top:3px;">Indoor kids &amp; sports hub opens; 3x Winter Soldi, Advent Krk, &amp; training camps.</div>
+          </div>
+          <div class="card-navy" style="padding:12px 14px;">
+            <div style="font-size:11px; font-weight:800; color:#7EE0DA;">PHASE 4 · 2028–2029</div>
+            <div style="font-size:13px; font-weight:700; margin-top:3px;">All-7-Towns Island Scale</div>
+            <div style="font-size:11.5px; color:rgba(255,255,255,0.78); margin-top:3px;">350+ merchants across all Island Krk towns, B2B SME clearing &amp; Alps-to-Adriatic pass.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px; padding:14px 22px; border-radius:12px; background:linear-gradient(90deg, rgba(200,155,60,0.22) 0%, rgba(21,122,118,0.25) 100%); border:1px solid rgba(229,193,107,0.45); display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <div style="font-size:11px; font-weight:800; letter-spacing:0.12em; color:var(--gold-light); text-transform:uppercase;">IMMEDIATE NEXT STEP</div>
+            <div style="font-size:15.5px; font-weight:700; margin-top:2px;">Schedule 60-Minute Lunta Site Walk &amp; Soldi Pilot Briefing with Grad Krk (Darijo Vasilić, Igor Hrast) &amp; Lead Investors</div>
+          </div>
+          <div style="text-align:right; font-size:12.5px; color:#F2ECE0; white-space:nowrap; margin-left:18px;">
+            <strong>bellaluntakrk.com</strong><br>
+            <span style="color:var(--gold-light);">Bella Lunta Krk · Island Krk, Croatia</span>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>BELLA LUNTA KRK &amp; SOLDI · THANK YOU · ISLAND KRK, CROATIA</span>
+          <span>Slide 25 / 25</span>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Interactive Navigation HUD -->
+  <div id="hud">
+    <button id="btn-prev" title="Previous (Left Arrow)">← Prev</button>
+    <span id="slide-counter" style="font-weight:700; min-width:68px; text-align:center;">1 / 25</span>
+    <button id="btn-next" title="Next (Right Arrow / Space)">Next →</button>
+    <button id="btn-overview" title="Slide Grid (G)">Grid (G)</button>
+    <button id="btn-fs" title="Fullscreen (F)">Fullscreen</button>
+    <button id="btn-print" class="hud-gold" title="Print / Save PDF">Export PDF</button>
+  </div>
+
+  <!-- Overview Grid Modal -->
+  <div id="overview-modal">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2 style="color:#fff; font-size:26px;">Slide Overview — Bella Lunta Krk &amp; Soldi (25 Slides)</h2>
+      <button id="btn-close-ov" style="background:var(--gold); color:var(--navy); border:none; border-radius:999px; padding:8px 18px; font-weight:700; cursor:pointer;">Close (Esc)</button>
+    </div>
+    <div class="ov-grid" id="ov-grid"></div>
+  </div>
+
+  <script>
+    (function() {
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const total = slides.length;
+      let current = 0;
+
+      const scaler = document.getElementById('deck-scaler');
+      const counter = document.getElementById('slide-counter');
+      const progress = document.getElementById('progress-bar');
+      const modal = document.getElementById('overview-modal');
+      const ovGrid = document.getElementById('ov-grid');
+
+      function scaleDeck() {
+        const pad = 32;
+        const vw = window.innerWidth - pad;
+        const vh = window.innerHeight - 84;
+        const scale = Math.min(vw / 1280, vh / 720, 1.35);
+        scaler.style.transform = `scale(${Math.max(scale, 0.25)})`;
+      }
+
+      function show(idx) {
+        current = Math.max(0, Math.min(total - 1, idx));
+        slides.forEach((s, i) => s.classList.toggle('active', i === current));
+        counter.textContent = `${current + 1} / ${total}`;
+        progress.style.width = `${((current + 1) / total) * 100}%`;
+        window.location.hash = `slide-${current + 1}`;
+        Array.from(ovGrid.children).forEach((el, i) => el.classList.toggle('current', i === current));
+      }
+
+      // Build overview grid
+      slides.forEach((s, i) => {
+        const item = document.createElement('div');
+        item.className = 'ov-item';
+        const title = s.getAttribute('data-title') || `Slide ${i + 1}`;
+        item.innerHTML = `<div style="font-size:11px; color:#E5C16B; font-weight:800;">SLIDE ${i + 1}</div><div style="font-size:13px; font-weight:600; margin-top:4px; line-height:1.3;">${title}</div>`;
+        item.addEventListener('click', () => { show(i); modal.classList.remove('open'); });
+        ovGrid.appendChild(item);
+      });
+
+      document.getElementById('btn-prev').addEventListener('click', () => show(current - 1));
+      document.getElementById('btn-next').addEventListener('click', () => show(current + 1));
+      document.getElementById('btn-overview').addEventListener('click', () => modal.classList.toggle('open'));
+      document.getElementById('btn-close-ov').addEventListener('click', () => modal.classList.remove('open'));
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+      document.getElementById('btn-fs').addEventListener('click', () => {
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+        else document.exitFullscreen().catch(() => {});
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { modal.classList.remove('open'); return; }
+        if (e.key === 'g' || e.key === 'G') { modal.classList.toggle('open'); return; }
+        if (modal.classList.contains('open')) return;
+        if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); show(current + 1); }
+        else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(current - 1); }
+        else if (e.key === 'Home') { e.preventDefault(); show(0); }
+        else if (e.key === 'End') { e.preventDefault(); show(total - 1); }
+        else if (e.key === 'f' || e.key === 'F') {
+          if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+          else document.exitFullscreen().catch(() => {});
+        }
+      });
+
+      window.addEventListener('resize', scaleDeck);
+      scaleDeck();
+
+      const m = window.location.hash.match(/^#slide-(\d+)$/);
+      if (m) show(parseInt(m[1], 10) - 1);
+      else show(0);
+    })();
+  </script>
+</body>
+</html>

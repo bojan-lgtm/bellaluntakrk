@@ -1,0 +1,798 @@
+{
+  "project": "Soldi — Island Krk Virtual Reward Coin & Bella Lunta Krk",
+  "version": "1.0",
+  "total_categories": 10,
+  "total_ideas": 100,
+  "categories": [
+    {
+      "id": 1,
+      "slug": "sports-diving-movement",
+      "title": "Sports, Diving & Active Movement Rewards",
+      "range": "1–10",
+      "subtitle": "Turning steps, dives, paddles, and trail kilometers into spendable Island Krk value.",
+      "ideas": [
+        {
+          "num": 1,
+          "title": "Step-to-Soldi Walking & Running Tracker",
+          "precedent": "Sweatcoin (Global) & Singapore Healthy 365",
+          "slide_text": "10,000 daily steps along Krk coastal promenades mint 25 Soldi redeemable for coffee, fruit, or gym passes.",
+          "detail": "Modeled on Singapore's National Steps Challenge (Healthy 365) and Sweatcoin, visitors and locals link Apple Health or Google Fit to earn Soldi for verified daily steps on Krk promenades, converting everyday movement into immediate cafe and wellness spend."
+        },
+        {
+          "num": 2,
+          "title": "PADI / SSI Dive Log Verification Bonus",
+          "precedent": "PADI Club & Bonaire Marine Park Reef Pass",
+          "slide_text": "Every certified dive logged at Lunta Diving Center awards 100 Soldi; completing 5 dives unlocks VIP gear credit.",
+          "detail": "Inspired by dive-destination loyalty passes in Bonaire and PADI Club incentives, divers scanning their Lunta dive log QR code earn Soldi per logged dive, driving multi-day dive bookings and equipment rentals."
+        },
+        {
+          "num": 3,
+          "title": "Strava Island Segment Kom/Completion Bounty",
+          "precedent": "Strava Partner Challenges & Mallorca Cycling Pass",
+          "slide_text": "Completing verified Krk cycling or trail-running segments on Strava drops instant Soldi into the rider's wallet.",
+          "detail": "Leveraging Strava's proven brand-challenge API used by Mallorca and Girona cycling hubs, riders who finish designated Krk Camino or hillside cycling segments unlock Soldi vouchers at Lunta Cafe Bar and bike shops."
+        },
+        {
+          "num": 4,
+          "title": "Morning Sunrise Swim & SUP Check-In",
+          "precedent": "Dubai Fitness Challenge (30x30) & Bondi Swim Clubs",
+          "slide_text": "Early-bird QR check-ins (06:30–08:30) for swimming, kayaking, or SUP at Lunta bay earn 2x morning Soldi.",
+          "detail": "Mirrors Dubai's 30x30 daily activity check-ins by spreading beach usage away from midday peaks, rewarding early risers with double Soldi redeemable for breakfast smoothies and espresso at Bella Lunta."
+        },
+        {
+          "num": 5,
+          "title": "Multi-Sport Court Off-Peak Booking Rebate",
+          "precedent": "Playtomic Loyalty & Urban Sports Club (EU)",
+          "slide_text": "Booking padel, basketball, or pickleball courts during midday or weekday lulls rebates 20% back in Soldi.",
+          "detail": "Adopted from European court-booking platforms like Playtomic, dynamic Soldi rebates smooth facility utilization across slow weekday hours and keep courts active year-round."
+        },
+        {
+          "num": 6,
+          "title": "Krk Camino Trail Passport Checkpoints",
+          "precedent": "Camino de Santiago Digital Credential & Japan Stamp Rally",
+          "slide_text": "NFC tap points along the 150 km Camino Krk route reward hikers with Soldi at each village stop.",
+          "detail": "Combines the iconic Camino de Santiago passport tradition with Japan's digital town stamp rallies, distributing hiking footfall and Soldi redemption evenly across inland Krk villages."
+        },
+        {
+          "num": 7,
+          "title": "Dry-Suit & Cold-Water Winter Dive Multiplier",
+          "precedent": "Iceland Silfra & Norway Arctic Swim Badges",
+          "slide_text": "Diving or cold-plunge sessions between November and March pay 3x Soldi plus a 'Winter Adriatic' badge.",
+          "detail": "Transforms Krk's crystal-clear winter water visibility into a niche adventure draw, offering triple Soldi rewards for off-season divers and cold-plunge wellness guests."
+        },
+        {
+          "num": 8,
+          "title": "Wellness Recovery & Sauna Streak Credits",
+          "precedent": "Vitality Health (UK/SA) & Nordic Thermal Passes",
+          "slide_text": "Pairing an active workout with sauna, massage, or ice-bath recovery at Lunta unlocks bonus Soldi streaks.",
+          "detail": "Inspired by Vitality's behavioral reward loops, guests who combine active sports with recovery services earn escalating Soldi bonuses, lifting per-visitor spend across the wellness park."
+        },
+        {
+          "num": 9,
+          "title": "Guided Freediving & Underwater Photo Challenges",
+          "precedent": "GoPro Awards & Okinawa Marine Eco-Tours",
+          "slide_text": "Submitting verified underwater reef photos from Lunta bay earns Soldi and feeds Krk's marine biodiversity log.",
+          "detail": "Blends citizen-science marine documentation with Okinawa-style underwater tourism incentives, rewarding guests who capture Adriatic marine life responsibly."
+        },
+        {
+          "num": 10,
+          "title": "Fitness Class Referral & Buddy Pass Minting",
+          "precedent": "ClassPass Referral Credits & Peloton Milestones",
+          "slide_text": "Bringing a friend to Lunta yoga, bootcamp, or dive intro credits both participants with 75 Soldi.",
+          "detail": "Uses ClassPass's proven viral referral mechanic to organically fill group fitness, martial arts, and water-sport intro sessions with zero paid ad spend."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "kids-youth-family",
+      "title": "Kids, Youth & Family Year-Round Activities",
+      "range": "11–20",
+      "subtitle": "Making Bella Lunta the safest, most engaging 12-month kids & family destination on the Adriatic.",
+      "ideas": [
+        {
+          "num": 11,
+          "title": "Junior Explorer Skill-Badge Wallet",
+          "precedent": "KidZania KidZos Currency (Global)",
+          "slide_text": "Kids earn 'Junior Soldi' for completing swimming, climbing, or sailing modules and spend them on ice cream or toys.",
+          "detail": "Directly inspired by KidZania's world-famous KidZos economy, children learn saving and earning through hands-on sports and creative workshops at Bella Lunta's year-round kids hub."
+        },
+        {
+          "num": 12,
+          "title": "Swim-Safe & Snorkel Mastery Certificates",
+          "precedent": "Australian Nippers & Swim England Awards",
+          "slide_text": "Completing water-safety and junior snorkeling levels awards Soldi redeemable for family boat excursions.",
+          "detail": "Mirrors Australia's Nippers coastal youth program, incentivizing both visiting families and local Krk schoolchildren to build lifelong ocean confidence."
+        },
+        {
+          "num": 13,
+          "title": "Rainy-Day Indoor Play Pass Bonus",
+          "precedent": "Austrian Family Resort Kids Cards (Serfaus-Fiss-Ladis)",
+          "slide_text": "When rain hits Krk, checking into Lunta's indoor climbing and play zone triggers automatic family Soldi credits.",
+          "detail": "Solves the #1 family vacation frustration on islands—bad weather—by turning rainy days into guaranteed traffic for Lunta's all-weather indoor activity center and cafe."
+        },
+        {
+          "num": 14,
+          "title": "After-School Sports Attendance Stipend",
+          "precedent": "Iceland Youth Leisure Card (Frístundakortið)",
+          "slide_text": "Grad Krk co-funds annual youth Soldi wallets usable exclusively for local sports clubs, martial arts, and diving.",
+          "detail": "Modeled on Reykjavik's celebrated Frístundakortið leisure voucher, municipal youth sports subsidies delivered as Soldi guarantee 100% transparent spend on healthy after-school activities."
+        },
+        {
+          "num": 15,
+          "title": "Family Treasure Hunt Around Krk Old Town & Lunta",
+          "precedent": "Disney Play Parks & Geocaching City Trails",
+          "slide_text": "GPS/QR heritage riddles linking Krk's Frankopan Castle to Lunta Bay award Soldi upon completion.",
+          "detail": "Turns sightseeing into an interactive family game that pulls families naturally from the historic town center out to the Bella Lunta waterfront hub."
+        },
+        {
+          "num": 16,
+          "title": "Junior Marine Biologist Reef-Watch Rewards",
+          "precedent": "Monterey Bay Aquarium & Great Barrier Reef Junior Rangers",
+          "slide_text": "Kids logging Adriatic fish and seagrass sightings during guided snorkel walks earn Eco-Soldi.",
+          "detail": "Engages children in ocean conservation while creating a high-margin educational tourism product for shoulder-season school trips."
+        },
+        {
+          "num": 17,
+          "title": "Parents' Date-Night Kids Club Credit",
+          "precedent": "Club Med Mini Club & Alpine Kinderhotels",
+          "slide_text": "Booking supervised evening kids workshops at Lunta awards parents Soldi dining vouchers at partner konobe.",
+          "detail": "Unlocks evening restaurant spend for local konobe by giving parents trusted, active childcare paired with instant Soldi dining incentives."
+        },
+        {
+          "num": 18,
+          "title": "Youth Coding, Robotics & Drone Summer/Winter Camps",
+          "precedent": "Estonia ProgeTiger & STEM Camp Badges",
+          "slide_text": "Attending weekend STEM and robotics workshops during winter months awards Soldi for gear and books.",
+          "detail": "Extends the Lunta kids hub beyond physical sports into year-round STEM and creative learning, keeping local families engaged from October to April."
+        },
+        {
+          "num": 19,
+          "title": "Birthday Party Host Cashback in Soldi",
+          "precedent": "Decathlon Family Club & Chuck E. Cheese Play Pass",
+          "slide_text": "Local families hosting kids' sports birthdays at Bella Lunta earn 15% back in Soldi toward annual memberships.",
+          "detail": "Captures steady year-round local weekend revenue from Krk and Rijeka families while turning every birthday party into a customer acquisition funnel."
+        },
+        {
+          "num": 20,
+          "title": "Inter-School Island Sports League Prizes",
+          "precedent": "UK School Games & Youth Olympic Legacy Vouchers",
+          "slide_text": "Krk elementary schools compete in seasonal sports festivals winning Soldi grants for school PE equipment.",
+          "detail": "Builds deep civic goodwill with parents, teachers, and Grad Krk by channeling tournament rewards directly into local youth athletic infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "off-season-shoulder-boosters",
+      "title": "Off-Season & Shoulder-Season Tourism Boosters",
+      "range": "21–30",
+      "subtitle": "Directly solving Krk's 52.7% Jul–Aug concentration by rewarding visits from October through May.",
+      "ideas": [
+        {
+          "num": 21,
+          "title": "Dynamic Seasonal Soldi Multiplier (Up to 3x)",
+          "precedent": "South Tyrol Low-Season Guest Incentives & Austria Winter Cards",
+          "slide_text": "Earn 1x Soldi in Jul–Aug, 2x in Apr–May & Sep–Oct, and 3x in Nov–Mar across all participating Krk venues.",
+          "detail": "Uses transparent seasonal earn multipliers to shift price-sensitive European travelers (Germany, Austria, Slovenia) into Krk's spring, autumn, and winter months."
+        },
+        {
+          "num": 22,
+          "title": "4+ Night Extended-Stay Welcome Drop",
+          "precedent": "CopenPay 2025 Extended-Stay Bonus & Malta Free-Night Vouchers",
+          "slide_text": "Shoulder-season guests booking 4+ nights receive an automatic 200 Soldi welcome grant upon eVisitor check-in.",
+          "detail": "Directly mirrors CopenPay's 2025 expansion rewarding stays of 4+ days, increasing average length of stay and local restaurant spend during quieter weeks."
+        },
+        {
+          "num": 23,
+          "title": "Winter Digital Nomad & Remote-Work Desk Credits",
+          "precedent": "Madeira Digital Nomad Village & Split Nomad Pass",
+          "slide_text": "Remote workers staying on Krk Nov–Mar earn Soldi for coworking days at Bella Lunta Cafe & Sports Hub.",
+          "detail": "Positions Krk's mild Mediterranean winter as an active workation base, pairing high-speed workspace at Lunta with midday padel, diving, and cafe perks."
+        },
+        {
+          "num": 24,
+          "title": "Olive Harvest & Vrbnik Wine Season Agro-Credits",
+          "precedent": "Tuscany Agriturismo Passes & Hida-Takayama Hidasuke",
+          "slide_text": "Tourists joining October olive harvests or autumn vineyard walks earn Soldi spendable at local OPGs and konobe.",
+          "detail": "Modeled on Japan's Hidasuke volunteer-tourism coin, visitors earn Soldi by participating in authentic autumn agricultural heritage across Island Krk."
+        },
+        {
+          "num": 25,
+          "title": "Advent in Krk Digital Stamp & Market Coin",
+          "precedent": "Vienna Christmas Market Cashless Cards & Zagreb Advent",
+          "slide_text": "Building on Krk's +32.7% December boom, Advent visitors earn bonus Soldi at winter stalls and Lunta events.",
+          "detail": "Amplifies Grad Krk's fastest-growing winter month (10,217 overnights in Dec 2025) by linking town Advent stalls with winter sports and family events at Lunta."
+        },
+        {
+          "num": 26,
+          "title": "Sports Team Pre-Season Training Camp Rebate",
+          "precedent": "Antalya & Istria Winter Training Camp Subsidies",
+          "slide_text": "Cycling, rowing, martial arts, and swim clubs training in Krk Oct–Apr receive per-athlete Soldi meal & facility credits.",
+          "detail": "Attracts German, Austrian, and Slovenian youth and amateur sports clubs for spring/winter training camps, filling hotel beds and Lunta sports facilities off-season."
+        },
+        {
+          "num": 27,
+          "title": "Summer-to-Winter Return Boomerang Voucher",
+          "precedent": "Swiss Valais Ski-to-Summer & Colorado Resort Passes",
+          "slide_text": "10% of every summer tourist's Soldi unlocks as a 'Winter Boomerang' bonus redeemable only Oct–Apr.",
+          "detail": "Creates an automatic financial pull bringing July–August visitors back for Easter, May holidays, or Advent, converting one-time summer guests into repeat visitors."
+        },
+        {
+          "num": 28,
+          "title": "Mid-Week Escape Bonus (Tue–Thu Check-In)",
+          "precedent": "Las Vegas & European Thermal Spa Mid-Week Rewards",
+          "slide_text": "Domestic Croatian and Slovenian visitors checking in Tuesday–Thursday earn 50% extra Soldi on dining and sports.",
+          "detail": "Smooths weekend-only spikes from Zagreb, Rijeka, and Ljubljana during spring and autumn, keeping local hospitality staff employed full-time."
+        },
+        {
+          "num": 29,
+          "title": "Senior Active-Living & Wellness Month Pass",
+          "precedent": "Spain IMSERSO Active Senior Program & Algarve Winter Stays",
+          "slide_text": "55+ European guests staying 14+ days in winter earn Soldi for guided walks, thermal recovery, and cultural tours.",
+          "detail": "Taps Europe's high-spending 55+ off-season demographic with structured Nordic walking, light wellness, and social cafe communities."
+        },
+        {
+          "num": 30,
+          "title": "Stormy-Bura Indoor Hospitality Flash-Drops",
+          "precedent": "Dynamic Weather-Triggered Retail Rewards (UK/Nordics)",
+          "slide_text": "When Bura winds close beaches, the Soldi app pushes instant indoor cafe, wellness, and kids-hub flash vouchers.",
+          "detail": "Uses weather-triggered push notifications to capture captive island guests during windy days and route them straight into indoor partner businesses."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "cafes-restaurants-craft",
+      "title": "Local Cafes, Restaurants, Konobe & Craft Producers",
+      "range": "31–40",
+      "subtitle": "Boosting local merchant revenue and preserving authentic Krk culinary heritage.",
+      "ideas": [
+        {
+          "num": 31,
+          "title": "Secret 'Soldi-Only' Authentic Local Menu Items",
+          "precedent": "Sarubobo Coin Exclusive Menus (Hida-Takayama, Japan)",
+          "slide_text": "Konobe offer off-menu Krk specialties (šurlice, lamb, Žlahtina pairings) unlockable exclusively with Soldi.",
+          "detail": "Directly adapts Sarubobo Coin's beloved secret-menu feature, giving tourists a fun insider reason to adopt Soldi while letting chefs showcase high-margin local dishes."
+        },
+        {
+          "num": 32,
+          "title": "Bella Lunta Cafe Bar 'First-Cup' Instant Cashback",
+          "precedent": "Starbucks Stars & Pret Club Digital Loyalty",
+          "slide_text": "Every coffee, smoothie, or sunset cocktail at Bella Lunta returns 10% in Soldi spendable island-wide.",
+          "detail": "Makes Bella Lunta Cafe Bar the high-frequency daily minting hub where visitors experience the joy of earning and spending Soldi within minutes of arriving."
+        },
+        {
+          "num": 33,
+          "title": "Krk Olive Oil, Cheese & Honey OPG Direct Trail",
+          "precedent": "Slow Food Italy & Napa Valley Tasting Passports",
+          "slide_text": "Buying directly from certified Krk family farms (OPGs) awards 15% Soldi cashback to promote authentic island craft.",
+          "detail": "Redirects tourist souvenir budgets away from imported trinkets toward authentic Krk PDO olive oil, sheep cheese, and fig products."
+        },
+        {
+          "num": 34,
+          "title": "Early-Dinner Seating (17:00–19:00) Soldi Rebate",
+          "precedent": "Eatigo (Asia) & TheFork Yums Dynamic Dining",
+          "slide_text": "Konobe reward families dining before 19:00 with 15% Soldi rebates, unlocking an extra full table turn per night.",
+          "detail": "Proven by TheFork Yums across Europe, off-peak dining rewards let restaurants fill early tables without cheapening their printed menu prices."
+        },
+        {
+          "num": 35,
+          "title": "Zero-Food-Waste 'Surprise Bag' Late-Evening Drops",
+          "precedent": "Too Good To Go (Europe)",
+          "slide_text": "Bakeries and cafes post surplus evening pastries/meals redeemable for discounted Soldi, cutting island food waste.",
+          "detail": "Adapts Too Good To Go's massive European success locally, helping Krk bakeries monetize end-of-day inventory while rewarding eco-conscious locals and campers."
+        },
+        {
+          "num": 36,
+          "title": "Cross-Merchant 'Dine & Dive' Bundle Swaps",
+          "precedent": "Bristol Pound & Brixton Local Merchant Alliances",
+          "slide_text": "Spending at a Krk konoba drops a 10% Soldi voucher for Lunta Diving/Sports—and vice versa.",
+          "detail": "Creates automated cross-pollination between food/beverage operators and activity providers, raising lifetime customer value across the entire network."
+        },
+        {
+          "num": 37,
+          "title": "Vrbnik Žlahtina & Craft Brewery Tasting Stamp Card",
+          "precedent": "Oregon Ale Trail & Austrian Wine Route Passes",
+          "slide_text": "Visiting 3 island wineries or craft producers awards a collector Soldi bonus and a bottle-shipping discount.",
+          "detail": "Encourages guests to explore multiple Krk towns (Vrbnik, Punat, Dobrinj, Malinska, Krk) rather than staying locked inside one resort."
+        },
+        {
+          "num": 38,
+          "title": "Artisan & Ceramic Workshop Experience Credits",
+          "precedent": "Kyoto Traditional Craft Experience Coupons",
+          "slide_text": "Redeem Soldi for hands-on pottery, olive-wood carving, or traditional Krk cooking classes.",
+          "detail": "Supports local artisans year-round by letting tourists burn accumulated Soldi on memorable cultural experiences instead of cash discounts."
+        },
+        {
+          "num": 39,
+          "title": "Digital Tipping & Staff Appreciation Multiplier",
+          "precedent": "TiPJAR (UK) & Cashless Hospitality Rewards",
+          "slide_text": "Guests can tip waitstaff and dive instructors in Soldi with zero card-processing leakage, spendable locally.",
+          "detail": "Boosts retention of seasonal and year-round hospitality workers on Krk by keeping tip earnings instant, transparent, and locally valuable."
+        },
+        {
+          "num": 40,
+          "title": "Zero-Commission Direct Merchant Discovery Map",
+          "precedent": "Sardex Local Directory & Chiemgauer Merchant App",
+          "slide_text": "Participating merchants pay 0% OTA/aggregator commissions and get featured placement inside the Soldi Island Map.",
+          "detail": "Gives small Krk cafes and family konobe a powerful digital marketing channel owned by the island ecosystem instead of foreign platforms taking 15–30%."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "eco-cleanups-green-mobility",
+      "title": "Eco, Beach Cleanups, Recycling & Green Mobility",
+      "range": "41–50",
+      "subtitle": "Aligning with Krk's status as Croatia's #1 eco-recycling island (Ponikve Krk) and EU Green Deal goals.",
+      "ideas": [
+        {
+          "num": 41,
+          "title": "Beach & Underwater Reef Cleanup Bounties",
+          "precedent": "CopenPay Harbour Cleanups & Plastic Bank (Global)",
+          "slide_text": "Returning a filled beach or underwater dive cleanup bag to Lunta Hub earns 150 Soldi + free drink at Bella Lunta.",
+          "detail": "CopenPay collected 1,200+ kg of trash in its pilot by turning cleanups into rewarding social experiences. Divers and beachgoers keep Lunta bay pristine while earning immediate rewards."
+        },
+        {
+          "num": 42,
+          "title": "Reverse-Vending Plastic & Can Recycling Credits",
+          "precedent": "Rome '+Ricicli +Viaggi' Metro & Norway Infinitum",
+          "slide_text": "Smart recycling kiosks at Lunta and Krk beaches convert bottles/cans directly into Soldi wallet credits.",
+          "detail": "Modeled on Rome's metro recycling kiosks and Krk's already-leading Ponikve waste sorting system, rewarding tourists for keeping beaches spotless."
+        },
+        {
+          "num": 43,
+          "title": "Reusable Cup & Water-Refill Station Bonus",
+          "precedent": "Recup (Germany) & Refill App (UK)",
+          "slide_text": "Using a reusable cup at Bella Lunta or refilling at Krk's smart water fountains earns 10 Soldi per scan.",
+          "detail": "Cuts single-use plastic across Krk's summer peak while nudging visitors toward eco-friendly habits they brag about on social media."
+        },
+        {
+          "num": 44,
+          "title": "E-Bike & Bicycle Rental Green-Miles Reward",
+          "precedent": "CopenPay (+59% Bike Rentals) & Bologna Bella Mossa",
+          "slide_text": "Renting a bike or e-bike instead of driving into Krk town earns 50 Soldi per verified green trip.",
+          "detail": "Bologna's Bella Mossa and CopenPay proved modest rewards drive massive modal shifts—relieving Krk's summer traffic congestion and parking pressure."
+        },
+        {
+          "num": 45,
+          "title": "EV Charging & Solar-Powered Hub Perks",
+          "precedent": "Ionity / EnBW Green Loyalty & Jeju Island EV Credits",
+          "slide_text": "Charging an EV at Krk solar chargers drops Soldi coffee vouchers for Bella Lunta while the vehicle charges.",
+          "detail": "Turns 30-minute EV charging stops into high-margin cafe and sports-shop visits, positioning Krk as a premier EV-friendly Adriatic island."
+        },
+        {
+          "num": 46,
+          "title": "Public Bus & Arriva Green-Arrival Bonus",
+          "precedent": "CopenPay Train-Arrival Bonus & Swiss Mobility Pass",
+          "slide_text": "Visitors arriving at Krk by bus, ferry, or shared shuttle scan their ticket to claim 100 Green-Arrival Soldi.",
+          "detail": "Rewards low-carbon arrivals from Rijeka Airport and mainland hubs, easing Krk Bridge peak-day congestion."
+        },
+        {
+          "num": 47,
+          "title": "Hotel 'Skip-Housekeeping' Green Soldi Option",
+          "precedent": "Marriott Make a Green Choice & European Eco-Hotels",
+          "slide_text": "Guests opting out of daily towel/linen replacement receive 50 Soldi/night to spend at local Krk merchants.",
+          "detail": "Saves hotels water, energy, and laundry labor while redirecting those savings directly into Krk's local cafes and activity centers."
+        },
+        {
+          "num": 48,
+          "title": "Posidonia Seagrass & Mediterranean Tree Planting",
+          "precedent": "Palau Pledge & Mallorca Posidonia Conservation",
+          "slide_text": "Tourists can donate Soldi (matched by sponsors) to fund Krk reef restoration and native olive/oak planting.",
+          "detail": "Gives eco-conscious travelers a tangible legacy on Island Krk, generating authentic ESG impact metrics for EU grants and corporate sponsors."
+        },
+        {
+          "num": 49,
+          "title": "Zero-Waste Campers' Sorting Certification",
+          "precedent": "Jeju Island Eco-Mileage & Ponikve Krk Eco-Standards",
+          "slide_text": "Campsite guests (44.6% of Krk overnights!) who hit waste-sorting targets unlock camp-store and Lunta Soldi perks.",
+          "detail": "Directly targets Krk's largest accommodation segment—campsites (640k+ overnights)—amplifying Krk's European reputation as an eco-island."
+        },
+        {
+          "num": 50,
+          "title": "Electric Boat & Kayak Marine-Quiet Credits",
+          "precedent": "Venice Electric Boat Incentives & Lake Bled Eco-Rules",
+          "slide_text": "Choosing human-powered kayaks or silent electric boats over motor rentals awards 2x Eco-Soldi.",
+          "detail": "Protects Lunta bay's water clarity and acoustic tranquility for divers, swimmers, and families."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "municipal-transport-cultural",
+      "title": "Municipal, Parking, Ferry, Bus & Cultural Perks",
+      "range": "51–60",
+      "subtitle": "Deep Grad Krk integration bridging civic services, heritage sites, and smart island mobility.",
+      "ideas": [
+        {
+          "num": 51,
+          "title": "Park-and-Ride Smart Parking Rebates",
+          "precedent": "South Tyrol Guest Pass & Vienna Park+Ride Rewards",
+          "slide_text": "Parking in peripheral Krk lots instead of the Old Town core awards Soldi for shuttle rides and Lunta Cafe.",
+          "detail": "Helps Grad Krk manage summer Old Town congestion peacefully through positive incentives rather than punitive fines."
+        },
+        {
+          "num": 52,
+          "title": "Free/Discounted Island Hopping Bus Integration",
+          "precedent": "South Tyrol Mobilcard & Schladming-Dachstein Sommercard",
+          "slide_text": "Redeem Soldi for intra-island bus passes linking Krk Town, Lunta, Punat, Baška, Vrbnik, and Malinska.",
+          "detail": "Adapts the gold-standard Alpine guest-pass model to Island Krk, unifying all 7 island municipalities into one seamless mobility experience."
+        },
+        {
+          "num": 53,
+          "title": "Frankopan Castle & Krk Heritage Museum Entry",
+          "precedent": "Dubrovnik Pass & Copenhagen Card",
+          "slide_text": "Spend Soldi for fast-track entry to Frankopan Castle, Krk Cathedral treasury, and Glagolitic heritage tours.",
+          "detail": "Drives cultural ticket revenue (a proven gap in beach-heavy tourism) by making heritage visits effortless to unlock with earned activity Soldi."
+        },
+        {
+          "num": 54,
+          "title": "Public Sports Hall & Tennis Court Access Credits",
+          "precedent": "Grad Krk EU Sports Infrastructure & Nordic Civic Cards",
+          "slide_text": "Soldi unlocks community access hours at Krk's new EU-funded sports facilities and Lunta outdoor courts.",
+          "detail": "Creates a unified booking and reward layer spanning both public Grad Krk sports assets and private Bella Lunta facilities."
+        },
+        {
+          "num": 55,
+          "title": "Marina & Ferry Passenger Welcome-Ashore Drop",
+          "precedent": "Valbiska Ferry & Marina Punat Yacht Guest Perks",
+          "slide_text": "Yachters berthing at Krk/Punat marinas or arriving via Valbiska ferry receive instant Soldi welcome credits.",
+          "detail": "Captures high-net-worth nautical tourists and routes them toward Bella Lunta diving, dining, and Krk Old Town boutiques."
+        },
+        {
+          "num": 56,
+          "title": "Civic Feedback & Smart-City Survey Micro-Rewards",
+          "precedent": "Tallinn e-Residency Feedback & Kyoto Citizen Points",
+          "slide_text": "Tourists and locals completing 60-second Grad Krk satisfaction or smart-city polls earn 25 Soldi.",
+          "detail": "Gives Grad Krk and TZ Grada Krk real-time, structured visitor analytics (spend, bottlenecks, off-season demand) at a fraction of consulting costs."
+        },
+        {
+          "num": 57,
+          "title": "Municipal Library, Cinema & Cultural Event Tickets",
+          "precedent": "French Pass Culture & Italian 18app Youth Culture Credits",
+          "slide_text": "Redeem Soldi for Krk Summer Festival concerts, open-air cinema nights, and local theatre performances.",
+          "detail": "Follows France's wildly popular Pass Culture model, boosting attendance at local cultural programming year-round."
+        },
+        {
+          "num": 58,
+          "title": "Off-Peak Municipal Utility & Parking Fee Offset (Locals)",
+          "precedent": "Bristol Pound Council Tax Payment & HullCoin (UK)",
+          "slide_text": "Krk residents who earn Soldi via civic volunteering can offset municipal parking permits or local fees.",
+          "detail": "Inspired by Bristol Pound and HullCoin, allowing modest civic fee offsets anchors deep resident trust in the Soldi ecosystem."
+        },
+        {
+          "num": 59,
+          "title": "Glagolitic Script & Island History Audio-Guide Unlock",
+          "precedent": "Rick Steves / Smartify Museum Audio Passes",
+          "slide_text": "Completing self-guided multilingual audio walks (DE/EN/HR/IT/SL) around Krk awards Soldi cafe vouchers.",
+          "detail": "Enriches the cultural depth of Krk for German, Austrian, and Slovenian guests while guiding foot traffic toward partner cafes."
+        },
+        {
+          "num": 60,
+          "title": "Blood Donation & Community First-Aid Civic Bounties",
+          "precedent": "Japan Municipal Volunteer Points & Red Cross Perks",
+          "slide_text": "Locals participating in Krk Red Cross drives, fire-brigade drills, or trail maintenance earn Civic Soldi.",
+          "detail": "Strengthens island resilience and honors local volunteers with tangible appreciation spendable across island businesses."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "hotels-camps-villas-hosts",
+      "title": "Hotels, Camps, Villas & Airbnb Host Integrations",
+      "range": "61–70",
+      "subtitle": "Plug-and-play value for Krk's camps (44.6%), private hosts (38.6%), and hotels (+12.3% growth).",
+      "ideas": [
+        {
+          "num": 61,
+          "title": "Automatic eVisitor Check-In Soldi Welcome Pack",
+          "precedent": "South Tyrol Guest Pass & Austrian Region Cards",
+          "slide_text": "Every registered tourist in Grad Krk gets a QR link at check-in pre-loaded with starter Soldi.",
+          "detail": "Zero-friction onboarding: integrates smoothly with hosts' standard guest welcome flow so 260,000+ annual Grad Krk arrivals discover Soldi on Day 1."
+        },
+        {
+          "num": 62,
+          "title": "Direct-Booking OTA Killer Cashback",
+          "precedent": "Independent Hotel Direct-Book Loyalty (The Guestbook)",
+          "slide_text": "Villas and family apartments offer 5% back in Soldi when guests book direct instead of paying 15–18% OTA fees.",
+          "detail": "Saves Krk private hosts thousands of euros in Booking.com/Airbnb commissions while keeping that value circulating on Island Krk."
+        },
+        {
+          "num": 63,
+          "title": "Campsite 'Active Family' Wristband Integration",
+          "precedent": "Valamar / Camping Ježevac & European Holiday Park Bands",
+          "slide_text": "Krk campsites (640k+ overnights) link NFC wristbands to Soldi for seamless beach, kids-hub, and diving spend.",
+          "detail": "Eliminates carrying wallets on the beach—parents tap wristbands for kids' smoothies, SUP rentals, and diving intros at Lunta."
+        },
+        {
+          "num": 64,
+          "title": "Airbnb / Villa Host 'Local Concierge' Referral Mint",
+          "precedent": "Hostfully / TouchStay Digital Guidebook Commissions",
+          "slide_text": "Private hosts earn Soldi referral rewards whenever their guests book Lunta diving, sports, or partner tours.",
+          "detail": "Turns 3,000+ Krk apartment and villa owners into an incentivized, enthusiastic local sales force for Bella Lunta and partner merchants."
+        },
+        {
+          "num": 65,
+          "title": "Late-Checkout & Early-Check-In Soldi Redemptions",
+          "precedent": "Hilton Honors & Marriott Bonvoy Micro-Redemptions",
+          "slide_text": "Guests burn accumulated Soldi for 2-hour late checkout, room upgrades, or luggage storage on departure day.",
+          "detail": "Gives hotels and villas a near-zero-cost perk that dramatically increases guest satisfaction and Soldi demand."
+        },
+        {
+          "num": 66,
+          "title": "Repeat-Guest 'Krk Islander' Annual Tier Status",
+          "precedent": "Ski Resort Season Pass Loyalty & Airline Tiers",
+          "slide_text": "Returning to Krk 2+ years in a row unlocks Silver/Gold Soldi earn rates and priority beach/court reservations.",
+          "detail": "Krk already enjoys loyal German, Austrian, and Slovenian repeat visitors—Soldi formalizes and monetizes that loyalty."
+        },
+        {
+          "num": 67,
+          "title": "Verified 5-Star Review & Guestbook Photo Credits",
+          "precedent": "TripAdvisor / Booking Verified Post-Stay Incentives",
+          "slide_text": "Leaving honest post-stay feedback unlocks Soldi saved in the guest's account for their next Island Krk trip.",
+          "detail": "Builds a verifiable digital reputation moat for Krk accommodations while seeding return-visit balances."
+        },
+        {
+          "num": 68,
+          "title": "Villa Welcome-Basket Local Producer Vouchers",
+          "precedent": "Luxury Villa Concierge & Tuscan Welcome Credits",
+          "slide_text": "Hosts replace generic welcome wine with a branded Soldi card redeemable at local OPGs and Bella Lunta.",
+          "detail": "Saves hosts procurement hassle while introducing luxury villa guests directly to Krk's curated local network."
+        },
+        {
+          "num": 69,
+          "title": "Shoulder-Season 'Work & Play' Stay Bundles",
+          "precedent": "Canary Islands & Algarve Long-Stay Packages",
+          "slide_text": "Hotels bundle 7-night off-season rooms with 500 Soldi for Lunta sports courts, wellness, and dining.",
+          "detail": "Gives Krk hotels a differentiated, high-perceived-value package to market to German and Austrian travel agencies in spring and autumn."
+        },
+        {
+          "num": 70,
+          "title": "Campground Rain-Insurance Soldi Guarantee",
+          "precedent": "Sensible Weather & Resort Rain-Check Credits",
+          "slide_text": "If heavy rain hits during a camper's stay, partner camps issue Soldi vouchers for Lunta's indoor sports & kids hub.",
+          "detail": "Protects campsite guest satisfaction during Adriatic summer storms while turning weather dips into indoor revenue for Bella Lunta."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "viral-social-heart-portal",
+      "title": "Viral Social Media & 'I love Krk Lunta' Heart Portal Rewards",
+      "range": "71–80",
+      "subtitle": "Turning every visitor into a global organic ambassador via our automated 2-photo Heart Portal.",
+      "ideas": [
+        {
+          "num": 71,
+          "title": "'I love Krk Lunta' Heart Portal Instant Mint",
+          "precedent": "I Amsterdam / Bali Swing Viral Photo Economies",
+          "slide_text": "Taking the 2-photo Heart Portal snap (in-heart photo + social handle) auto-posts, tags, and drops 50 Soldi instantly.",
+          "detail": "Core viral engine of Bella Lunta: visitors capture their iconic photo inside the Lunta Heart with their social card; our automated workflow publishes, follows, tags them + local Krk tags, and rewards them with instant Soldi."
+        },
+        {
+          "num": 72,
+          "title": "Sunset Golden-Hour Reel & TikTok Bounty",
+          "precedent": "Visit Dubai & Tourism Australia UGC Campaigns",
+          "slide_text": "Posting a sunset Reel/TikTok from Bella Lunta Terrace tagged #ILoveKrkLunta unlocks 75 Soldi on verification.",
+          "detail": "Generates thousands of authentic short-form videos showcasing Krk's Adriatic sunsets to European target markets at near-zero CPM."
+        },
+        {
+          "num": 73,
+          "title": "Monthly 'Most-Loved Heart Photo' Grand Prize",
+          "precedent": "GoPro Million Dollar Challenge & National Geographic Contests",
+          "slide_text": "Top-engaged monthly Heart Portal post wins 2,500 Soldi + a free weekend stay and dive package on Krk.",
+          "detail": "Motivates visitors to share their Heart Portal posts aggressively with friends and family back home in Munich, Vienna, Ljubljana, and Zagreb."
+        },
+        {
+          "num": 74,
+          "title": "Micro-Influencer & Travel Creator Soldi Press Pass",
+          "precedent": "Visit Finland & Visit Estonia Creator Passes",
+          "slide_text": "Verified creators (5k+ followers) receive a Soldi Explorer Wallet to experience and film 10 Krk sports & food spots.",
+          "detail": "Replaces expensive agency fees with scalable, performance-tracked creator coverage across European travel niches."
+        },
+        {
+          "num": 75,
+          "title": "Instagram Story Check-In 'Free Espresso' Trigger",
+          "precedent": "Viral Cafe Check-In Rewards (London/Tokyo/Melbourne)",
+          "slide_text": "Tagging @BellaLuntaKrk in a live Story while at the cafe bar unlocks instant Soldi toward their next drink.",
+          "detail": "Drives real-time FOMO among travelers already on Island Krk, converting nearby tourists into same-day walk-in traffic."
+        },
+        {
+          "num": 76,
+          "title": "Friend-Referral Viral QR Coasters",
+          "precedent": "Dropbox & Uber Two-Sided Referral Loops",
+          "slide_text": "Every Heart Portal post includes a personal referral code—when a friend visits Krk and scans it, both earn 100 Soldi.",
+          "detail": "Closes the attribution loop from social media impression all the way to physical footfall at Bella Lunta."
+        },
+        {
+          "num": 77,
+          "title": "Live Waterfront Digital Wall & Leaderboard Feature",
+          "precedent": "Times Square / Shibuya Interactive Fan Walls",
+          "slide_text": "Heart Portal photos appear live on Bella Lunta's terrace screen, rewarding featured guests with surprise Soldi drops.",
+          "detail": "Creates electric social energy on the terrace, encouraging groups and families to queue for the Heart Portal every evening."
+        },
+        {
+          "num": 78,
+          "title": "Couples' Proposal & Anniversary Heart Package",
+          "precedent": "Santorini & Verona 'Juliet' Romance Tourism Passes",
+          "slide_text": "Couples celebrating milestones at the Lunta Heart receive a commemorative digital keepsake + 200 Soldi dining credit.",
+          "detail": "Positions the Lunta Heart as the Adriatic's signature romantic landmark, driving high-spend celebration bookings year-round."
+        },
+        {
+          "num": 79,
+          "title": "Cross-Platform Follow-Back Community Multiplier",
+          "precedent": "Web3 & Modern Brand Loyalty Quests (Galxe/Zealy UX)",
+          "slide_text": "Our automated follow-back + multi-channel tagging loop builds an owned 100k+ Krk audience we can market winter offers to.",
+          "detail": "Every summer Heart Portal guest becomes a reachable winter marketing contact across Instagram, TikTok, X, and Facebook at zero ad cost."
+        },
+        {
+          "num": 80,
+          "title": "User-Generated Island Guidebook Royalties",
+          "precedent": "Google Local Guides & Komoot Trail Contributors",
+          "slide_text": "Visitors who contribute verified hidden-cove tips, trail photos, or family reviews earn ongoing Soldi thank-you bonuses.",
+          "detail": "Crowdsources the richest, freshest multilingual guide to Island Krk while rewarding helpful community members."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "local-resident-circular-economy",
+      "title": "Local Resident Perks & Circular Island Economy",
+      "range": "81–90",
+      "subtitle": "Keeping wealth circulating inside Island Krk's 19,000+ residents and local SMEs all 12 months.",
+      "ideas": [
+        {
+          "num": 81,
+          "title": "B2B Island SME Mutual-Credit Clearing",
+          "precedent": "Sardex (Sardinia — 3,800+ SMEs, €212M+ Volume)",
+          "slide_text": "Krk hotels, plumbers, dive shops, and food suppliers settle local B2B invoices in Soldi, preserving Euro cashflow in winter.",
+          "detail": "Directly inspired by Sardinia's world-renowned Sardex island economy, enabling Krk SMEs to trade spare winter capacity with zero bank interest."
+        },
+        {
+          "num": 82,
+          "title": "Winter Local-Resident 'Krk Card' 2x Purchasing Power",
+          "precedent": "Chiemgauer (Bavaria) & Berkshire BerkShares (USA)",
+          "slide_text": "Registered Krk residents get boosted Soldi match rates from Nov–Mar to support year-round open cafes and shops.",
+          "detail": "Incentivizes local businesses to stay open during winter by guaranteeing steady, subsidized local footfall."
+        },
+        {
+          "num": 83,
+          "title": "Employee Bonus & Tax-Efficient Local Perks",
+          "precedent": "Sardex B2E Payroll & Sodexo/Edenred Meal Vouchers",
+          "slide_text": "Krk employers issue holiday bonuses or meal perks in Soldi, ensuring 100% of bonus spend stays on Island Krk.",
+          "detail": "Stops local payroll bonuses from leaking to mainland malls or global e-commerce, multiplying local merchant turnover 2.5x–3x."
+        },
+        {
+          "num": 84,
+          "title": "Gentle Demurrage / Expiry Velocity Nudge",
+          "precedent": "Chiemgauer (2% Quarterly Circulation Fee) & Wörgl",
+          "slide_text": "Promotional bonus Soldi expire after 6 months if unused, ensuring fast local re-spending instead of hoarding.",
+          "detail": "Proven by Bavaria's Chiemgauer to circulate 2.5x faster than regular Euros—preventing dead balances and maximizing local GDP impact."
+        },
+        {
+          "num": 85,
+          "title": "3% Automatic Local Charity & Youth Club Donation",
+          "precedent": "Chiemgauer 3% Association Funding Model",
+          "slide_text": "Every merchant conversion or sponsor top-up routes 3% to the user's chosen Krk sports club, fire unit, or animal shelter.",
+          "detail": "Turns every coffee and dive session into grassroots community funding, winning overwhelming civic support across all Krk villages."
+        },
+        {
+          "num": 86,
+          "title": "Krk Farmers' Market Digital Stall Wallet",
+          "precedent": "US Double Up Food Bucks & Bristol Pound Markets",
+          "slide_text": "Locals buying fresh island produce at Grad Krk markets earn bonus Soldi matched by agricultural promotion funds.",
+          "detail": "Strengthens island food sovereignty and rewards families for buying local fish, vegetables, and olive oil."
+        },
+        {
+          "num": 87,
+          "title": "Senior Neighbor Helper & Skill-Share Timebank",
+          "precedent": "Japan Fureai Kippu & Swiss Zeitvorsorge (St. Gallen)",
+          "slide_text": "Locals helping elderly Krk neighbors with errands or rides earn Civic Soldi spendable at cafes and pharmacies.",
+          "detail": "Adapts St. Gallen's acclaimed Zeitvorsorge elder-care credit system to foster tight-knit island solidarity during quiet winter months."
+        },
+        {
+          "num": 88,
+          "title": "Local Student Tutoring & Summer Internship Credits",
+          "precedent": "European Youth Guarantee & University Micro-Grants",
+          "slide_text": "Krk high-school and university students working at Lunta events earn Soldi bonuses alongside regular wages.",
+          "detail": "Keeps young Krk talent engaged locally and builds the next generation of multilingual hospitality and sports leaders."
+        },
+        {
+          "num": 89,
+          "title": "Island-Wide Gift Card for Birthdays & Corporate Gifts",
+          "precedent": "Town & City Gift Cards (UK/Ireland — 100+ Towns)",
+          "slide_text": "Digital/physical Soldi Gift Cards replace Amazon/mall vouchers for Krk holidays, weddings, and corporate gifting.",
+          "detail": "The UK's Town & City Gift Card network locks millions annually into local high streets—Soldi brings that exact lock-in to Island Krk."
+        },
+        {
+          "num": 90,
+          "title": "Co-Operative Merchant Bulk-Buy Rebate Pool",
+          "precedent": "Swiss WIR Bank (90+ Years, 60,000+ SMEs)",
+          "slide_text": "Local merchants pooling Soldi volume unlock collective discounts on eco-packaging, marketing, and energy audits.",
+          "detail": "Inspired by Switzerland's 90-year-old WIR network, giving small family businesses on Krk the purchasing power of a major resort group."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "gamification-festivals-vip",
+      "title": "Gamification, Seasonal Festivals, Leaderboards & VIP Passes",
+      "range": "91–100",
+      "subtitle": "Sustaining excitement, viral competition, and high-value VIP retention 365 days a year.",
+      "ideas": [
+        {
+          "num": 91,
+          "title": "'Krk 7-Towns' Island Explorer Completion Trophy",
+          "precedent": "Japan Prefecture Stamp Rallies & Swiss Grand Tour",
+          "slide_text": "Checking in via Soldi across Krk, Malinska, Punat, Baška, Vrbnik, Dobrinj, and Omišalj unlocks a 500-Soldi crown.",
+          "detail": "Unifies all seven municipalities of Island Krk into one thrilling exploration quest, spreading tourism revenue island-wide."
+        },
+        {
+          "num": 92,
+          "title": "Cashless Festival & Regatta Wristband Currency",
+          "precedent": "Tomorrowland Pearls & Ultra / Exit Festival Cashless",
+          "slide_text": "Krk Fair (Lovrečeva), Krk Food Fest, and Lunta regattas run on instant tap-to-pay Soldi with zero bar queues.",
+          "detail": "Cashless festival wristbands increase average event spend by 15–25% while converting festival-goers into permanent Soldi wallet holders."
+        },
+        {
+          "num": 93,
+          "title": "Seasonal Sports Leaderboards (Diving, Padel, Steps)",
+          "precedent": "Strava Clubs & Peloton Live Leaderboards",
+          "slide_text": "Live monthly leaderboards at Bella Lunta award top movers and families Soldi prizes and 'Krk Champion' badges.",
+          "detail": "Harnesses friendly competition to keep both locals and repeat visitors checking the app daily and returning to Lunta courts."
+        },
+        {
+          "num": 94,
+          "title": "Founder's 'Golden Soldi' VIP Patron Pass",
+          "precedent": "Soho House / Exclusive Resort Founders' Clubs",
+          "slide_text": "Limited annual VIP pass for investors, yacht owners, and top patrons: priority berths, courts, lounge, and 2x Soldi.",
+          "detail": "Generates upfront annual recurring revenue (ARR) to help fund year-round Bella Lunta operations before summer even begins."
+        },
+        {
+          "num": 95,
+          "title": "Mystery Treasure Drops & AR Geo-Coins on Lunta Beach",
+          "precedent": "Pokémon GO Sponsored Stops & Snap AR Drops",
+          "slide_text": "Sponsored digital Soldi coins appear on the map during off-peak hours, driving fun family foot traffic to quiet zones.",
+          "detail": "Lets Grad Krk or brand sponsors steer crowds effortlessly toward under-visited beaches, viewpoints, or shoulder-season pop-ups."
+        },
+        {
+          "num": 96,
+          "title": "Krk Sea-to-Summit Annual Triathlon & Swim-Run",
+          "precedent": "ÖTILLÖ Swimrun & Istria 100 by UTMB",
+          "slide_text": "Signature spring/autumn endurance event centered at Bella Lunta where entry fees include 300 spendable Soldi.",
+          "detail": "Anchors an international destination sports weekend in April and October, filling thousands of shoulder-season beds."
+        },
+        {
+          "num": 97,
+          "title": "Collector Digital Heritage Badges (Frankopan Series)",
+          "precedent": "Starbucks Odyssey & National Parks Passport Stamps",
+          "slide_text": "Completing cultural, eco, and dive quests unlocks collectible digital Frankopan crests tied to real-world VIP perks.",
+          "detail": "Delivers modern collectible delight with zero crypto complexity—pure utility, status, and authentic Croatian island storytelling."
+        },
+        {
+          "num": 98,
+          "title": "Corporate Retreat & Team-Building Soldi Budgets",
+          "precedent": "MICE Destination Incentive Cards (Barcelona/Lisbon)",
+          "slide_text": "Zagreb, Vienna, and Munich companies load employee Soldi wallets for off-season Krk offsites at Bella Lunta.",
+          "detail": "Unlocks lucrative MICE (Meetings, Incentives, Conferences, Exhibitions) revenue during October–May with easy corporate invoicing."
+        },
+        {
+          "num": 99,
+          "title": "Cross-Destination Partner Swaps (Alps-to-Adriatic)",
+          "precedent": "Ikon Pass / Miles & More Coalition Alliances",
+          "slide_text": "Partner with Austrian/Slovenian ski resorts so winter ski points convert into summer Krk Soldi (and vice versa).",
+          "detail": "Taps directly into Krk's #2 and #3 source markets (Austria +10.8%, Slovenia +7.5%) through a natural Alps-to-Adriatic year-round alliance."
+        },
+        {
+          "num": 100,
+          "title": "Annual 'Soldi Island Gala' & Community Dividend",
+          "precedent": "REI Co-op Member Dividend & Local Chamber Awards",
+          "slide_text": "Year-end celebration honoring Krk's top eco-heroes, youth athletes, and merchants with a transparent community dividend.",
+          "detail": "Cements Soldi and Bella Lunta as permanent, beloved civic institutions—turning investors, Grad Krk, and islanders into proud long-term co-owners of success."
+        }
+      ]
+    }
+  ]
+}
