@@ -1,0 +1,953 @@
+{
+ "project": "Bella Lunta Krk",
+ "title": "100 Ways to Co-Build & Invest",
+ "dimensions": [
+  "100 items",
+  "100 angles",
+  "100 perceptions",
+  "100 ideas",
+  "100 cooperations"
+ ],
+ "total": 100,
+ "categories": [
+  {
+   "title": "Capital & Crypto",
+   "title_hr": "Kapital i kripto"
+  },
+  {
+   "title": "Real Estate & Hospitality",
+   "title_hr": "Nekretnine i ugostiteljstvo"
+  },
+  {
+   "title": "Sports & Wellness",
+   "title_hr": "Sport i wellness"
+  },
+  {
+   "title": "IT & AI Hub",
+   "title_hr": "IT i AI centar"
+  },
+  {
+   "title": "Science & Stargazing",
+   "title_hr": "Znanost i promatranje zvijezda"
+  },
+  {
+   "title": "Youth & Education",
+   "title_hr": "Mladi i obrazovanje"
+  },
+  {
+   "title": "Culture & Events",
+   "title_hr": "Kultura i događanja"
+  },
+  {
+   "title": "Diaspora Community",
+   "title_hr": "Zajednica dijaspore"
+  }
+ ],
+ "items": [
+  {
+   "num": 1,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Equity partnership in the Lunta hub",
+   "title_hr": "Vlasničko partnerstvo u centru Lunta",
+   "text": "Join as a co-owner of the sports, recreation and IT hub.",
+   "text_hr": "Postani suvlasnik sportskog, rekreacijskog i IT centra."
+  },
+  {
+   "num": 2,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Crypto-friendly investment conversations",
+   "title_hr": "Razgovori o ulaganju prilagođeni kriptu",
+   "text": "Talk to us about investing with digital assets, subject to legal and compliance review.",
+   "text_hr": "Razgovaraj s nama o ulaganju digitalnom imovinom, uz pravnu i regulatornu provjeru."
+  },
+  {
+   "num": 3,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Founding investor circle",
+   "title_hr": "Krug investitora osnivača",
+   "text": "Be among the first investors shaping the masterplan.",
+   "text_hr": "Budi među prvim investitorima koji oblikuju glavni plan."
+  },
+  {
+   "num": 4,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Diaspora investor club",
+   "title_hr": "Klub investitora iz dijaspore",
+   "text": "A club for ex-Yugoslav investors abroad who co-build together.",
+   "text_hr": "Klub za investitore iz dijaspore koji zajedno grade."
+  },
+  {
+   "num": 5,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Family investment syndicates",
+   "title_hr": "Obiteljski investicijski sindikati",
+   "text": "Families pool resources to back one part of the project.",
+   "text_hr": "Obitelji udružuju sredstva za jedan dio projekta."
+  },
+  {
+   "num": 6,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Angel investor sponsorships",
+   "title_hr": "Pokroviteljstva anđela investitora",
+   "text": "Angels sponsor a lab, court or kids programme.",
+   "text_hr": "Anđeli sponzoriraju laboratorij, teren ili dječji program."
+  },
+  {
+   "num": 7,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Web3 builder partnerships",
+   "title_hr": "Partnerstva s Web3 graditeljima",
+   "text": "Builders bring products, payments and community tools.",
+   "text_hr": "Graditelji donose proizvode, plaćanja i alate za zajednicu."
+  },
+  {
+   "num": 8,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Soldi island rewards pilot partner",
+   "title_hr": "Partner pilot-projekta otočnih nagrada Soldi",
+   "text": "Help design and test the Soldi reward system for Krk.",
+   "text_hr": "Pomogni osmisliti i testirati Soldi, nagradni sustav za Krk."
+  },
+  {
+   "num": 9,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Crypto payment acceptance at the café",
+   "title_hr": "Plaćanje kriptovalutama u kafiću",
+   "text": "Explore accepting crypto payments at Bella Lunta Cafe Bar.",
+   "text_hr": "Istraži prihvaćanje kripto plaćanja u Bella Lunta Cafe Baru."
+  },
+  {
+   "num": 10,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Project crowdfunding community",
+   "title_hr": "Zajednica za crowdfunding projekta",
+   "text": "Small contributions from many people, one shared goal.",
+   "text_hr": "Mali doprinosi mnogih ljudi, jedan zajednički cilj."
+  },
+  {
+   "num": 11,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Public-private partnership with Grad Krk",
+   "title_hr": "Javno-privatno partnerstvo s Gradom Krkom",
+   "text": "Work alongside the Town of Krk on a year-round hub.",
+   "text_hr": "Surađuj s Gradom Krkom na cjelogodišnjem centru."
+  },
+  {
+   "num": 12,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "EU and regional grant co-applicants",
+   "title_hr": "Suprijavitelji za EU i regionalne potpore",
+   "text": "Partner with us on sport, tourism, education and research grants.",
+   "text_hr": "Partnerstvo na natječajima za sport, turizam, obrazovanje i istraživanje."
+  },
+  {
+   "num": 13,
+   "category": "Capital & Crypto",
+   "category_hr": "Kapital i kripto",
+   "title": "Impact investment for youth",
+   "title_hr": "Ulaganje s učinkom za mlade",
+   "text": "Invest in measurable benefits for children and young people.",
+   "text_hr": "Uloži u mjerljive koristi za djecu i mlade."
+  },
+  {
+   "num": 14,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Sports lodging for teams and camps",
+   "title_hr": "Smještaj za sportske ekipe i kampove",
+   "text": "Develop accommodation for athletes, camps and families.",
+   "text_hr": "Razvij smještaj za sportaše, kampove i obitelji."
+  },
+  {
+   "num": 15,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Bella Lunta Cafe Bar partnership",
+   "title_hr": "Partnerstvo s Bella Lunta Cafe Barom",
+   "text": "Grow the seafront café terrace and its events.",
+   "text_hr": "Razvij terasu kafića uz more i njezine događaje."
+  },
+  {
+   "num": 16,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Wellness & spa operator",
+   "title_hr": "Operater wellnessa i spa centra",
+   "text": "Run recovery, sauna and wellness services for athletes.",
+   "text_hr": "Vodi oporavak, saunu i wellness usluge za sportaše."
+  },
+  {
+   "num": 17,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Restaurant & konoba partners",
+   "title_hr": "Partneri restorana i konoba",
+   "text": "Local food partners serving guests and teams.",
+   "text_hr": "Lokalni partneri za hranu koji poslužuju goste i ekipe."
+  },
+  {
+   "num": 18,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Eco-lodge and glamping",
+   "title_hr": "Eko-lodge i glamping",
+   "text": "Low-impact stays close to nature and the sea.",
+   "text_hr": "Održiv smještaj blizu prirode i mora."
+  },
+  {
+   "num": 19,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Dive resort packages",
+   "title_hr": "Paketi ronilačkog odmarališta",
+   "text": "Combine diving, stays and training in one offer.",
+   "text_hr": "Spoji ronjenje, smještaj i trening u jednu ponudu."
+  },
+  {
+   "num": 20,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Remote-worker & builder coliving",
+   "title_hr": "Coliving za radnike na daljinu i graditelje",
+   "text": "A place where builders live, work and collaborate off-season.",
+   "text_hr": "Mjesto gdje graditelji žive, rade i surađuju izvan sezone."
+  },
+  {
+   "num": 21,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Conference & retreat venue",
+   "title_hr": "Prostor za konferencije i retreat",
+   "text": "Host diaspora investor meetups and team retreats.",
+   "text_hr": "Udomaći susrete investitora iz dijaspore i timske retreate."
+  },
+  {
+   "num": 22,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Architecture & landscape design",
+   "title_hr": "Arhitektura i krajobrazni dizajn",
+   "text": "Design studios help shape the Lunta masterplan.",
+   "text_hr": "Arhitektonski studiji pomažu oblikovati glavni plan Lunte."
+  },
+  {
+   "num": 23,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Sustainable construction partners",
+   "title_hr": "Partneri za održivu gradnju",
+   "text": "Build with local stone, timber and low-carbon methods.",
+   "text_hr": "Gradi lokalnim kamenom, drvom i metodama s niskim ugljikom."
+  },
+  {
+   "num": 24,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Solar & renewable energy",
+   "title_hr": "Solarna i obnovljiva energija",
+   "text": "Power the hub with clean energy.",
+   "text_hr": "Napajaj centar čistom energijom."
+  },
+  {
+   "num": 25,
+   "category": "Real Estate & Hospitality",
+   "category_hr": "Nekretnine i ugostiteljstvo",
+   "title": "Marina & pier services",
+   "title_hr": "Usluge marine i mola",
+   "text": "Support boats, dive pier and water access.",
+   "text_hr": "Podrži brodove, ronilački mol i pristup moru."
+  },
+  {
+   "num": 26,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Diving centre operator",
+   "title_hr": "Operater ronilačkog centra",
+   "text": "Run scuba courses, guided dives and equipment rental.",
+   "text_hr": "Vodi tečajeve ronjenja, vođene zarone i najam opreme."
+  },
+  {
+   "num": 27,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Kayak, SUP & sailing school",
+   "title_hr": "Škola kajaka, SUP-a i jedrenja",
+   "text": "Teach sea sports for all ages.",
+   "text_hr": "Podučavaj morske sportove za sve uzraste."
+  },
+  {
+   "num": 28,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Padel & tennis club",
+   "title_hr": "Padel i teniski klub",
+   "text": "Operate courts, leagues and coaching.",
+   "text_hr": "Vodi terene, lige i treninge."
+  },
+  {
+   "num": 29,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Cycling & trail network",
+   "title_hr": "Biciklistička i trail mreža",
+   "text": "Develop routes, rentals and guided rides.",
+   "text_hr": "Razvij rute, najam i vođene vožnje."
+  },
+  {
+   "num": 30,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Climbing walls & adventure park",
+   "title_hr": "Stijene za penjanje i avanturistički park",
+   "text": "Indoor and outdoor climbing for kids and adults.",
+   "text_hr": "Penjanje u zatvorenom i na otvorenom za djecu i odrasle."
+  },
+  {
+   "num": 31,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Year-round kids academy",
+   "title_hr": "Cjelogodišnja dječja akademija",
+   "text": "Sport, play and learning for children in every season.",
+   "text_hr": "Sport, igra i učenje za djecu u svako godišnje doba."
+  },
+  {
+   "num": 32,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Winter European sports-club training camps (Oct–Apr)",
+   "title_hr": "Zimski kampovi europskih sportskih klubova (lis–tra)",
+   "text": "Host Central and Northern European swim, water polo and triathlon teams for off-season winter camps.",
+   "text_hr": "Udomaći plivačke, vaterpolske i triatlonske ekipe iz srednje i sjeverne Europe na zimskim pripremama.",
+   "flagship": true
+  },
+  {
+   "num": 33,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Freediving & underwater photography",
+   "title_hr": "Ronjenje na dah i podvodna fotografija",
+   "text": "Courses and photo workshops in clear Adriatic waters.",
+   "text_hr": "Tečajevi i foto-radionice u bistrim vodama Jadrana."
+  },
+  {
+   "num": 34,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Indoor winter sports pool (Grad Krk PPP)",
+   "title_hr": "Zatvoreni zimski sportski bazen (JPP s Gradom Krkom)",
+   "text": "A heated indoor pool for winter swimming, swimming clubs, water polo and synchronized swimming — a 365-day sports anchor.",
+   "text_hr": "Grijani zatvoreni bazen za zimsko plivanje, plivačke klubove, vaterpolo i sinkronizirano plivanje — sportsko sidro za svih 365 dana.",
+   "flagship": true
+  },
+  {
+   "num": 35,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Adaptive & inclusive sports",
+   "title_hr": "Prilagođeni i inkluzivni sportovi",
+   "text": "Sport programmes accessible to people with disabilities.",
+   "text_hr": "Sportski programi dostupni osobama s invaliditetom."
+  },
+  {
+   "num": 36,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Senior active-ageing programmes",
+   "title_hr": "Programi aktivnog starenja",
+   "text": "Gentle movement and social activities for older guests.",
+   "text_hr": "Lagano kretanje i društvene aktivnosti za starije goste."
+  },
+  {
+   "num": 37,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Hydrotherapy, saltwater rehab & recovery wing",
+   "title_hr": "Krilo za hidroterapiju, rehabilitaciju u morskoj vodi i oporavak",
+   "text": "Cold plunge, sauna, heated recovery pool and sports physio for visiting athletes and local residents.",
+   "text_hr": "Hladno uranjanje, sauna, grijani bazen za oporavak i sportska fizioterapija za sportaše i lokalne stanovnike.",
+   "flagship": true
+  },
+  {
+   "num": 38,
+   "category": "Sports & Wellness",
+   "category_hr": "Sport i wellness",
+   "title": "Krk Triathlon Club & swim-bike-run transition hub",
+   "title_hr": "Triatlonski klub Krk i prijelazna zona plivanje-bicikl-trčanje",
+   "text": "Open-water and indoor swim-to-bike-to-run base with secure bike lockers, e-bike charging, repair bay and mapped island loops.",
+   "text_hr": "Baza za prijelaz s plivanja na bicikl i trčanje, s morem i bazenom, sigurnim ormarićima za bicikle, punjenjem e-bicikala, servisom i označenim otočnim rutama.",
+   "flagship": true
+  },
+  {
+   "num": 39,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "IT hub coworking space",
+   "title_hr": "Coworking prostor IT centra",
+   "text": "Desks and meeting rooms for developers and founders.",
+   "text_hr": "Radna mjesta i sobe za sastanke za developere i osnivače."
+  },
+  {
+   "num": 40,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "AI lab for builders",
+   "title_hr": "AI laboratorij za graditelje",
+   "text": "Experiment with AI tools for sport, tourism and education.",
+   "text_hr": "Eksperimentiraj s AI alatima za sport, turizam i obrazovanje."
+  },
+  {
+   "num": 41,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Hackathons at Lunta",
+   "title_hr": "Hackathoni na Lunti",
+   "text": "Weekend builds with teams from across the region.",
+   "text_hr": "Vikend-projekti s timovima iz cijele regije."
+  },
+  {
+   "num": 42,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Coding school for kids & adults",
+   "title_hr": "Škola programiranja za djecu i odrasle",
+   "text": "Learn to code from first steps to advanced projects.",
+   "text_hr": "Nauči programirati od prvih koraka do naprednih projekata."
+  },
+  {
+   "num": 43,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Robotics & electronics workshops",
+   "title_hr": "Radionice robotike i elektronike",
+   "text": "Build robots, circuits and smart devices.",
+   "text_hr": "Gradi robote, strujne krugove i pametne uređaje."
+  },
+  {
+   "num": 44,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Refurbished tech learning lab",
+   "title_hr": "Laboratorij za učenje s obnovljenom tehnikom",
+   "text": "Give used computers a second life in classrooms.",
+   "text_hr": "Daj rabljenim računalima drugi život u učionicama."
+  },
+  {
+   "num": 45,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Startup residency programme",
+   "title_hr": "Program rezidencije za startupove",
+   "text": "Founders spend a season building by the sea.",
+   "text_hr": "Osnivači provode sezonu gradeći uz more."
+  },
+  {
+   "num": 46,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Diaspora tech mentor network",
+   "title_hr": "Mreža tech mentora iz dijaspore",
+   "text": "Engineers abroad mentor young talent on Krk.",
+   "text_hr": "Inženjeri iz inozemstva mentoriraju mlade talente na Krku."
+  },
+  {
+   "num": 47,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Esports & game development studio",
+   "title_hr": "Esports i studio za razvoj igara",
+   "text": "Create games and host friendly tournaments.",
+   "text_hr": "Stvaraj igre i organiziraj prijateljske turnire."
+  },
+  {
+   "num": 48,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Drone & aerial imaging",
+   "title_hr": "Dronovi i zračno snimanje",
+   "text": "Map the coast and teach responsible drone flying.",
+   "text_hr": "Snimaj obalu i podučavaj odgovorno letenje dronom."
+  },
+  {
+   "num": 49,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Smart tourism app",
+   "title_hr": "Aplikacija za pametni turizam",
+   "text": "Guide visitors to activities, trails and events.",
+   "text_hr": "Vodi posjetitelje do aktivnosti, staza i događaja."
+  },
+  {
+   "num": 50,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Multilingual AI concierge partners",
+   "title_hr": "Partneri za višejezičnog AI conciergea",
+   "text": "Improve guest and investor support in many languages.",
+   "text_hr": "Unaprijedi podršku gostima i investitorima na mnogim jezicima."
+  },
+  {
+   "num": 51,
+   "category": "IT & AI Hub",
+   "category_hr": "IT i AI centar",
+   "title": "Cybersecurity training",
+   "title_hr": "Edukacija o kibernetičkoj sigurnosti",
+   "text": "Teach safe digital habits to families and businesses.",
+   "text_hr": "Podučavaj sigurne digitalne navike obitelji i tvrtke."
+  },
+  {
+   "num": 52,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Dark-sky stargazing deck",
+   "title_hr": "Paluba za promatranje zvijezda pod tamnim nebom",
+   "text": "An open deck for evening sky watching.",
+   "text_hr": "Otvorena paluba za večernje promatranje neba."
+  },
+  {
+   "num": 53,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Public observatory",
+   "title_hr": "Javna zvjezdarnica",
+   "text": "Telescopes for visitors, schools and families.",
+   "text_hr": "Teleskopi za posjetitelje, škole i obitelji."
+  },
+  {
+   "num": 54,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Astronomy club partnership",
+   "title_hr": "Partnerstvo s astronomskim društvom",
+   "text": "Local astronomers lead observation nights.",
+   "text_hr": "Lokalni astronomi vode noći promatranja."
+  },
+  {
+   "num": 55,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Astrophotography workshops",
+   "title_hr": "Radionice astrofotografije",
+   "text": "Capture the Milky Way over the Adriatic.",
+   "text_hr": "Snimi Mliječnu stazu iznad Jadrana."
+  },
+  {
+   "num": 56,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Meteor shower nights",
+   "title_hr": "Noći meteorskih rojeva",
+   "text": "Summer sky events for families and campers.",
+   "text_hr": "Ljetni događaji pod nebom za obitelji i kampiste."
+  },
+  {
+   "num": 57,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Open-science lab",
+   "title_hr": "Laboratorij otvorene znanosti",
+   "text": "Shared instruments and open data for curious minds.",
+   "text_hr": "Zajednički instrumenti i otvoreni podaci za znatiželjne."
+  },
+  {
+   "num": 58,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Marine biology research station",
+   "title_hr": "Istraživačka postaja za morsku biologiju",
+   "text": "Study Adriatic habitats with divers and students.",
+   "text_hr": "Proučavaj jadranska staništa s roniocima i studentima."
+  },
+  {
+   "num": 59,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Citizen-science reef watch",
+   "title_hr": "Građanska znanost: praćenje grebena",
+   "text": "Snorkellers log species sightings.",
+   "text_hr": "Ronioci na dah bilježe viđene vrste."
+  },
+  {
+   "num": 60,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Environmental monitoring",
+   "title_hr": "Praćenje okoliša",
+   "text": "Track water quality, weather and biodiversity.",
+   "text_hr": "Prati kvalitetu vode, vrijeme i bioraznolikost."
+  },
+  {
+   "num": 61,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Weather & climate station",
+   "title_hr": "Meteorološka i klimatska postaja",
+   "text": "Local data for research and education.",
+   "text_hr": "Lokalni podaci za istraživanje i obrazovanje."
+  },
+  {
+   "num": 62,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Sports science performance lab",
+   "title_hr": "Laboratorij sportske znanosti",
+   "text": "Measure fitness, movement and recovery.",
+   "text_hr": "Mjeri kondiciju, kretanje i oporavak."
+  },
+  {
+   "num": 63,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "University research partnerships",
+   "title_hr": "Partnerstva sveučilišnih istraživanja",
+   "text": "Host field courses and student projects.",
+   "text_hr": "Udomaći terensku nastavu i studentske projekte."
+  },
+  {
+   "num": 64,
+   "category": "Science & Stargazing",
+   "category_hr": "Znanost i promatranje zvijezda",
+   "title": "Science festival by the sea",
+   "title_hr": "Festival znanosti uz more",
+   "text": "Talks, demos and experiments for everyone.",
+   "text_hr": "Predavanja, demonstracije i pokusi za sve."
+  },
+  {
+   "num": 65,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "School trip programmes",
+   "title_hr": "Programi školskih izleta",
+   "text": "Day and multi-day learning trips for schools.",
+   "text_hr": "Jednodnevni i višednevni edukativni izleti za škole."
+  },
+  {
+   "num": 66,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "STEM summer & winter camps",
+   "title_hr": "STEM ljetni i zimski kampovi",
+   "text": "Science camps in every season.",
+   "text_hr": "Znanstveni kampovi u svako godišnje doba."
+  },
+  {
+   "num": 67,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Diaspora youth exchange",
+   "title_hr": "Razmjena mladih iz dijaspore",
+   "text": "Young people from the diaspora reconnect with their roots.",
+   "text_hr": "Mladi iz dijaspore ponovno se povezuju sa svojim korijenima."
+  },
+  {
+   "num": 68,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Language school: BCMS & English",
+   "title_hr": "Škola jezika: BCMS i engleski",
+   "text": "Learn the languages of the region and the world.",
+   "text_hr": "Uči jezike regije i svijeta."
+  },
+  {
+   "num": 69,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Youth learn-to-swim & Adriatic marine safety academy",
+   "title_hr": "Akademija plivanja za mlade i sigurnosti na Jadranu",
+   "text": "Subsidized school swim and lifeguard programmes for Krk island children.",
+   "text_hr": "Subvencionirani školski programi plivanja i spašavanja za djecu otoka Krka.",
+   "flagship": true
+  },
+  {
+   "num": 70,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Junior astronomer programme",
+   "title_hr": "Program mladih astronoma",
+   "text": "Kids earn badges for sky observations.",
+   "text_hr": "Djeca osvajaju značke za promatranje neba."
+  },
+  {
+   "num": 71,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Scholarships for local students",
+   "title_hr": "Stipendije za lokalne studente",
+   "text": "Support talented young people from Krk and the region.",
+   "text_hr": "Podrži talentirane mlade s Krka i iz regije."
+  },
+  {
+   "num": 72,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Teacher training workshops",
+   "title_hr": "Radionice za usavršavanje nastavnika",
+   "text": "Help teachers bring science outdoors.",
+   "text_hr": "Pomogni nastavnicima iznijeti znanost na otvoreno."
+  },
+  {
+   "num": 73,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Adult lifelong-learning courses",
+   "title_hr": "Tečajevi cjeloživotnog učenja za odrasle",
+   "text": "New skills at any age.",
+   "text_hr": "Nove vještine u bilo kojoj dobi."
+  },
+  {
+   "num": 74,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Kids library & reading corner",
+   "title_hr": "Dječja knjižnica i kutak za čitanje",
+   "text": "Books, stories and quiet discovery.",
+   "text_hr": "Knjige, priče i tiho otkrivanje."
+  },
+  {
+   "num": 75,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Maker space",
+   "title_hr": "Maker prostor",
+   "text": "Tools for building, crafting and inventing.",
+   "text_hr": "Alati za gradnju, izradu i izume."
+  },
+  {
+   "num": 76,
+   "category": "Youth & Education",
+   "category_hr": "Mladi i obrazovanje",
+   "title": "Youth entrepreneurship academy",
+   "title_hr": "Akademija poduzetništva za mlade",
+   "text": "Young founders learn to build real projects.",
+   "text_hr": "Mladi osnivači uče graditi stvarne projekte."
+  },
+  {
+   "num": 77,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Music & sunset sessions",
+   "title_hr": "Glazba i zalasci sunca",
+   "text": "Live music on the café terrace.",
+   "text_hr": "Glazba uživo na terasi kafića."
+  },
+  {
+   "num": 78,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Regional film screenings",
+   "title_hr": "Projekcije regionalnih filmova",
+   "text": "Open-air cinema with films from across the region.",
+   "text_hr": "Kino na otvorenom s filmovima iz cijele regije."
+  },
+  {
+   "num": 79,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Food & heritage festivals",
+   "title_hr": "Festival hrane i baštine",
+   "text": "Celebrate island and regional cuisine.",
+   "text_hr": "Proslavi otočnu i regionalnu kuhinju."
+  },
+  {
+   "num": 80,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Frankopan heritage walks",
+   "title_hr": "Šetnje frankopanskom baštinom",
+   "text": "Connect Krk old town history with Lunta.",
+   "text_hr": "Poveži povijest stare jezgre Krka s Luntom."
+  },
+  {
+   "num": 81,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Artists in residence",
+   "title_hr": "Umjetnici u rezidenciji",
+   "text": "Creators stay, work and exhibit at Lunta.",
+   "text_hr": "Umjetnici borave, rade i izlažu na Lunti."
+  },
+  {
+   "num": 82,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Heart Photo Portal campaigns",
+   "title_hr": "Kampanje Foto portala Srce",
+   "text": "Share the “I ♥ Krk · Lunta” moment.",
+   "text_hr": "Podijeli trenutak „Ja ♥ Krk · Lunta”."
+  },
+  {
+   "num": 83,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Diaspora homecoming festival",
+   "title_hr": "Festival povratka dijaspore",
+   "text": "A yearly gathering of people coming home.",
+   "text_hr": "Godišnji susret ljudi koji se vraćaju kući."
+  },
+  {
+   "num": 84,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Web3 & innovation meetup",
+   "title_hr": "Web3 i inovacijski meetup",
+   "text": "Conversations between builders and investors.",
+   "text_hr": "Razgovori graditelja i investitora."
+  },
+  {
+   "num": 85,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Sports tournaments",
+   "title_hr": "Sportski turniri",
+   "text": "Friendly competitions across the region.",
+   "text_hr": "Prijateljska natjecanja iz cijele regije."
+  },
+  {
+   "num": 86,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Podcast & creator studio",
+   "title_hr": "Podcast i studio za kreatore",
+   "text": "Record stories of unity, sport and science.",
+   "text_hr": "Snimaj priče o jedinstvu, sportu i znanosti."
+  },
+  {
+   "num": 87,
+   "category": "Culture & Events",
+   "category_hr": "Kultura i događanja",
+   "title": "Peace & happiness talks",
+   "title_hr": "Razgovori o miru i sreći",
+   "text": "Open conversations about building together.",
+   "text_hr": "Otvoreni razgovori o zajedničkoj izgradnji."
+  },
+  {
+   "num": 88,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Bratstvo i Jedinstvo community council",
+   "title_hr": "Savjet zajednice Bratstvo i jedinstvo",
+   "text": "A council where every community has a voice.",
+   "text_hr": "Savjet u kojem svaka zajednica ima glas."
+  },
+  {
+   "num": 89,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Diaspora business clubs",
+   "title_hr": "Poslovni klubovi dijaspore",
+   "text": "Connect clubs in Germany, Austria, Switzerland and beyond.",
+   "text_hr": "Poveži klubove u Njemačkoj, Austriji, Švicarskoj i šire."
+  },
+  {
+   "num": 90,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Volunteer & mentor programmes",
+   "title_hr": "Volonterski i mentorski programi",
+   "text": "Give time and knowledge to children and youth.",
+   "text_hr": "Daruj vrijeme i znanje djeci i mladima."
+  },
+  {
+   "num": 91,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Community ambassadors abroad",
+   "title_hr": "Ambasadori zajednice u inozemstvu",
+   "text": "Share the Lunta vision in your city.",
+   "text_hr": "Podijeli viziju Lunte u svom gradu."
+  },
+  {
+   "num": 92,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Family roots visits",
+   "title_hr": "Obiteljski posjeti korijenima",
+   "text": "Bring your family to discover Krk.",
+   "text_hr": "Dovedi svoju obitelj da otkrije Krk."
+  },
+  {
+   "num": 93,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Local producer partnerships",
+   "title_hr": "Partnerstva s lokalnim proizvođačima",
+   "text": "Support Krk farmers, fishers and makers.",
+   "text_hr": "Podrži krčke poljoprivrednike, ribare i obrtnike."
+  },
+  {
+   "num": 94,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Charity & solidarity events",
+   "title_hr": "Humanitarni i solidarni događaji",
+   "text": "Raise support for children and families in need.",
+   "text_hr": "Prikupi podršku za djecu i obitelji kojima je potrebna."
+  },
+  {
+   "num": 95,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Cross-border youth sports leagues",
+   "title_hr": "Prekogranične sportske lige mladih",
+   "text": "Teams from every ex-Yugoslav country play together.",
+   "text_hr": "Ekipe iz svih zemalja bivše Jugoslavije igraju zajedno."
+  },
+  {
+   "num": 96,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Cultural associations & folklore",
+   "title_hr": "Kulturna društva i folklor",
+   "text": "Keep traditions alive for the next generation.",
+   "text_hr": "Očuvaj tradiciju za sljedeću generaciju."
+  },
+  {
+   "num": 97,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Women founders network",
+   "title_hr": "Mreža žena osnivačica",
+   "text": "Support women building businesses and communities.",
+   "text_hr": "Podrži žene koje grade tvrtke i zajednice."
+  },
+  {
+   "num": 98,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Returnee entrepreneur support",
+   "title_hr": "Podrška poduzetnicima povratnicima",
+   "text": "Help people who come back to start something new.",
+   "text_hr": "Pomogni onima koji se vraćaju pokrenuti nešto novo."
+  },
+  {
+   "num": 99,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Sponsor a child's season",
+   "title_hr": "Sponzoriraj djetetovu sezonu",
+   "text": "Fund a season of sport and learning for a child.",
+   "text_hr": "Financiraj sezonu sporta i učenja za dijete."
+  },
+  {
+   "num": 100,
+   "category": "Diaspora Community",
+   "category_hr": "Zajednica dijaspore",
+   "title": "Peace garden & unity monument",
+   "title_hr": "Vrt mira i spomenik jedinstvu",
+   "text": "A place to remember that together we build more.",
+   "text_hr": "Mjesto koje podsjeća da zajedno gradimo više."
+  }
+ ]
+}

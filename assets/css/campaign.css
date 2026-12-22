@@ -1,0 +1,59 @@
+/* Bella Lunta Krk — Bratstvo i Jedinstvo / Wonderland / 100 Ways */
+.cp-hero{position:relative;min-height:70svh;display:flex;align-items:flex-end;color:#fff;padding:150px 0 70px;overflow:hidden;background:#061a2b}
+.cp-hero .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.55}
+.cp-hero.stars::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 40% 70%,#fff,transparent),radial-gradient(1.5px 1.5px at 60% 20%,#fff,transparent),radial-gradient(1px 1px at 80% 50%,#fff,transparent),radial-gradient(2px 2px at 10% 80%,#ffe9b0,transparent),radial-gradient(1px 1px at 90% 15%,#fff,transparent),radial-gradient(1.5px 1.5px at 30% 10%,#fff,transparent),radial-gradient(1px 1px at 70% 85%,#fff,transparent),radial-gradient(1px 1px at 50% 45%,#fff,transparent),radial-gradient(1.5px 1.5px at 15% 55%,#fff,transparent),radial-gradient(1px 1px at 85% 75%,#fff,transparent),radial-gradient(2px 2px at 55% 65%,#cfe8ff,transparent);background-size:600px 600px;opacity:.9}
+.cp-hero.night{background:radial-gradient(ellipse at 50% 120%,#123a5a 0%,#061a2b 55%,#020a14 100%)}
+.cp-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,30,.55),rgba(4,18,30,.15) 45%,rgba(4,18,30,.88))}
+.cp-hero .wrap{position:relative;z-index:2}
+.cp-hero p{max-width:760px;font-size:1.2rem;color:rgba(255,255,255,.92)}
+.cp-hero h1 em{color:var(--gold-l,#f1d28a);font-style:italic}
+.cp-quote{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.25;text-align:center;max-width:900px;margin:0 auto;color:var(--sea,#0b4f5c)}
+.cp-quote small{display:block;font-family:var(--sans);font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:16px}
+.cp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cp-grid.four{grid-template-columns:repeat(4,1fr)}
+.cp-card{background:#fff;border-radius:18px;padding:24px;box-shadow:var(--shadow-s,0 6px 20px rgba(11,59,74,.1));display:flex;flex-direction:column;gap:8px}
+.cp-card .ic{font-size:2rem;line-height:1}
+.cp-card h3{font-size:1.4rem;margin:4px 0}
+.cp-card p{color:var(--muted,#5b6b72);margin:0}
+.cp-values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.cp-value{text-align:center;padding:26px 16px;border-radius:18px;background:linear-gradient(160deg,#fff,#f4ecdc);box-shadow:var(--shadow-s,0 6px 20px rgba(11,59,74,.1))}
+.cp-value b{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--sea,#0b4f5c)}
+.cp-value span{color:var(--muted,#5b6b72);font-size:.95rem}
+.cp-flags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.cp-flags span{background:#fff;border:1.5px solid rgba(11,59,74,.14);border-radius:999px;padding:8px 16px;font-weight:600;color:var(--sea,#0b4f5c)}
+.dark .cp-card{background:rgba(255,255,255,.06);color:#fff;box-shadow:none;border:1px solid rgba(255,255,255,.12)}
+.dark .cp-card p{color:rgba(255,255,255,.78)}
+.cp-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.cp-note{font-size:.9rem;color:var(--muted,#5b6b72);margin-top:14px}
+.cp-home{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cp-home a.cp-tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:340px;border-radius:22px;overflow:hidden;color:#fff;text-decoration:none;padding:26px;box-shadow:var(--shadow,0 18px 50px rgba(11,59,74,.14))}
+.cp-home a.cp-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cp-home a.cp-tile:hover img{transform:scale(1.05)}
+.cp-home a.cp-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,30,.05),rgba(4,18,30,.85))}
+.cp-home a.cp-tile>*:not(img){position:relative;z-index:2}
+.cp-home a.cp-tile h3{color:#fff;font-size:1.8rem}
+.cp-home a.cp-tile p{color:rgba(255,255,255,.88);margin:0 0 12px}
+.cp-home a.cp-tile .more{font-weight:600;color:var(--gold-l,#f1d28a)}
+.cp-home a.cp-tile.night{background:radial-gradient(ellipse at 50% 120%,#123a5a 0%,#061a2b 55%,#020a14 100%)}
+#ways-grid .idea .cat{margin-top:auto}
+.ways-tools{display:flex;flex-direction:column;align-items:center;gap:6px}
+.ways-count{font-weight:600;color:var(--sea,#0b4f5c)}
+.cp-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+.cp-step{background:#fff;border-radius:16px;padding:20px;box-shadow:var(--shadow-s,0 6px 20px rgba(11,59,74,.1));text-align:center}
+.cp-step b{display:block;font-family:var(--serif);font-size:2rem;color:var(--gold)}
+@media(max-width:980px){.cp-grid,.cp-grid.four,.cp-home{grid-template-columns:repeat(2,1fr)}.cp-values,.cp-steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.cp-grid,.cp-grid.four,.cp-home,.cp-values,.cp-steps{grid-template-columns:1fr}.cp-hero{padding:130px 0 50px}}
+/* raise structure */
+.cp-raise{border-radius:24px;padding:clamp(26px,4vw,48px);background:linear-gradient(150deg,#0b3b4a,#061a2b);color:#fff;box-shadow:var(--shadow,0 18px 50px rgba(11,59,74,.14))}
+.cp-raise h2{color:#fff}
+.cp-raise .lead{color:rgba(255,255,255,.85)}
+.cp-raise-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 18px}
+.cp-raise-num{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px;text-align:center}
+.cp-raise-num b{display:block;font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.4rem);line-height:1;color:var(--gold-l,#f1d28a)}
+.cp-raise-num.open b{color:#8fe3c0}
+.cp-raise-num span{display:block;margin-top:8px;color:rgba(255,255,255,.85)}
+.cp-bar{position:relative;height:22px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden}
+.cp-bar i{display:block;height:100%;width:30%;background:linear-gradient(90deg,var(--gold-l,#f1d28a),var(--gold,#c9a24a))}
+.cp-bar-legend{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.92rem;margin-top:10px;color:rgba(255,255,255,.85)}
+.cp-bar-legend .o{color:#8fe3c0}
+@media(max-width:700px){.cp-raise-nums{grid-template-columns:1fr}}
