@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Education, Science, Research &amp; Stargazing Wonderland | Bella Lunta Krk</title>
+  <title>Stargazing &amp; Science Wonderland · Forest Sky-Dome, Underwater World &amp; 100 Open-Science Applications | Bella Lunta Krk</title>
   <meta name="description" content="Bella Lunta Krk as an education, science, research and stargazing wonderland: observatory, dark-sky deck, open-science labs, robotics, coding and marine research for children and adults.">
   <meta property="og:title" content="Education, Science, Research &amp; Stargazing Wonderland | Bella Lunta Krk">
   <meta property="og:description" content="Bella Lunta Krk as an education, science, research and stargazing wonderland: observatory, dark-sky deck, open-science labs, robotics, coding and marine research for children and adults.">
-  <meta property="og:image" content="assets/renders/01-lunta-masterplan.png">
+  <meta property="og:image" content="https://bellaluntakrk.com/assets/wonderland/hero-forest-skydome.jpg">
   <meta name="theme-color" content="#0b3b4a">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,9 +28,11 @@
 </style>
   <link rel="stylesheet" href="assets/bella-ai-agent.css">
   <link rel="stylesheet" href="assets/css/campaign.css">
+  <link rel="preload" as="image" href="assets/wonderland/hero-forest-skydome.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/wonderland/wonderland.css">
   <link rel="canonical" href="https://bellaluntakrk.com/wonderland.html">
 </head>
-<body>
+<body class="wl">
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="index.html" aria-label="Bella Lunta Krk home"><img src="assets/img/favicon.svg" alt=""><span>Bella Lunta<small>Krk · Lunta</small></span></a>
@@ -53,49 +55,107 @@
     </div>
   </header>
 
-  <section class="cp-hero night stars">
+  <section class="wl-hero">
+    <picture><source srcset="assets/wonderland/hero-forest-skydome-960.webp 960w, assets/wonderland/hero-forest-skydome.webp 1280w" sizes="(max-width:680px) 100vw, 60vw" type="image/webp"><img src="assets/wonderland/hero-forest-skydome.jpg" alt="Forest sky-dome on Krk projecting a starfield from around the world" data-hr-alt="Šumska kupola neba na Krku koja projicira zvjezdano nebo iz cijelog svijeta" fetchpriority="high"></picture>
+    <canvas class="wl-hero-stars" id="wl-hero-stars" aria-hidden="true"></canvas>
     <div class="wrap">
-      <span class="eyebrow" style="color:var(--gold-l)" data-hr="Obrazovanje · Znanost · Istraživanje · Zvijezde">Education · Science · Research · Stars</span>
-      <h1 data-hr="Zemlja čuda obrazovanja, znanosti, istraživanja i <em>promatranja zvijezda</em>">An education, science, research &amp; <em>stargazing wonderland</em></h1>
-      <p data-hr="Bella Lunta Krk raste u mjesto gdje se sport i rekreacija susreću sa znanošću: zvjezdarnice i paluba za promatranje zvijezda, laboratoriji otvorene znanosti, robotika, programiranje i morska istraživanja — za djecu i odrasle, cijele godine.">Bella Lunta Krk grows into a place where sport and recreation meet science: observatories and a stargazing deck, open-science labs, robotics, coding and marine research — for children and adults, all year round.</p>
+      <span class="wl-eyebrow" data-hr="Šumska kupola neba · Podvodni svijet · Otvorena znanost">Forest Sky-Dome · Underwater World · Open Science</span>
+      <h1 data-hr="Zvijezde sa <em>svih strana svijeta</em>, projicirane u šumi Lunte">Stars from <em>all sides of the world</em>, projected in the Lunta forest</h1>
+      <p data-hr="Zemlja čuda promatranja zvijezda i znanosti na Lunti: projektor u šumi koji prikazuje nebo uživo iz zvjezdarnica diljem svijeta, astro-palube, podvodni svijet, hidroterapija i 100 primjena otvorene znanosti za centar zdravlja, wellnessa i istraživanja Lunta.">The Lunta stargazing &amp; science wonderland: a projector in the forest showing skies from observatories around the world, astro-gazing decks, an underwater world, hydrotherapy and 100 open-science applications for the Lunta health, wellness and research hub.</p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#inquiry" data-hr="Podrži ili surađuj">Support or cooperate</a>
-        <a class="btn btn-ghost" href="100-ways.html" data-hr="100 načina suradnje">100 ways to co-build</a>
+        <a class="btn btn-gold" href="#skydome" data-hr="Uđi u kupolu neba">Enter the sky-dome</a>
+        <a class="btn btn-ghost" href="#applications" data-hr="100 primjena otvorene znanosti">100 open-science applications</a>
         <a class="btn btn-gold bl-call-btn" href="tel:+38551898148">☎ +385 51 898 148</a>
       </div>
+      <div class="wl-chips">
+        <a href="#skydome" data-hr="🌍 6 svjetskih neba">🌍 6 world skies</a>
+        <a href="#astro" data-hr="🔭 Astro-palube">🔭 Astro-gazing decks</a>
+        <a href="#underwater" data-hr="🌊 Podvodni svijet">🌊 Underwater world</a>
+        <a href="#wellness" data-hr="♨ Hidroterapija i wellness">♨ Hydrotherapy &amp; wellness</a>
+        <a href="#applications" data-hr="✦ 100 primjena">✦ 100 applications</a>
+      </div>
+      <p class="wl-concept" data-hr="Konceptne vizualizacije — ne prikazuju izgrađeno stanje.">Concept visualisations — they do not depict built conditions.</p>
     </div>
   </section>
 
-  <section>
+  <section class="wl-dark" id="skydome" style="padding:90px 0">
     <div class="wrap">
-      <div class="center reveal" style="margin-bottom:34px">
-        <span class="eyebrow" data-hr="Učiti pod zvijezdama">Learning under the stars</span>
-        <h2 data-hr="Velik raspon aktivnosti za učenje, istraživanje i obrazovanje">A huge range of activities for learning, research and education</h2>
-        <p data-hr="Konceptna vizija — programi i sadržaji razvijat će se s partnerima, edukatorima i istraživačima.">Concept vision — programmes and facilities to be developed with partners, educators and researchers.</p>
+      <div class="wl-center reveal">
+        <span class="wl-eyebrow" data-hr="Interaktivni projektor · 360°">Interactive projector · 360°</span>
+        <h2 class="wl-h" data-hr="Projektor u šumi: pogled na zvijezde <em>sa svih strana svijeta</em>">The forest projector: a view of the stars <em>from all sides of the world</em></h2>
+        <p class="wl-sub" data-hr="Odaberi nebo i šumska kupola neba prebacuje projekciju između šest stvarnih neba — s Jadrana, iz pustinje Atacama, s Mauna Kee, iz Namibije, s Madagaskara i s Arktika.">Choose a sky and the forest sky-dome shifts its projection between six real skies — from the Adriatic, the Atacama Desert, Mauna Kea, Namibia, Madagascar and the Arctic.</p>
       </div>
-      <div class="cp-grid">
-        <div class="cp-card reveal"><span class="ic">🔭</span><h3 data-hr="Paluba za promatranje zvijezda">Dark-sky stargazing deck</h3><p data-hr="Otvorena paluba uz more za večernje promatranje neba, meteorske rojeve i obiteljske astronomske večeri.">An open deck by the sea for evening sky watching, meteor showers and family astronomy nights.</p></div>
-        <div class="cp-card reveal"><span class="ic">🌌</span><h3 data-hr="Javna zvjezdarnica">Public observatory</h3><p data-hr="Teleskopi za posjetitelje, škole i društva, uz vodstvo lokalnih astronoma.">Telescopes for visitors, schools and clubs, guided by local astronomers.</p></div>
-        <div class="cp-card reveal"><span class="ic">🧪</span><h3 data-hr="Laboratoriji otvorene znanosti i istraživanja">Open-science &amp; research labs</h3><p data-hr="Zajednički instrumenti, otvoreni podaci i pokusi za znatiželjnu djecu, odrasle i istraživače.">Shared instruments, open data and experiments for curious children, adults and researchers.</p></div>
-        <div class="cp-card reveal"><span class="ic">🤖</span><h3 data-hr="Robotika, elektronika i programiranje">Robotics, electronics &amp; coding</h3><p data-hr="Praktične radionice i IT centar gdje djeca i odrasli grade robote, strujne krugove i softver.">Hands-on workshops and an IT hub where kids and adults build robots, circuits and software.</p></div>
-        <div class="cp-card reveal"><span class="ic">🐠</span><h3 data-hr="Morska i ekološka istraživanja">Marine &amp; environmental research</h3><p data-hr="Ronioci, ronioci na dah i studenti proučavaju jadranska staništa, kvalitetu vode i bioraznolikost.">Divers, snorkellers and students study Adriatic habitats, water quality and biodiversity.</p></div>
-        <div class="cp-card reveal"><span class="ic">🏃</span><h3 data-hr="Sportska znanost">Sports science</h3><p data-hr="Mjeri kretanje, kondiciju i oporavak i uči kako tijelo funkcionira.">Measure movement, fitness and recovery, and learn how the body performs.</p></div>
-        <div class="cp-card reveal"><span class="ic">🎨</span><h3 data-hr="Kreativno učenje">Creative learning</h3><p data-hr="Maker prostor, umjetnost, glazba i pripovijedanje za sve uzraste.">Maker space, art, music and storytelling for every age.</p></div>
-        <div class="cp-card reveal"><span class="ic">🎓</span><h3 data-hr="Cjeloživotno učenje za sve uzraste">Lifelong learning for all ages</h3><p data-hr="Školski izleti, STEM kampovi, tečajevi za odrasle i razmjene mladih iz dijaspore.">School trips, STEM camps, adult courses and diaspora youth exchanges.</p></div>
-        <div class="cp-card reveal"><span class="ic">⚽</span><h3 data-hr="Sportski, rekreacijski i IT centar">Sports, recreation &amp; IT hub</h3><p data-hr="Ronjenje, padel, biciklizam i dječja igra povezani s prostorima za učenje i istraživanje.">Diving, padel, cycling and kids play connected with learning and research spaces.</p></div>
+      <div class="wl-dome reveal">
+        <div class="wl-stage">
+          <canvas id="wl-dome" role="img" aria-label="Animated forest sky-dome star projection"></canvas>
+          <div class="wl-stage-top"><span class="wl-badge"><span class="wl-live"></span><span data-hr="PROJEKCIJA">PROJECTION</span> · <b id="wl-dome-sky">Krk Adriatic</b></span><span class="wl-badge" data-hr="360° ŠUMSKA KUPOLA">360° FOREST DOME</span></div>
+          <div class="wl-stage-bottom">
+            <div class="wl-readout"><b id="wl-ro-name">Krk Adriatic</b><span id="wl-ro-coord">45.0°N, 14.6°E</span></div>
+            <button type="button" class="wl-toggle" id="wl-lines" aria-pressed="false">Show constellation lines</button>
+          </div>
+        </div>
+        <div class="wl-panel" id="wl-skies" role="group" aria-label="Choose a sky"></div>
+      </div>
+      <p class="wl-hint" style="text-align:center;margin-top:14px" data-hr="Savjet: klikni na kupolu za sljedeće nebo · pomakni pokazivač za paralaksu · umjetnička simulacija za konceptnu prezentaciju.">Tip: click the dome for the next sky · move the pointer for parallax · artistic simulation for concept presentation.</p>
+    </div>
+  </section>
+
+  <section class="wl-dark" id="astro" style="padding:40px 0 90px">
+    <div class="wrap">
+      <div class="wl-center reveal">
+        <span class="wl-eyebrow" data-hr="Astro-promatranje, istraživanje i događanja">Astro-gazing, research &amp; events</span>
+        <h2 class="wl-h" data-hr="Od šumske kupole do <em>zvijezda nad morem</em>">From the forest dome to the <em>stars above the sea</em></h2>
+      </div>
+      <div class="wl-gal">
+        <figure class="wl-fig wide reveal"><picture><source srcset="assets/wonderland/astro-observatory-deck-960.webp 960w, assets/wonderland/astro-observatory-deck.webp 1280w" sizes="(max-width:680px) 100vw, 60vw" type="image/webp"><img src="assets/wonderland/astro-observatory-deck.jpg" alt="Cliffside astro-gazing terrace with robotic telescopes" data-hr-alt="Astro-terasa na litici s robotskim teleskopima" loading="lazy" decoding="async"></picture><figcaption><span class="n" data-hr="Astro-promatranje">Astro-gazing</span><h3 data-hr="Astro-paluba na jadranskoj litici">Adriatic cliffside astro-deck</h3><p data-hr="Drvo i staklo, robotski teleskopi, grijane kamene ležaljke i Mliječna staza koja se zrcali u moru.">Timber and glass, robotic telescopes, heated stone loungers and the Milky Way mirrored in the sea.</p></figcaption></figure>
+        <figure class="wl-fig reveal"><picture><source srcset="assets/wonderland/star-projection-forest-path-960.webp 960w, assets/wonderland/star-projection-forest-path.webp 1280w" sizes="(max-width:680px) 100vw, 60vw" type="image/webp"><img src="assets/wonderland/star-projection-forest-path.jpg" alt="Lantern-lit forest path with projected constellations" data-hr-alt="Šumska staza s lanternama i projiciranim zviježđima" loading="lazy" decoding="async"></picture><figcaption><span class="n" data-hr="Svjetlosna umjetnost">Light art</span><h3 data-hr="Šumske staze zviježđa">Forest constellation paths</h3><p data-hr="Projicirana zviježđa na borovima i tlu vode goste do kupole.">Projected constellations on pines and ground guide guests to the dome.</p></figcaption></figure>
+        <figure class="wl-fig reveal"><picture><source srcset="assets/wonderland/open-science-research-hub-960.webp 960w, assets/wonderland/open-science-research-hub.webp 1280w" sizes="(max-width:680px) 100vw, 60vw" type="image/webp"><img src="assets/wonderland/open-science-research-hub.jpg" alt="Open-science research pavilion with live sky wall" data-hr-alt="Paviljon otvorene znanosti sa zidom neba uživo" loading="lazy" decoding="async"></picture><figcaption><span class="n" data-hr="Otvorena znanost">Open science</span><h3 data-hr="Istraživački i IT centar">Research &amp; IT hub</h3><p data-hr="Zid neba uživo, telemetrija podvodnih robota i senzora, suradnički studio.">Live sky-feed wall, underwater ROV and sensor telemetry, collaborative studio.</p></figcaption></figure>
+        <figure class="wl-fig reveal" id="wellness"><picture><source srcset="assets/wonderland/hydrotherapy-wellness-pavilion-960.webp 960w, assets/wonderland/hydrotherapy-wellness-pavilion.webp 1280w" sizes="(max-width:680px) 100vw, 60vw" type="image/webp"><img src="assets/wonderland/hydrotherapy-wellness-pavilion.jpg" alt="Thermal seawater wellness pavilion under a glass ceiling open to the stars" data-hr-alt="Wellness paviljon s termalnom morskom vodom pod staklenim stropom otvorenim prema zvijezdama" loading="lazy" decoding="async"></picture><figcaption><span class="n" data-hr="Zdravlje i wellness">Health &amp; wellness</span><h3 data-hr="Paviljon hidroterapije">Hydrotherapy pavilion</h3><p data-hr="Cjelogodišnja termalna morska voda među obalnim borovima, pod zvijezdama.">Year-round thermal seawater among coastal pines, under the stars.</p></figcaption></figure>
+        <figure class="wl-fig wide reveal"><picture><source srcset="assets/wonderland/night-events-amphitheater-960.webp 960w, assets/wonderland/night-events-amphitheater.webp 1280w" sizes="(max-width:680px) 100vw, 60vw" type="image/webp"><img src="assets/wonderland/night-events-amphitheater.jpg" alt="Forest and sea-cliff amphitheater with symphony under projected constellations" data-hr-alt="Amfiteatar u šumi i na morskoj litici sa simfonijom pod projiciranim zviježđima" loading="lazy" decoding="async"></picture><figcaption><span class="n" data-hr="Večernja događanja">Evening events</span><h3 data-hr="Amfiteatar pod zviježđima svijeta">Amphitheater under the world's constellations</h3><p data-hr="Simfonije, znanstveni filmovi i retreati na otvorenom, uz more i šumu.">Open-air symphonies, science films and retreats, by the sea and forest.</p></figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section class="dark">
-    <div class="wrap split">
-      <div class="reveal">
-        <span class="eyebrow" style="color:var(--gold-l)" data-hr="Za djecu i odrasle">For children &amp; adults</span>
-        <h2 data-hr="Od ronilačkog mola do teleskopa">From the diving pier to the telescope</h2>
-        <p data-hr="Ujutro zaron ili kajak; poslijepodne robotika ili radionica morske biologije; navečer nebo nad Krkom. Jedan kampus, mnogo načina otkrivanja.">In the morning, a dive or a kayak trip; in the afternoon, robotics or a marine-biology workshop; at night, the sky over Krk. One campus, many ways to discover.</p>
-        <div class="cp-cta-row"><a class="btn btn-gold" href="bratstvo.html" data-hr="Bratstvo i jedinstvo — poziv kući">Bratstvo i Jedinstvo — call home</a></div>
+  <section class="wl-dark wl-under" id="underwater" style="padding:90px 0">
+    <div class="wrap">
+      <div class="wl-center reveal">
+        <span class="wl-eyebrow" style="color:#5fe3e0" data-hr="Podvodni svijet i noćna događanja">Underwater world &amp; night events</span>
+        <h2 class="wl-h" data-hr="Ispod površine: <em>bioluminiscentni Jadran</em>">Below the surface: the <em>bioluminescent Adriatic</em></h2>
+        <p class="wl-sub" data-hr="Podvodna zvjezdarnica, noćni greben, ronjenje na dah, zvučna i svjetlosna umjetnost, morska robotika, hidroterapija i koncerti pod zvijezdama.">Underwater observatory, night reef, freediving, acoustic and light art, marine robotics, hydrotherapy and concerts under the stars.</p>
       </div>
-      <figure class="reveal"><picture><source srcset="assets/renders/03-kids-year-round-hub.webp" type="image/webp"><img src="assets/renders/03-kids-year-round-hub.png" alt="Year-round kids hub concept" loading="lazy" decoding="async"></picture><figcaption data-hr="Koncept · cjelogodišnji dječji centar">Concept · year-round kids hub</figcaption></figure>
+      <div class="wl-tabs reveal" id="wl-tabs" role="tablist" aria-label="Underwater world and night events"></div>
+      <div class="wl-show reveal">
+        <div class="wl-show-img" id="wl-show-imgs"></div>
+        <div class="wl-show-body" id="wl-show-body"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wl-dark" id="applications" style="padding:90px 0">
+    <div class="wrap">
+      <div class="wl-center reveal">
+        <span class="wl-eyebrow" data-hr="Tehnologija otvorene znanosti">Open-science technology</span>
+        <h2 class="wl-h" data-hr="<em>100 primjena</em> za centar zdravlja, wellnessa i istraživanja Lunta"> <em>100 applications</em> for the Lunta health, wellness &amp; research hub</h2>
+        <p class="wl-sub" data-hr="Sto konkretnih načina na koje tehnologija otvorene znanosti može obogatiti Luntu — od projekcije svjetskih neba i morske robotike do hidroterapije, biometrije sna, čiste energije, AI-ja i STEM-a za mlade.">One hundred concrete ways open-science technology can enrich Lunta — from global sky projection and marine robotics to hydrotherapy, sleep biometrics, clean energy, AI and youth STEM.</p>
+      </div>
+      <div class="wl-tools">
+        <div class="wl-search"><input type="search" id="wl-search" aria-label="Search applications" placeholder="Search 100 applications…"></div>
+        <div class="wl-pills" id="wl-pills" role="group" aria-label="Filter by pillar"></div>
+        <div class="wl-count" id="wl-count" aria-live="polite"></div>
+      </div>
+      <div class="wl-apps" id="wl-apps"></div>
+      <div class="wl-more"><button type="button" class="btn btn-gold" id="wl-more" hidden>Show all</button></div>
+    </div>
+  </section>
+
+  <section class="wl-dark" style="padding:10px 0 90px">
+    <div class="wrap">
+      <div class="wl-links reveal">
+        <a href="investors.html"><b data-hr="Investitori">Investors</b><span data-hr="€10M cilj · €3M osigurano · €7M otvoreno">€10M target · €3M committed · €7M open</span></a>
+        <a href="pool-triathlon.html"><b data-hr="Bazen i triatlon">Pool &amp; Triathlon Hub</b><span data-hr="Cjelogodišnji sport i oporavak uz more">Year-round sport and recovery by the sea</span></a>
+        <a href="100-ways.html"><b data-hr="100 načina">100 Ways</b><span data-hr="100 načina suradnje i suizgradnje">100 ways to cooperate and co-build</span></a>
+        <a href="bratstvo.html"><b data-hr="Bratstvo i jedinstvo">Bratstvo i Jedinstvo</b><span data-hr="Poziv dijaspori da se vrati kući">A call for the diaspora to come home</span></a>
+      </div>
     </div>
   </section>
 
@@ -187,6 +247,7 @@
   <script src="assets/js/config.js"></script>
   <script src="assets/js/site.js"></script>
   <script src="assets/js/campaign.js"></script>
+  <script src="assets/wonderland/wonderland.js" defer></script>
   <script src="assets/bella-ai-agent.js" defer></script>
 </body>
 </html>
