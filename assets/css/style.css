@@ -276,3 +276,17 @@ textarea{min-height:120px;resize:vertical}
 .plans-grid .g-item{grid-column:auto;aspect-ratio:4/3;background:#fff;border:1px solid rgba(11,59,74,.08);box-shadow:var(--shadow-s)}
 .plans-grid .g-item picture img{object-fit:contain;background:#fff}
 @media (max-width:760px){.plans-grid{grid-template-columns:1fr}}
+
+/* ---- overflow hardening (investor inquiry + all grids) ---- */
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe,svg,canvas,picture{max-width:100%}
+.wrap{max-width:100%}
+.split>*,.steps>*,.coin-row>*,.calc>*,.inv-grid>*,.duo>*,.form-grid>*,.cards>*,.stats>*,.foot-grid>*,.real-heart-grid>*,.plans-grid>*,.field{min-width:0}
+.inv-grid,.form,.form-grid{max-width:100%}
+.form{width:100%}
+.form input,.form select,.form textarea{max-width:100%;min-width:0}
+.inv-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+@media (max-width:960px){.inv-grid{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media (max-width:620px){.form-grid{grid-template-columns:minmax(0,1fr)}}
+.bl-ai-cta{display:inline-flex}

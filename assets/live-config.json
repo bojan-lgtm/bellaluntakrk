@@ -1,0 +1,17 @@
+{
+  "apiBaseUrl": "https://colors-programme-detroit-termination.trycloudflare.com",
+  "apiBase": "https://colors-programme-detroit-termination.trycloudflare.com",
+  "croatiaPhone": "",
+  "contactEmail": "info@bellaluntakrk.com",
+  "fallbackEmail": "bojan.paduh@gmail.com",
+  "endpoints": {
+    "health": "/health",
+    "chat": "/api/chat",
+    "lead": "/api/lead",
+    "callback": "/api/callback",
+    "voiceSession": "/api/voice-session"
+  },
+  "defaultLanguage": "auto",
+  "voiceEnabled": true,
+  "notes": "To switch backends later, change apiBaseUrl (and apiBase) to https://api.bellaluntakrk.com. Once the Croatian number is registered, put it in croatiaPhone in international format, e.g. +385 51 xxx xxxx."
+}
